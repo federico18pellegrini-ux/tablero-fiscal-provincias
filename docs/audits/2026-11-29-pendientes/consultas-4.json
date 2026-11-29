@@ -1,0 +1,194 @@
+{
+  "sanvicente-js": {
+    "url": "https://www.sanvicente.gob.ar/script.js?v=20261023-emprende1",
+    "finalUrl": "https://www.sanvicente.gob.ar/script.js?v=20261023-emprende1",
+    "sha256": "1b6558da593f613794d15dc6d05193867d3aef6e90062dee9d6de1289f6ea216",
+    "bytes": 84468,
+    "archive": "outputs\\pendientes-20261129\\sources\\sanvicente-js.html",
+    "links": [
+      {
+        "label": "${item[0]} \r\n                     Abrir documento PDF publicado por el Municipio.",
+        "url": "https://www.sanvicente.gob.ar/${item[1]}"
+      },
+      {
+        "label": "Balance al 30/09/2026  Abrir balance de Tesorería en PDF.",
+        "url": "https://www.sanvicente.gob.ar/documentos/balances-tesoreria/balance-tesoreria-30-09-2026.pdf"
+      },
+      {
+        "label": "Balance al 30/06/2026  Abrir balance de Tesorería en PDF.",
+        "url": "https://www.sanvicente.gob.ar/documentos/balances-tesoreria/balance-tesoreria-30-06-2026.pdf"
+      },
+      {
+        "label": "Balance al 31/03/2026  Abrir balance de Tesorería en PDF.",
+        "url": "https://www.sanvicente.gob.ar/documentos/balances-tesoreria/balance-tesoreria-31-03-2026.pdf"
+      }
+    ]
+  },
+  "maipu-correct": {
+    "url": "https://www.maipu-gba.gob.ar/",
+    "error": "The read operation timed out"
+  },
+  "arenales-budget": {
+    "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/",
+    "finalUrl": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/",
+    "sha256": "b3684dc141a664987a6014dec6365f0ed29695f03a04b79e923cbac20110ab43",
+    "bytes": 63288,
+    "archive": "outputs\\pendientes-20261129\\sources\\arenales-budget.html",
+    "links": [
+      {
+        "label": "Gobierno",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/#"
+      },
+      {
+        "label": "Áreas",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/#"
+      },
+      {
+        "label": "Servicios",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/#"
+      },
+      {
+        "label": "",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/#"
+      },
+      {
+        "label": "Presupuesto de Gastos Anual",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2025/03/Presupuestos-de-Gastos-2025.pdf"
+      },
+      {
+        "label": "Programación de Recursos",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2025/03/Presupuestos-de-Recursos-2025.pdf"
+      },
+      {
+        "label": "Presupuesto de Gastos Anual",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2024/05/00-Presupuesto-Gastos-2024.pdf"
+      },
+      {
+        "label": "Situación Económico - Financiera",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2024/05/06-Sit-econom-financiera-2024-03.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva Anual",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2024/05/00-Ordenanza-fiscal-e-impositiva-2024.pdf"
+      }
+    ]
+  },
+  "canuelas-cuentas": {
+    "url": "https://www.canuelas.gov.ar/",
+    "finalUrl": "https://www.canuelas.gov.ar/",
+    "sha256": "9feea05bf77be7e6c72b78789e82c218a292b781bb7ec21a3b350044b97db078",
+    "bytes": 98739,
+    "archive": "outputs\\pendientes-20261129\\sources\\canuelas-cuentas.html",
+    "links": [
+      {
+        "label": "Calendario Fiscal",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "Ordenanza Fiscal 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Fiscal",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "Calendario Fiscal",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Fiscal",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "Calendario Fiscal",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "Expo Cañuelas 2026 generó un impacto económico estimado en 2.200 millones de pesos",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/expo-canuelas-2026-genero-un-impacto-economico-estimado-en-2-200-millones-de-pesos"
+      },
+      {
+        "label": "La Expo Cañuelas 2026 cerró con una convocatoria récord: 60 mil personas recorrieron el predio durante la última jornada",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/la-expo-canuelas-2026-cerro-con-una-convocatoria-record-60-mil-personas-recorrieron-el-predio-durante-la-ultima-jornada"
+      },
+      {
+        "label": "45 mil personas pasaron por la Expo Cañuelas durante la segunda jornada",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/45-mil-personas-pasaron-por-la-expo-canuelas-durante-la-segunda-jornada"
+      },
+      {
+        "label": "Calendario Fiscal",
+        "url": "https://www.canuelas.gov.ar/servicios/calendario-fiscal"
+      },
+      {
+        "label": "Ordenanza Fiscal 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      }
+    ]
+  },
+  "pila-correct": {
+    "url": "https://pila.gob.ar/",
+    "finalUrl": "https://pila.gob.ar/",
+    "sha256": "e0867cad20102b6de6a3fbc82b9277f546d0115ce359c80a30c65956dad32a6a",
+    "bytes": 169374,
+    "archive": "outputs\\pendientes-20261129\\sources\\pila-correct.html",
+    "links": [
+      {
+        "label": "Boletín Oficial Municipal \n                                    \n                                 \n                                                                   Ordenanzas, decretos, resoluciones y boletines oficiales.",
+        "url": "https://pila.gob.ar/digesto.php"
+      },
+      {
+        "label": "Presupuesto 2022 - Complementaria",
+        "url": "https://pila.gob.ar/descargar_digesto.php?id=111"
+      },
+      {
+        "label": "Explorar Boletín Oficial Municipal",
+        "url": "https://pila.gob.ar/digesto.php"
+      },
+      {
+        "label": "Boletín Oficial Municipal",
+        "url": "https://pila.gob.ar/digesto.php"
+      }
+    ]
+  }
+}

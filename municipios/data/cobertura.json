@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-11-29",
   "scope": "Datos incorporados; no certifica que un municipio no publique información en otro sitio.",
   "commonPending": [
     "Caja libre, vencimientos futuros, antigüedad de proveedores y flujos fiscales mensuales: todavía no hay una serie comparable para los 135. Un saldo en tesorería no resuelve esos faltantes.",
@@ -2513,8 +2513,6 @@
       "missing": [
         "Cuenta de ingresos y gastos, sin financiamiento, enero–junio de 2026",
         "Sectores de empleo con reserva o sin cifra: Sin rama, Explotacion de minas y canteras",
-        "Presupuesto anual 2026: pendiente de documento oficial verificado",
-        "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
         "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual.",
         "Estado de tesorería conciliado: bancos, efectivo, valores y fondos afectados. El saldo total no equivale a caja libre.",
         "Caja de libre disponibilidad conciliada, descontando fondos afectados y obligaciones exigibles.",
@@ -2527,9 +2525,9 @@
       "portalReview": "2026-10-14",
       "portalStatus": "Cuenta oficial conciliada al centavo. Se conserva el período original; no integra el ranking enero–junio 2026. El gasto fiscal de la CAIF excluye las aplicaciones financieras del total presupuestario.",
       "portalUrl": "https://dolores.gob.ar/wp-content/uploads/2026/03/SIT-ECONOMICA-FINANCIERA-AL-31.12.2025.pdf",
-      "budgetYear": null,
-      "budgetAsOf": null,
-      "budgetOriginal2026": false,
+      "budgetYear": 2026,
+      "budgetAsOf": "2025-11-25",
+      "budgetOriginal2026": true,
       "budgetCurrent2026": false,
       "findings": [],
       "documentsNeeded": [
@@ -2537,11 +2535,6 @@
           "topic": "Cuenta fiscal comparable",
           "state": "Pendiente",
           "request": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento."
-        },
-        {
-          "topic": "Presupuesto original 2026",
-          "state": "Pendiente",
-          "request": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos."
         },
         {
           "topic": "Presupuesto vigente 2026",
@@ -7450,11 +7443,10 @@
     {
       "id": "06630",
       "municipio": "Pila",
-      "fiscalStatus": "Ejecución parcial",
-      "comparable": false,
+      "fiscalStatus": "Comparable a junio de 2026",
+      "comparable": true,
       "latestFiscalEnd": "2026-06-30",
       "missing": [
-        "Cuenta de ingresos y gastos, sin financiamiento, enero–junio de 2026",
         "Préstamos bancarios 2023: reservado o sin dato de origen",
         "Depósitos bancarios 2023: reservado o sin dato de origen",
         "Préstamos bancarios 2024: reservado o sin dato de origen",
@@ -7468,20 +7460,15 @@
         "Ingresos percibidos y gastos devengados por mes, sin acumulación; necesarios para ajustar cada flujo por IPC.",
         "CAIF de cierre anual 2021–2025 con los mismos organismos; no anualizar semestres."
       ],
-      "portalReview": "2026-11-19",
-      "portalStatus": "Se verificaron recursos, devengado, pagado y crédito anual a junio. Falta la apertura económica para completar el resultado fiscal.",
-      "portalUrl": "https://pila.gob.ar/",
+      "portalReview": "2026-11-29",
+      "portalStatus": "CAIF oficial enero-junio 2026 incorporada; ingresos, gastos y resultado conciliados al centavo.",
+      "portalUrl": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "budgetYear": 2026,
       "budgetAsOf": "2026-06-30",
       "budgetOriginal2026": true,
       "budgetCurrent2026": true,
       "findings": [],
       "documentsNeeded": [
-        {
-          "topic": "Cuenta fiscal comparable",
-          "state": "Pendiente",
-          "request": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento."
-        },
         {
           "topic": "Saldo de tesorería",
           "state": "Pendiente",
@@ -8401,8 +8388,6 @@
       "missing": [
         "Cuenta de ingresos y gastos, sin financiamiento, enero–junio de 2026",
         "Sectores de empleo con reserva o sin cifra: Explotacion de minas y canteras, Construccion",
-        "Presupuesto anual 2026: pendiente de documento oficial verificado",
-        "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
         "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual.",
         "Estado de tesorería conciliado: bancos, efectivo, valores y fondos afectados. El saldo total no equivale a caja libre.",
         "Caja de libre disponibilidad conciliada, descontando fondos afectados y obligaciones exigibles.",
@@ -8415,9 +8400,9 @@
       "portalReview": "2026-09-11",
       "portalStatus": "Se revisaron los portales enlazados. Falta incorporar una cuenta comparable de enero–junio de 2026; esto no prueba que el municipio no la publique.",
       "portalUrl": "https://drive.google.com/uc?export=download&id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV",
-      "budgetYear": 2025,
+      "budgetYear": 2026,
       "budgetAsOf": "2025-12-30",
-      "budgetOriginal2026": false,
+      "budgetOriginal2026": true,
       "budgetCurrent2026": false,
       "findings": [],
       "documentsNeeded": [
@@ -8425,11 +8410,6 @@
           "topic": "Cuenta fiscal comparable",
           "state": "Pendiente",
           "request": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento."
-        },
-        {
-          "topic": "Presupuesto original 2026",
-          "state": "Pendiente",
-          "request": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos."
         },
         {
           "topic": "Presupuesto vigente 2026",
@@ -9331,15 +9311,12 @@
     {
       "id": "06778",
       "municipio": "San Vicente",
-      "fiscalStatus": "Otro período",
-      "comparable": false,
-      "latestFiscalEnd": "2025-12-31",
+      "fiscalStatus": "Comparable a junio de 2026",
+      "comparable": true,
+      "latestFiscalEnd": "2026-06-30",
       "missing": [
-        "Cuenta de ingresos y gastos, sin financiamiento, enero–junio de 2026",
         "Sectores de empleo con reserva o sin cifra: Explotacion de minas y canteras, Electircidad, gas y agua",
-        "Presupuesto anual 2026: pendiente de documento oficial verificado",
         "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
-        "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual.",
         "Estado de tesorería conciliado: bancos, efectivo, valores y fondos afectados. El saldo total no equivale a caja libre.",
         "Caja de libre disponibilidad conciliada, descontando fondos afectados y obligaciones exigibles.",
         "Planilla de deuda consolidada y flotante, contratos, moneda y corte; separar pasivos contables y evitar sumarlos dos veces.",
@@ -9348,29 +9325,19 @@
         "Ingresos percibidos y gastos devengados por mes, sin acumulación; necesarios para ajustar cada flujo por IPC.",
         "CAIF de cierre anual 2021–2025 con los mismos organismos; no anualizar semestres."
       ],
-      "portalReview": "2026-10-14",
-      "portalStatus": "Cuenta oficial conciliada al centavo. Se conserva el período original; no integra el ranking enero–junio 2026. El gasto fiscal de la CAIF excluye las aplicaciones financieras del total presupuestario.",
-      "portalUrl": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
-      "budgetYear": null,
-      "budgetAsOf": null,
+      "portalReview": "2026-11-29",
+      "portalStatus": "CAIF oficial enero-junio 2026 incorporada; ingresos, gastos y resultado conciliados al centavo.",
+      "portalUrl": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+      "budgetYear": 2026,
+      "budgetAsOf": "2026-06-30",
       "budgetOriginal2026": false,
-      "budgetCurrent2026": false,
+      "budgetCurrent2026": true,
       "findings": [],
       "documentsNeeded": [
-        {
-          "topic": "Cuenta fiscal comparable",
-          "state": "Pendiente",
-          "request": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento."
-        },
         {
           "topic": "Presupuesto original 2026",
           "state": "Pendiente",
           "request": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos."
-        },
-        {
-          "topic": "Presupuesto vigente 2026",
-          "state": "Pendiente",
-          "request": "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual."
         },
         {
           "topic": "Saldo de tesorería",
@@ -10573,17 +10540,17 @@
   "topics": [
     {
       "topic": "Cuenta fiscal comparable",
-      "available": 87,
+      "available": 89,
       "total": 135
     },
     {
       "topic": "Presupuesto original 2026",
-      "available": 33,
+      "available": 35,
       "total": 135
     },
     {
       "topic": "Presupuesto vigente 2026",
-      "available": 101,
+      "available": 102,
       "total": 135
     },
     {
@@ -17248,9 +17215,9 @@
       "id": "06238",
       "municipio": "Dolores",
       "tema": "Presupuesto original 2026",
-      "estado": "Pendiente",
-      "periodo": "",
-      "documentoNecesario": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
+      "estado": "Incorporado",
+      "periodo": "2026",
+      "documentoNecesario": "",
       "portal": "https://dolores.gob.ar/wp-content/uploads/2026/03/SIT-ECONOMICA-FINANCIERA-AL-31.12.2025.pdf",
       "revision": "2026-10-04"
     },
@@ -17259,7 +17226,7 @@
       "municipio": "Dolores",
       "tema": "Presupuesto vigente 2026",
       "estado": "Pendiente",
-      "periodo": "",
+      "periodo": "2025-11-25",
       "documentoNecesario": "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual.",
       "portal": "https://dolores.gob.ar/wp-content/uploads/2026/03/SIT-ECONOMICA-FINANCIERA-AL-31.12.2025.pdf",
       "revision": "2026-10-04"
@@ -29018,10 +28985,10 @@
       "id": "06630",
       "municipio": "Pila",
       "tema": "Cuenta fiscal comparable",
-      "estado": "Pendiente",
+      "estado": "Incorporado",
       "periodo": "enero–junio 2026",
-      "documentoNecesario": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento.",
-      "portal": "https://pila.gob.ar/",
+      "documentoNecesario": "",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29031,7 +28998,7 @@
       "estado": "Incorporado",
       "periodo": "2026",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29041,7 +29008,7 @@
       "estado": "Incorporado",
       "periodo": "2026-06-30",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29051,7 +29018,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Estado de tesorería conciliado: bancos, efectivo, valores y fondos afectados. El saldo total no equivale a caja libre.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29061,7 +29028,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Caja de libre disponibilidad conciliada, descontando fondos afectados y obligaciones exigibles.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29071,7 +29038,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Planilla de deuda consolidada y flotante, contratos, moneda y corte; separar pasivos contables y evitar sumarlos dos veces.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29081,7 +29048,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Planilla de vencimientos futuros de capital e intereses, por contrato y fecha; separar lo ya pagado del año.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29091,7 +29058,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Antigüedad y vencimiento de facturas pendientes, conciliados con la deuda flotante. Pendiente no significa vencida.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29101,7 +29068,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Ingresos percibidos y gastos devengados por mes, sin acumulación; necesarios para ajustar cada flujo por IPC.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29111,7 +29078,7 @@
       "estado": "Sin serie anual incorporada",
       "periodo": "",
       "documentoNecesario": "CAIF de cierre anual 2021–2025 con los mismos organismos; no anualizar semestres.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29121,7 +29088,7 @@
       "estado": "Incorporado",
       "periodo": "2025-01 a 2026-07",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29131,7 +29098,7 @@
       "estado": "Incorporado",
       "periodo": "2019-01 a 2025-12",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29141,7 +29108,7 @@
       "estado": "Incorporado",
       "periodo": "Censo 2022",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29151,7 +29118,7 @@
       "estado": "Incorporado",
       "periodo": "2021–2023; precios 2004",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29161,7 +29128,7 @@
       "estado": "Incorporado",
       "periodo": "2024–2025",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29171,7 +29138,7 @@
       "estado": "Incorporado",
       "periodo": "2026-07",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29181,7 +29148,7 @@
       "estado": "Reservado o sin cifra de origen",
       "periodo": "2024-12",
       "documentoNecesario": "Cifra publicada por localización BCRA/DPE; las reservas estadísticas no se completan con cero.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29191,7 +29158,7 @@
       "estado": "Incorporado",
       "periodo": "2025-12",
       "documentoNecesario": "",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -29201,7 +29168,7 @@
       "estado": "Sin serie comparable para 135",
       "periodo": "",
       "documentoNecesario": "Encuesta representativa del municipio con metodología y muestra; los datos por aglomerado no representan automáticamente cada partido.",
-      "portal": "https://pila.gob.ar/",
+      "portal": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "revision": "2026-10-04"
     },
     {
@@ -31308,9 +31275,9 @@
       "id": "06700",
       "municipio": "Saavedra",
       "tema": "Presupuesto original 2026",
-      "estado": "Pendiente",
-      "periodo": "2025",
-      "documentoNecesario": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
+      "estado": "Incorporado",
+      "periodo": "2026",
+      "documentoNecesario": "",
       "portal": "https://drive.google.com/uc?export=download&id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV",
       "revision": "2026-10-04"
     },
@@ -33578,10 +33545,10 @@
       "id": "06778",
       "municipio": "San Vicente",
       "tema": "Cuenta fiscal comparable",
-      "estado": "Pendiente",
+      "estado": "Incorporado",
       "periodo": "enero–junio 2026",
-      "documentoNecesario": "Cuenta ahorro-inversión-financiamiento (CAIF) enero–junio 2026, o ejecuciones por carácter económico conciliadas que excluyan financiamiento.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "documentoNecesario": "",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33589,19 +33556,19 @@
       "municipio": "San Vicente",
       "tema": "Presupuesto original 2026",
       "estado": "Pendiente",
-      "periodo": "",
+      "periodo": "2026",
       "documentoNecesario": "Ordenanza de presupuesto 2026 aprobada y total de erogaciones; identificar los organismos incluidos.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
       "id": "06778",
       "municipio": "San Vicente",
       "tema": "Presupuesto vigente 2026",
-      "estado": "Pendiente",
-      "periodo": "",
-      "documentoNecesario": "Crédito anual vigente 2026 y modificaciones, con fecha de corte y saldo inicial anual.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "estado": "Incorporado",
+      "periodo": "2026-06-30",
+      "documentoNecesario": "",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33611,7 +33578,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Estado de tesorería conciliado: bancos, efectivo, valores y fondos afectados. El saldo total no equivale a caja libre.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33621,7 +33588,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Caja de libre disponibilidad conciliada, descontando fondos afectados y obligaciones exigibles.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33631,7 +33598,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Planilla de deuda consolidada y flotante, contratos, moneda y corte; separar pasivos contables y evitar sumarlos dos veces.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33641,7 +33608,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Planilla de vencimientos futuros de capital e intereses, por contrato y fecha; separar lo ya pagado del año.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33651,7 +33618,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Antigüedad y vencimiento de facturas pendientes, conciliados con la deuda flotante. Pendiente no significa vencida.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33661,7 +33628,7 @@
       "estado": "Pendiente",
       "periodo": "",
       "documentoNecesario": "Ingresos percibidos y gastos devengados por mes, sin acumulación; necesarios para ajustar cada flujo por IPC.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33671,7 +33638,7 @@
       "estado": "Sin serie anual incorporada",
       "periodo": "",
       "documentoNecesario": "CAIF de cierre anual 2021–2025 con los mismos organismos; no anualizar semestres.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33681,7 +33648,7 @@
       "estado": "Incorporado",
       "periodo": "2025-01 a 2026-07",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33691,7 +33658,7 @@
       "estado": "Incorporado",
       "periodo": "2019-01 a 2025-12",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33701,7 +33668,7 @@
       "estado": "Incorporado",
       "periodo": "Censo 2022",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33711,7 +33678,7 @@
       "estado": "Incorporado",
       "periodo": "2021–2023; precios 2004",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33721,7 +33688,7 @@
       "estado": "Incorporado",
       "periodo": "2024–2025",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33731,7 +33698,7 @@
       "estado": "Incorporado",
       "periodo": "2026-07",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33741,7 +33708,7 @@
       "estado": "Incorporado",
       "periodo": "2024-12",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33751,7 +33718,7 @@
       "estado": "Incorporado",
       "periodo": "2025-12",
       "documentoNecesario": "",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {
@@ -33761,7 +33728,7 @@
       "estado": "Sin serie comparable para 135",
       "periodo": "",
       "documentoNecesario": "Encuesta representativa del municipio con metodología y muestra; los datos por aglomerado no representan automáticamente cada partido.",
-      "portal": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+      "portal": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
       "revision": "2026-10-04"
     },
     {

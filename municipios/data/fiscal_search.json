@@ -3,10 +3,10 @@
   "reviewedAt": "2026-11-19",
   "scope": "Revisión del 11 de septiembre de 2026 de 288 direcciones enlazadas por los portales de los 135 municipios. Se conservan las cuentas antes verificadas y se agregan documentos nuevos conciliados. No encontrar una cuenta en estos enlaces no demuestra que no esté publicada en otro lugar. Actualización 4/10/2026: 133 páginas revisadas de 59 municipios con faltantes; ocho cuentas nuevas conciliadas. Cada registro conserva su fecha de revisión. Seguimiento del 04/10: seis cuentas adicionales y cinco créditos vigentes conciliados; el período del PDF prevalece sobre el título del enlace. Revisión 14/10/2026: 14 cuentas históricas verificadas en documentos municipales, localizados a partir de Municipios Argentinos; sin incorporarlas al ranking semestral.",
   "counts": {
-    "comparable_account": 87,
-    "other_period": 36,
+    "comparable_account": 89,
+    "other_period": 35,
     "account_not_verified": 9,
-    "budget_execution": 2,
+    "budget_execution": 1,
     "access_incomplete": 1
   },
   "municipalities": [
@@ -2930,14 +2930,14 @@
     {
       "id": "06630",
       "municipio": "Pila",
-      "reviewedAt": "2026-11-19",
+      "reviewedAt": "2026-11-29",
       "searchedThisRound": true,
-      "status": "budget_execution",
-      "message": "Se verificaron recursos, devengado, pagado y crédito anual a junio. Falta la apertura económica para completar el resultado fiscal.",
+      "status": "comparable_account",
+      "message": "CAIF oficial enero-junio 2026 incorporada; ingresos, gastos y resultado conciliados al centavo.",
       "providedUrl": "https://pila.gob.ar/",
-      "accountUrl": null,
+      "accountUrl": "https://pila.gob.ar/descargar_digesto.php?id=23",
       "latestPeriodEnd": "2026-06-30",
-      "comparablePeriodEnd": null,
+      "comparablePeriodEnd": "2026-06-30",
       "retrievedPdfCount": 0,
       "checkedPages": [
         {
@@ -3640,14 +3640,14 @@
     {
       "id": "06778",
       "municipio": "San Vicente",
-      "reviewedAt": "2026-10-14",
+      "reviewedAt": "2026-11-29",
       "searchedThisRound": true,
-      "status": "other_period",
-      "message": "Cuenta oficial conciliada al centavo. Se conserva el período original; no integra el ranking enero–junio 2026. El gasto fiscal de la CAIF excluye las aplicaciones financieras del total presupuestario.",
+      "status": "comparable_account",
+      "message": "CAIF oficial enero-junio 2026 incorporada; ingresos, gastos y resultado conciliados al centavo.",
       "providedUrl": "http://www.sanvicente.gob.ar/situacioneconomicofinanciera/",
-      "accountUrl": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
-      "latestPeriodEnd": "2025-12-31",
-      "comparablePeriodEnd": null,
+      "accountUrl": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+      "latestPeriodEnd": "2026-06-30",
+      "comparablePeriodEnd": "2026-06-30",
       "retrievedPdfCount": 0,
       "checkedPages": [
         {
@@ -4094,5 +4094,6 @@
         }
       ]
     }
-  ]
+  ],
+  "updatedAt": "2026-11-29"
 }

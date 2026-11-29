@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-11-29",
   "inputs": [
     {
       "file": "catalogo_rankings_calculados.csv",
@@ -61,7 +61,7 @@
   "repositoryInputs": [
     {
       "file": "municipios/data/fiscal_verified.json",
-      "sha256": "488becaa940d5454772fdc178ff46e72dad4e47af537edc64647fa01b81da24c",
+      "sha256": "7dd37732482a455510a2feedd0807c379dd5b356261801022770e98c0a62aa54",
       "encoding": "UTF-8/LF"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "file": "municipios/data/fiscal_search.json",
-      "sha256": "e7584c75ae1e03f45d377c9dc6ab401cb0c8404eb82689c6d48a932107a40576",
+      "sha256": "35f29994a31a2f3eac46560e0a2d7337bb7042e44e20c5721d930cbce712a850",
       "encoding": "UTF-8/LF"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "file": "municipios/data/annual_budgets_verified.json",
-      "sha256": "9ffdceee8e2aca7d58854cf0689b9724616c11374a19478c2912ab84ece5bf2d",
+      "sha256": "6e086e27dfc6b3c5801259f2018a1409d840edb41fd8255898f3c4a5bd0acbae",
       "encoding": "UTF-8/LF"
     },
     {
@@ -117,11 +117,11 @@
   ],
   "coverage": 135,
   "fiscalCoverage": {
-    "fiscal": 87,
-    "budgetOnly": 2,
-    "otherPeriods": 36,
-    "withAccounts": 123,
-    "verifiedAt": "2026-11-19"
+    "fiscal": 89,
+    "budgetOnly": 1,
+    "otherPeriods": 35,
+    "withAccounts": 124,
+    "verifiedAt": "2026-11-29"
   },
   "transparencyCoverage": 135
 }

@@ -1,0 +1,26 @@
+{
+  "pila-sef": {
+    "url": "https://pila.gob.ar/descargar_digesto.php?id=23",
+    "finalUrl": "https://pila.gob.ar/descargar_digesto.php?id=23",
+    "sha256": "c57e20fa42f16082d2eb0bbc3acc6ce168981fcfc13ce8ae6aaa0959ccc610d7",
+    "bytes": 342196,
+    "archive": "outputs\\pendientes-20261129\\sources\\pila-sef.pdf",
+    "links": []
+  },
+  "maipu-jan": {
+    "url": "https://www.maipu-gba.gob.ar/sites/default/files/boletin_oficial_ndeg_154_-_enero_2026.pdf",
+    "finalUrl": "https://www.maipu-gba.gob.ar/sites/default/files/boletin_oficial_ndeg_154_-_enero_2026.pdf",
+    "sha256": "724990a0325224bdb68c3fc3e74c3d5edbfe9a0963d91e91b15090f720fc9112",
+    "bytes": 604118,
+    "archive": "outputs\\pendientes-20261129\\sources\\maipu-jan.pdf",
+    "links": []
+  },
+  "maipu-jan1": {
+    "url": "https://www.maipu-gba.gob.ar/sites/default/files/boletin_oficial_ndeg_154_-_enero_2026_1.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "maipu-jan0": {
+    "url": "https://www.maipu-gba.gob.ar/sites/default/files/boletin_oficial_ndeg_154_-_enero_2026_0.pdf",
+    "error": "HTTP Error 404: Not Found"
+  }
+}
