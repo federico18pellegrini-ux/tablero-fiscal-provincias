@@ -1,0 +1,28 @@
+{
+  "nat-cash-october": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/octubre.zip",
+    "archive": "outputs\\audit-20261129\\sources\\nat-cash-october.zip",
+    "sha256": "b47828862c1810bfab0b956aa709a5999652b82bf14605a567e31edb6a8e6084",
+    "bytes": 63770
+  },
+  "nat-rinconada": {
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350347/20261116",
+    "archive": "outputs\\audit-20261129\\sources\\nat-rinconada.html",
+    "sha256": "80c21015d2f7adb8f77c4f9ffedc565c92e7b9abf58c25312b134fb28840b253",
+    "bytes": 73072
+  },
+  "top-ron-index": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/recursos-origen-nacional",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "top-index": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/recursos-origen-provincial",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "ron-workbook": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
+    "archive": "outputs\\audit-20261129\\sources\\ron-workbook.xlsx",
+    "sha256": "a6abf18e8c79beb0d79db1c243f4455508487c7ddec5f22e08fd80c56522ac9f",
+    "bytes": 431752
+  }
+}

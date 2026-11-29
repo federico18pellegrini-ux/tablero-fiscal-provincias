@@ -1,0 +1,157 @@
+{
+  "reviewed": "2026-11-29",
+  "checks": [
+    {
+      "command": "python -m unittest discover -s tests -q",
+      "exit": 0,
+      "seconds": 97.1,
+      "log": "outputs\\audit-20261129\\final-python-clean.log",
+      "tests": 215
+    },
+    {
+      "command": "node --test tests\\analytics.test.cjs tests\\authorities.test.cjs tests\\budget_execution.test.cjs tests\\management_math.test.cjs tests\\nation_claims.test.cjs tests\\national_budget.test.cjs tests\\national_decisions.test.cjs tests\\national_management.test.cjs tests\\national_navigation.test.cjs tests\\national_priorities.test.cjs tests\\national_reading_coherence.test.cjs tests\\national_report.test.cjs tests\\profile_readings.test.cjs tests\\provincial_coherence.test.cjs tests\\provincial_coverage.test.cjs tests\\provincial_overview.test.cjs tests\\rigi_model.test.cjs tests\\municipal_dashboard.test.mjs tests\\municipal_reports.test.mjs tests\\municipal_structure.test.mjs",
+      "exit": 0,
+      "seconds": 0.9,
+      "log": "outputs\\audit-20261129\\final-01.log"
+    },
+    {
+      "command": "python scripts_export_management_reports.py --check",
+      "exit": 0,
+      "seconds": 0.4,
+      "log": "outputs\\audit-20261129\\final-02.log"
+    },
+    {
+      "command": "python scripts_export_municipal_reports.py --check",
+      "exit": 0,
+      "seconds": 1.0,
+      "log": "outputs\\audit-20261129\\final-03.log"
+    },
+    {
+      "command": "python scripts_build_national_management.py --check",
+      "exit": 0,
+      "seconds": 0.3,
+      "log": "outputs\\audit-20261129\\final-04.log"
+    },
+    {
+      "command": "python scripts_build_national_closed_execution.py --check",
+      "exit": 0,
+      "seconds": 4.1,
+      "log": "outputs\\audit-20261129\\final-05.log"
+    },
+    {
+      "command": "python scripts_build_national_decisions.py --check",
+      "exit": 0,
+      "seconds": 1.1,
+      "log": "outputs\\audit-20261129\\final-06.log"
+    },
+    {
+      "command": "python scripts_build_national_acts.py --check",
+      "exit": 0,
+      "seconds": 3.9,
+      "log": "outputs\\audit-20261129\\final-07.log"
+    },
+    {
+      "command": "python scripts_build_national_revenue.py --check",
+      "exit": 0,
+      "seconds": 0.2,
+      "log": "outputs\\audit-20261129\\final-08.log"
+    },
+    {
+      "command": "python scripts_export_national_reports.py --check",
+      "exit": 0,
+      "seconds": 0.7,
+      "log": "outputs\\audit-20261129\\final-09.log"
+    },
+    {
+      "command": "python scripts_build_municipal_tools.py --check",
+      "exit": 0,
+      "seconds": 0.2,
+      "log": "outputs\\audit-20261129\\final-10.log"
+    },
+    {
+      "command": "python scripts_build_national_benefits.py --check",
+      "exit": 0,
+      "seconds": 0.2,
+      "log": "outputs\\audit-20261129\\final-11.log"
+    },
+    {
+      "command": "python scripts_build_rigi_estimate.py --check",
+      "exit": 0,
+      "seconds": 1.0,
+      "log": "outputs\\audit-20261129\\final-12.log"
+    },
+    {
+      "command": "python scripts_build_national_tax.py --check",
+      "exit": 0,
+      "seconds": 9.3,
+      "log": "outputs\\audit-20261129\\final-13.log"
+    },
+    {
+      "command": "python scripts_validate_top_traceability.py",
+      "exit": 0,
+      "seconds": 0.1,
+      "log": "outputs\\audit-20261129\\final-14.log"
+    },
+    {
+      "command": "python scripts_validate_reclamos_nacion.py",
+      "exit": 0,
+      "seconds": 0.2,
+      "log": "outputs\\audit-20261129\\final-15.log"
+    }
+  ],
+  "node_tests": 169,
+  "browser_local": [
+    {
+      "width": 320,
+      "jsErrors": [],
+      "nationCash": "2026-10",
+      "rigiProjects": 31,
+      "pbaExecution": "2026-09",
+      "municipality": "Tigre",
+      "pdfDownload": "ficha-nacional-gasto-tributario.pdf",
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 390,
+      "jsErrors": [],
+      "nationCash": "2026-10",
+      "rigiProjects": 31,
+      "pbaExecution": "2026-09",
+      "municipality": "Tigre",
+      "pdfDownload": "ficha-nacional-gasto-tributario.pdf",
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 768,
+      "jsErrors": [],
+      "nationCash": "2026-10",
+      "rigiProjects": 31,
+      "pbaExecution": "2026-09",
+      "municipality": "Tigre",
+      "pdfDownload": "ficha-nacional-gasto-tributario.pdf",
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 1440,
+      "jsErrors": [],
+      "nationCash": "2026-10",
+      "rigiProjects": 31,
+      "pbaExecution": "2026-09",
+      "municipality": "Tigre",
+      "pdfDownload": "ficha-nacional-gasto-tributario.pdf",
+      "noHorizontalOverflow": true
+    }
+  ],
+  "visual_pdf_pages": [
+    "Buenos Aires 1",
+    "Nación 1 y 12",
+    "Gasto tributario/RIGI 2"
+  ],
+  "report_lengths": {
+    "provinces_each": 3,
+    "national_main": 24,
+    "national_full": 88,
+    "tax_focused": 2
+  },
+  "scope": "Inventario completo; conciliación de identidades de datos incorporados y actualización selectiva de originales. No certificación exhaustiva de todos los documentos."
+}

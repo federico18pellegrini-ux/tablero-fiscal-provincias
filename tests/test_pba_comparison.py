@@ -28,6 +28,6 @@ class PbaComparison(unittest.TestCase):
  def test_pdf_includes_real_reading_without_extra_pages(self):
   p=PdfReader(ROOT/'reports/informe-buenos-aires.pdf');self.assertEqual(len(p.pages),3)
   text=p.pages[0].extract_text()
-  for phrase in ['Detrás del ajuste','-30,8%','19,8%','IPC promedio semestral']:self.assertIn(phrase,text)
+  for phrase in ['Enero-junio.','-30,8%','19,8%','IPC promedio semestral']:self.assertIn(phrase,text)
 
 if __name__=='__main__':unittest.main()

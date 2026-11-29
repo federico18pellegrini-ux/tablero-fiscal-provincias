@@ -1,0 +1,20 @@
+{
+  "municipalities": 135,
+  "fullAccountRecordsTested": 140,
+  "identityExceptions": [],
+  "fiscalCoverage": {
+    "fiscal": 87,
+    "budgetOnly": 2,
+    "otherPeriods": 36,
+    "withAccounts": 123,
+    "verifiedAt": "2026-11-19"
+  },
+  "annualBudgetCoverage": {
+    "targetYear": 2026,
+    "verifiedAt": "2026-11-19",
+    "available": 121,
+    "currentYear": 117,
+    "historical": 4,
+    "pending": 14
+  }
+}

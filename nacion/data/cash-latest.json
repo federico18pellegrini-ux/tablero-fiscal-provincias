@@ -1,38 +1,80 @@
 {
-  "period": "2026-09",
-  "reviewed": "2026-10-19",
+  "period": "2026-10",
+  "reviewed": "2026-11-29",
   "unit": "ARS millones corrientes",
   "scope": "Sector Público Nacional, base caja",
   "source": {
-    "url": "https://www.argentina.gob.ar/sites/default/files/2026/10/imig_septiembre_2026_0.xlsx",
-    "path": "nacion/data/management-sources/imig-septiembre2026.xlsx",
-    "sha256": "add3e8179e4bfde0c33cf1f1b99464cda87643f7712cd45c632076d9e4663801"
+    "url": "https://www.argentina.gob.ar/sites/default/files/octubre.zip",
+    "member": "Octubre/IMIG Octubre 2026.xlsx",
+    "path": "nacion/data/management-sources/imig-octubre2026.xlsx",
+    "sha256": "f44d87556be43ecebcd0f9716f1a40a1330b18b701b73274d60a5373843e5dde",
+    "container_sha256": "b47828862c1810bfab0b956aa709a5999652b82bf14605a567e31edb6a8e6084"
   },
   "values": {
     "ingresos_totales": {
-      "month": 15884584.6,
-      "ytd": 128260051.7,
-      "cell": "Septiembre!G8/L8"
+      "month": 15725627.299999999,
+      "ytd": 143985679,
+      "cell": "Octubre!G8/L8"
     },
     "gasto_primario": {
-      "month": 14456944.599999998,
-      "ytd": 114554728,
-      "cell": "Septiembre!G28/L28"
+      "month": 13794471,
+      "ytd": 128349199,
+      "cell": "Octubre!G28/L28"
     },
     "resultado_primario": {
-      "month": 1427640.0000000019,
-      "ytd": 13705323.700000003,
-      "cell": "Septiembre!G72/L72"
+      "month": 1931156.2999999989,
+      "ytd": 15636480,
+      "cell": "Octubre!G72/L72"
     },
     "intereses_netos": {
-      "month": 450466.6,
-      "ytd": 10391530.499999998,
-      "cell": "Septiembre!G74/L74"
+      "month": 352529.49999999994,
+      "ytd": 10744059.999999998,
+      "cell": "Octubre!G74/L74"
     },
     "resultado_financiero": {
-      "month": 977173.4,
-      "ytd": 3313793.200000005,
-      "cell": "Septiembre!G76/L76"
+      "month": 1578626.7999999989,
+      "ytd": 4892420.000000002,
+      "cell": "Octubre!G76/L76"
     }
-  }
+  },
+  "previous_observations": [
+    {
+      "period": "2026-09",
+      "reviewed": "2026-10-19",
+      "unit": "ARS millones corrientes",
+      "scope": "Sector Público Nacional, base caja",
+      "source": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/2026/10/imig_septiembre_2026_0.xlsx",
+        "path": "nacion/data/management-sources/imig-septiembre2026.xlsx",
+        "sha256": "add3e8179e4bfde0c33cf1f1b99464cda87643f7712cd45c632076d9e4663801"
+      },
+      "values": {
+        "ingresos_totales": {
+          "month": 15884584.6,
+          "ytd": 128260051.7,
+          "cell": "Septiembre!G8/L8"
+        },
+        "gasto_primario": {
+          "month": 14456944.599999998,
+          "ytd": 114554728,
+          "cell": "Septiembre!G28/L28"
+        },
+        "resultado_primario": {
+          "month": 1427640.0000000019,
+          "ytd": 13705323.700000003,
+          "cell": "Septiembre!G72/L72"
+        },
+        "intereses_netos": {
+          "month": 450466.6,
+          "ytd": 10391530.499999998,
+          "cell": "Septiembre!G74/L74"
+        },
+        "resultado_financiero": {
+          "month": 977173.4,
+          "ytd": 3313793.200000005,
+          "cell": "Septiembre!G76/L76"
+        }
+      }
+    }
+  ]
 }

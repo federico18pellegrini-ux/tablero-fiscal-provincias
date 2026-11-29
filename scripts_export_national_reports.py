@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'nacion/reports'
 SITE = 'https://tablero.federicopellegrini.com.ar/nacion/'
 BASES = {'current': 'Vigente 2026', 'law': 'Inicial 2026', 'closing': 'Cierre estimado 2026'}
-INPUTS = ['nacion/data/execution-closed.json', 'nacion/data/rigi-estimate.json', 'scripts_build_rigi_estimate.py', 'nacion/data/tax-expenditures.json', 'national_tax_report.py', 'nacion/data/execution-latest.json', 'national_priorities_report.py', 'nacion/data/benefits.json', 'nacion/priorities-model.js', 'nacion/data/budget.json', 'data/ipc_source.json', 'scripts_export_national_reports.py', 'national_management_report.py', 'nacion/data/gestion.json',
+INPUTS = ['nacion/data/legislative-status.json', 'nacion/data/execution-closed.json', 'nacion/data/rigi-estimate.json', 'scripts_build_rigi_estimate.py', 'nacion/data/tax-expenditures.json', 'national_tax_report.py', 'nacion/data/execution-latest.json', 'national_priorities_report.py', 'nacion/data/benefits.json', 'nacion/priorities-model.js', 'nacion/data/budget.json', 'data/ipc_source.json', 'scripts_export_national_reports.py', 'national_management_report.py', 'nacion/data/gestion.json',
           'national_decision_report.py', 'national_territory_report.py', 'national_portfolio_report.py', 'nacion/data/decisions.json',
           'municipios/assets/manrope-400.ttf', 'municipios/assets/manrope-700.ttf']
 INK, TEAL, MUTED, LINE, PALE, RED = map(colors.HexColor, ['#0a192f', '#254b73', '#64748b', '#e2e8f0', '#f1f5f9', '#b91c1c'])
@@ -182,6 +182,8 @@ class Report:
         interest = next(r for r in d['purposes'] if r['id'] == '5')
         self.section('01 / Lectura central', 'Presupuesto Nacional 2027', 'ONP: proyecto 2027 y cuadros comparativos. Presupuesto Abierto: crédito 2026. INDEC: IPC.', first=True)
         self.note(f"Administración Nacional · Proyecto de ley · Datos revisados el {date(d['meta']['reviewed'])}")
+        legislative=json.loads((ROOT/'nacion/data/legislative-status.json').read_text(encoding='utf8'))
+        self.note(f"Media sanción de Diputados: {date(legislative['event_date'])}. Cifras del proyecto del {date(legislative['figures_vintage'])}; las planillas del texto aprobado siguen pendientes de conciliación.")
         self.add('El gasto crece. La inflación achica esa suba.' if nominal > 0 and real > 0 else 'El presupuesto pierde poder de compra.' if real < 0 else 'El poder de compra del presupuesto se mantiene.', 'lead')
         self.key_figures(total['project'], nominal, real)
         self.note(f"Gasto propuesto en {self.units.lower()}. Cambios frente a {self.base_label.lower()}. Cambio real: ajustado por inflación según el escenario del tablero.")

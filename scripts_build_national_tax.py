@@ -60,7 +60,7 @@ def build():
     estimate=build_rigi()
     assert estimate==json.loads((ROOT/'nacion/data/rigi-estimate.json').read_text(encoding='utf8'))
     assert estimate['customs']['investment_2027_usd_millions']==rows[-1]['total_usd_millions']
-    return dict(schema_version=1,reviewed='2026-11-01',unit='ARS millones corrientes; porcentajes del PIB',
+    return dict(schema_version=1,reviewed=estimate['reviewed'],unit='ARS millones corrientes; porcentajes del PIB',
         scope='Estimaciones nacionales de gasto tributario, no gasto devengado de la Administración Nacional',
         comparison=dict(publication='Mensaje del Proyecto de Presupuesto 2027',pdf_page=44,years=series,norms_by_tax=norms,promotion_selection=promotion,
             total_delta_pp=round(series[-1]['total_pct']-series[0]['total_pct'],2),

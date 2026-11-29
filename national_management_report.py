@@ -30,11 +30,12 @@ def append_management(report, data):
         url = g['datasets'][key]['sources'][0]['url']
         r.note(f'<link href="{escape(url)}" color="#254b73">{escape(label)}</link>')
 
-    r.section('11 / Caja y pagos', 'La caja tiene superávit; el margen se achica', f"Hacienda: SPN, enero-agosto 2026. Presupuesto Abierto: Administración Nacional, {execution_date}. INDEC: IPC.")
+    r.section('11 / Caja y pagos', 'La caja tiene superávit; el margen se achica', f"Hacienda: SPN, enero-agosto 2026. Presupuesto Abierto: Administración Nacional, {'/'.join(reversed(closed['source_cutoff'].split('-')))}. INDEC: IPC.")
     latest = g['cash'].get('latest')
     if latest:
         v = latest['values']
-        r.note(f"Actualización septiembre 2026, pesos corrientes: superávit mensual de {money(v['resultado_financiero']['month'])}, después de {money(v['intereses_netos']['month'])} de intereses. Enero–septiembre acumula {money(v['resultado_financiero']['ytd'])}. La comparación real del cuadro conserva enero–agosto. <link href=\"{latest['source']['url']}\">Hacienda: planilla oficial</link>.")
+        month=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][int(latest['period'][5:])-1]
+        r.note(f"Actualización {month} 2026, pesos corrientes: superávit mensual de {money(v['resultado_financiero']['month'])}, después de {money(v['intereses_netos']['month'])} de intereses. Enero–{month} acumula {money(v['resultado_financiero']['ytd'])}. La comparación real del cuadro conserva enero–agosto. <link href=\"{latest['source']['url']}\">Hacienda: planilla oficial</link>.")
     r.add(f"El Sector Público Nacional cobró {money(cash_value('ingresos_totales'))} y pagó {money(cash_value('gasto_primario'))} antes de intereses. Después de los intereses quedó un superávit de <b>{money(cash_value('resultado_financiero'))}</b>. Los montos de este cuadro están en {r.units.lower()}.")
     r.table(['Caja / enero-agosto 2026', 'Monto / millones'],
         [[label, num(cash_value(key), 0)] for key, label in [('ingresos_totales','Ingresos cobrados'),('gasto_primario','Gasto antes de intereses'),('resultado_primario','Resultado antes de intereses'),('intereses_netos','Intereses pagados'),('resultado_financiero','Resultado después de intereses')]], [WIDTH-140,140])

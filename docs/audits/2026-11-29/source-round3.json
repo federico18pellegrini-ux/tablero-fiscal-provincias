@@ -1,0 +1,38 @@
+{
+  "top-known": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026_1311.xlsx",
+    "archive": "outputs\\audit-20261129\\sources\\top-known.xlsx",
+    "sha256": "10daadb4e195c881b8d12e61de85e8bda904c65b1ee75e78c88adb581ad1c497",
+    "bytes": 145092,
+    "status": 200
+  },
+  "ASIP": {
+    "url": "https://www.asip.gob.ar/recaudacion",
+    "archive": "outputs\\audit-20261129\\sources\\ASIP.html",
+    "sha256": "0fe13fa41b1449383c7784015fac7310fc160ba459f9c16908465a1b80aa6741",
+    "bytes": 254605,
+    "status": 200
+  },
+  "pampa": {
+    "url": "https://dgr.lapampa.gob.ar/estadisticas/recaudacion.html",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "asap-lrf": {
+    "url": "https://www.asap.org.ar/img_informes/11251206_INFORMEASAP-CumplimientoLRFaSeptiembre2026.pdf",
+    "archive": "outputs\\audit-20261129\\sources\\asap-lrf.pdf",
+    "sha256": "d6559a7b07c3e1957f0c8d1483fe92c89b666fd96a3bc7ced9ac075f534b0bef",
+    "bytes": 567419,
+    "status": 200
+  },
+  "tierra-third": {
+    "url": "https://buscar.legistdf.gob.ar/ver?id=335432",
+    "archive": "outputs\\audit-20261129\\sources\\tierra-third.pdf",
+    "sha256": "e387c7b8f53054eae538c0cf83b805d9adb8775624297404c0552ed100027b5f",
+    "bytes": 13472309,
+    "status": 200
+  },
+  "sMiguel-cuentas": {
+    "url": "https://www.msm.gov.ar/contaduria/",
+    "error": "HTTP Error 404: Not Found"
+  }
+}
