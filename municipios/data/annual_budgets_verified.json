@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "verifiedAt": "2026-11-19",
+  "verifiedAt": "2026-11-29",
   "targetYear": 2026,
   "currency": "ARS",
   "priceBasis": "nominal",
@@ -1576,6 +1576,34 @@
       "componentField": "current",
       "periodStart": "2026-01-02",
       "verifiedAt": "2026-10-04"
+    },
+    {
+      "id": "06238",
+      "year": 2026,
+      "asOf": "2025-11-25",
+      "original": "28540000000.00",
+      "current": null,
+      "modifications": null,
+      "scope": "Presupuesto general de gastos según la ordenanza municipal. No se presume consolidación de organismos no incluidos.",
+      "note": "Ordenanza 7962 aprobada el 25/11/2025. Es la autorización original de 2026; no mide gasto realizado.",
+      "method": "published_original",
+      "documents": [
+        {
+          "url": "https://hcd.mundolores.com.ar/api/Document/GetPdf?ordenanzaId=7814",
+          "sha256": "35c1c66098aed12eda005e1671b38c6ae14014a8404b4eea81f2b51f2abd21f6",
+          "bytes": 223902,
+          "archive": "municipios/data/budget-sources/2026-11-29-followup/dolores-ordenanza-7962.pdf",
+          "locator": "Ordenanza 7962, página 1, artículos 1 y 2; página 7: aprobación el 25/11/2025.",
+          "pages": 7,
+          "consultedPages": [
+            1,
+            7
+          ]
+        }
+      ],
+      "components": [],
+      "componentField": "original",
+      "verifiedAt": "2026-11-29"
     },
     {
       "id": "06245",
@@ -4636,63 +4664,26 @@
     },
     {
       "id": "06700",
-      "year": 2025,
+      "year": 2026,
       "asOf": "2025-12-30",
-      "original": null,
-      "current": "31176709373.78",
+      "original": "38825459824.00",
+      "current": null,
       "modifications": null,
-      "scope": "El monto corresponde a los organismos incluidos en el documento municipal. Puede haber hospitales o entes con presupuesto separado. Los giros entre organismos ya incluidos no se cuentan dos veces.",
-      "note": "",
-      "method": "reconciled_objects",
+      "scope": "Presupuesto general de gastos según la ordenanza municipal. No se presume consolidación de organismos no incluidos.",
+      "note": "Monto original sancionado por el Concejo; no se presenta como crédito vigente actualizado.",
+      "method": "published_original",
       "documents": [
         {
-          "url": "https://drive.google.com/uc?export=download&id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV",
-          "sha256": "aae797ca6c0ff7f3651dbcdc26ca523751cd1397dcd3a39fdc9867206f3a6671",
-          "bytes": 598780,
-          "pages": 5,
-          "consultedPages": [
-            1
-          ],
-          "locator": "Evolución de gastos por objeto: total y rubros de la columna Vigente. Se concilia únicamente el crédito anual; no se incorporan columnas de ejecución."
+          "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/",
+          "sha256": "48f9d1fbb6cba361f37f11d667a63dd2e9d44f31c879c4890fae3fecdeb59384",
+          "bytes": 67952,
+          "archive": "municipios/data/budget-sources/2026-11-29-followup/saavedra-ordenanza-7580.html.txt",
+          "locator": "Ordenanza 7580/2025, artículos 1 y 2: presupuesto general de gastos y cálculo de recursos del año 2026; sancionada el 30/12/2025."
         }
       ],
-      "components": [
-        {
-          "label": "Gastos en personal",
-          "amount": "19710353159.75"
-        },
-        {
-          "label": "Bienes de consumo",
-          "amount": "2370055012.77"
-        },
-        {
-          "label": "Servicios no personales",
-          "amount": "3612790548.76"
-        },
-        {
-          "label": "Bienes de uso",
-          "amount": "352340214.23"
-        },
-        {
-          "label": "Transferencias",
-          "amount": "1282563999.37"
-        },
-        {
-          "label": "Activos financieros",
-          "amount": "861996701.16"
-        },
-        {
-          "label": "Servicio de la deuda y disminución de otros pasivos",
-          "amount": "2949983356.35"
-        },
-        {
-          "label": "Otros gastos",
-          "amount": "36626381.39"
-        }
-      ],
-      "componentField": "current",
-      "periodStart": "2025-01-02",
-      "verifiedAt": "2026-10-04"
+      "components": [],
+      "componentField": "original",
+      "verifiedAt": "2026-11-29"
     },
     {
       "id": "06707",
@@ -5176,6 +5167,63 @@
       "componentField": "current",
       "periodStart": "2026-01-01",
       "verifiedAt": "2026-10-04"
+    },
+    {
+      "id": "06778",
+      "year": 2026,
+      "asOf": "2026-06-30",
+      "periodStart": "2026-01-01",
+      "original": null,
+      "current": "63272876691.58",
+      "modifications": null,
+      "scope": "Municipalidad y Concejo incluidos en la situación económico-financiera publicada; no se presume consolidación de otros entes.",
+      "note": "Crédito anual vigente al 30/06/2026, leído visualmente del documento escaneado y conciliado por objeto. Incluye autorizaciones financieras; no equivale al gasto fiscal de la CAIF.",
+      "method": "reconciled_objects",
+      "documents": [
+        {
+          "url": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+          "sha256": "50f3bc1c7750f7f7384c17847d8a174d7b7b08f96a3cbc487bd9b03f191f71c2",
+          "bytes": 210758,
+          "archive": "municipios/data/budget-sources/2026-11-29-followup/sanvicente-sef-junio2026.pdf",
+          "locator": "Página 1 escaneada, columna Vigente del cuadro Evolución de Gastos por Objeto. Se verificó visualmente el total y se sumaron siete componentes; no es devengado ni pagado.",
+          "pages": 2,
+          "consultedPages": [
+            1
+          ]
+        }
+      ],
+      "components": [
+        {
+          "label": "Gastos en personal",
+          "amount": "28350260738.49"
+        },
+        {
+          "label": "Bienes de consumo",
+          "amount": "8410090946.25"
+        },
+        {
+          "label": "Servicios no personales",
+          "amount": "11324029319.18"
+        },
+        {
+          "label": "Bienes de uso",
+          "amount": "9597385864.56"
+        },
+        {
+          "label": "Transferencias",
+          "amount": "5037714198.33"
+        },
+        {
+          "label": "Activos financieros",
+          "amount": "71551761.93"
+        },
+        {
+          "label": "Servicio de la deuda y disminución de otros pasivos",
+          "amount": "481843862.84"
+        }
+      ],
+      "componentField": "current",
+      "verifiedAt": "2026-11-29"
     },
     {
       "id": "06784",
@@ -6181,12 +6229,6 @@
       "note": "Todavía no se incorporó un total anual respaldado por un documento oficial. No se estima a partir de transferencias ni de gastos parciales."
     },
     {
-      "id": "06238",
-      "municipality": "Dolores",
-      "status": "pending",
-      "note": "Todavía no se incorporó un total anual respaldado por un documento oficial. No se estima a partir de transferencias ni de gastos parciales."
-    },
-    {
       "id": "06260",
       "municipality": "Esteban Echeverría",
       "status": "pending",
@@ -6241,16 +6283,72 @@
       "note": "Todavía no se incorporó un total anual respaldado por un documento oficial. No se estima a partir de transferencias ni de gastos parciales."
     },
     {
-      "id": "06778",
-      "municipality": "San Vicente",
-      "status": "pending",
-      "note": "Todavía no se incorporó un total anual respaldado por un documento oficial. No se estima a partir de transferencias ni de gastos parciales."
-    },
-    {
       "id": "06812",
       "municipality": "Tordillo",
       "status": "pending",
       "note": "Todavía no se incorporó un total anual respaldado por un documento oficial. No se estima a partir de transferencias ni de gastos parciales."
+    }
+  ],
+  "previousRecords": [
+    {
+      "id": "06700",
+      "year": 2025,
+      "asOf": "2025-12-30",
+      "original": null,
+      "current": "31176709373.78",
+      "modifications": null,
+      "scope": "El monto corresponde a los organismos incluidos en el documento municipal. Puede haber hospitales o entes con presupuesto separado. Los giros entre organismos ya incluidos no se cuentan dos veces.",
+      "note": "",
+      "method": "reconciled_objects",
+      "documents": [
+        {
+          "url": "https://drive.google.com/uc?export=download&id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV",
+          "sha256": "aae797ca6c0ff7f3651dbcdc26ca523751cd1397dcd3a39fdc9867206f3a6671",
+          "bytes": 598780,
+          "pages": 5,
+          "consultedPages": [
+            1
+          ],
+          "locator": "Evolución de gastos por objeto: total y rubros de la columna Vigente. Se concilia únicamente el crédito anual; no se incorporan columnas de ejecución."
+        }
+      ],
+      "components": [
+        {
+          "label": "Gastos en personal",
+          "amount": "19710353159.75"
+        },
+        {
+          "label": "Bienes de consumo",
+          "amount": "2370055012.77"
+        },
+        {
+          "label": "Servicios no personales",
+          "amount": "3612790548.76"
+        },
+        {
+          "label": "Bienes de uso",
+          "amount": "352340214.23"
+        },
+        {
+          "label": "Transferencias",
+          "amount": "1282563999.37"
+        },
+        {
+          "label": "Activos financieros",
+          "amount": "861996701.16"
+        },
+        {
+          "label": "Servicio de la deuda y disminución de otros pasivos",
+          "amount": "2949983356.35"
+        },
+        {
+          "label": "Otros gastos",
+          "amount": "36626381.39"
+        }
+      ],
+      "componentField": "current",
+      "periodStart": "2025-01-02",
+      "verifiedAt": "2026-10-04"
     }
   ]
 }

@@ -20,6 +20,9 @@ class HistoricalMunicipalAccounts(unittest.TestCase):
                 # statements now support June ranking and a separate September cut.
                 self.assertEqual(m['fiscal']['fin'], '2026-06-30')
                 self.assertEqual(m['fiscalOther']['fin'], '2026-09-30')
+            elif r['id'] == '06778':
+                self.assertEqual(m['fiscal']['fin'], '2026-06-30')
+                self.assertEqual(m['fiscalOther']['fin'], r['fin'])
             else:
                 self.assertIsNone(m['fiscal'])
                 self.assertEqual(m['fiscalOther']['fin'], r['fin'])

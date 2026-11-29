@@ -1,0 +1,219 @@
+{
+  "saavedra-budget": {
+    "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/",
+    "finalUrl": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/",
+    "sha256": "48f9d1fbb6cba361f37f11d667a63dd2e9d44f31c879c4890fae3fecdeb59384",
+    "bytes": 67952,
+    "archive": "outputs\\pendientes-20261129\\sources\\saavedra-budget.html",
+    "links": [
+      {
+        "label": "Institucional",
+        "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/#"
+      },
+      {
+        "label": "Transparencia",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/"
+      },
+      {
+        "label": "Actividad Legislativa",
+        "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/#"
+      },
+      {
+        "label": "Digestos",
+        "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/#"
+      },
+      {
+        "label": "Digesto de Ordenanzas",
+        "url": "https://hcd.saavedra.gob.ar/digesto/"
+      },
+      {
+        "label": "",
+        "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/#"
+      },
+      {
+        "label": "",
+        "url": "https://hcd.saavedra.gob.ar/ordenanzas/7580-2/?print=print"
+      }
+    ]
+  },
+  "dolores-docs": {
+    "url": "https://hcd.mundolores.com.ar/api/Document/page?search=presupuesto&pageNumber=1&pageSize=100&sortBy=fecha&sortOrder=desc",
+    "finalUrl": "https://hcd.mundolores.com.ar/api/Document/page?search=presupuesto&pageNumber=1&pageSize=100&sortBy=fecha&sortOrder=desc",
+    "sha256": "9543f5a3318ca144401c001c4261a65024a5f2a97757d3954cd42574ee11c551",
+    "bytes": 13785,
+    "archive": "outputs\\pendientes-20261129\\sources\\dolores-docs.html",
+    "links": []
+  },
+  "brown-api": {
+    "url": "https://www.brown.gob.ar/wp-json/wp/v2/search?search=presupuesto&per_page=100",
+    "finalUrl": "https://www.brown.gob.ar/wp-json/wp/v2/search?search=presupuesto&per_page=100",
+    "sha256": "dc7b1626b953b5033648badcbdd0c54c573b7a85c7f1051f2ce299179bced1cd",
+    "bytes": 4045,
+    "archive": "outputs\\pendientes-20261129\\sources\\brown-api.html",
+    "links": []
+  },
+  "brown-hcd": {
+    "url": "https://www.hcdabrown.gov.ar/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "lomas-bo": {
+    "url": "https://lomasdezamora.gov.ar/iframe/BoletinOficial.aspx",
+    "finalUrl": "https://lomasdezamora.gov.ar/iframe/BoletinOficial.aspx",
+    "sha256": "f4b01b9a5379f94ca9bd9d2bdb327ea3c4519e9703a56a7fc088b430dac3ab39",
+    "bytes": 407511,
+    "archive": "outputs\\pendientes-20261129\\sources\\lomas-bo.html",
+    "links": [
+      {
+        "label": "Documentación",
+        "url": "https://comunidad.lomasdezamora.gov.ar/"
+      },
+      {
+        "label": "Documentación",
+        "url": "https://comunidad.lomasdezamora.gov.ar/"
+      },
+      {
+        "label": "Documentación",
+        "url": "https://comunidad.lomasdezamora.gov.ar/"
+      },
+      {
+        "label": "Documentación",
+        "url": "https://comunidad.lomasdezamora.gov.ar/"
+      },
+      {
+        "label": "Boletín Oficial",
+        "url": "https://lomasdezamora.gov.ar/iframe/BoletinOficial.aspx"
+      }
+    ]
+  },
+  "arenales-home": {
+    "url": "https://generalarenales.gob.ar/",
+    "finalUrl": "https://www.generalarenales.gob.ar/?doing_wp_cron=1795955000.8371479511260986328125",
+    "sha256": "e2da9697817b2720daeda8d0865466b3c233f03a478b446726f93119b9b59b49",
+    "bytes": 123940,
+    "archive": "outputs\\pendientes-20261129\\sources\\arenales-home.html",
+    "links": []
+  },
+  "maipu-home": {
+    "url": "https://maipu.gob.ar/",
+    "finalUrl": "https://maipu.gob.ar/",
+    "sha256": "1945ef4dbd19aa135538ca5def5b6e00c32aabc7642c4be5f955a5c0c4b14aa4",
+    "bytes": 293159,
+    "archive": "outputs\\pendientes-20261129\\sources\\maipu-home.html",
+    "links": [
+      {
+        "label": "Boleto Digital",
+        "url": "https://vps.infogov.com.ar/rentas/maipu/#/public/home"
+      },
+      {
+        "label": "Maipú aprobó por unanimidad su Presupuesto 2027 sin tomar nueva deuda",
+        "url": "https://maipu.gob.ar/noticia.php?id=24"
+      },
+      {
+        "label": "Boleto Digital",
+        "url": "https://vps.infogov.com.ar/rentas/maipu/#/public/home"
+      }
+    ]
+  },
+  "sanvicente-home": {
+    "url": "https://www.sanvicente.gob.ar/",
+    "finalUrl": "https://www.sanvicente.gob.ar/",
+    "sha256": "6dfefe430b500b414393db1f26f229a9e64ed843f590b5d3ed4548aeaf9b1872",
+    "bytes": 28497,
+    "archive": "outputs\\pendientes-20261129\\sources\\sanvicente-home.html",
+    "links": [
+      {
+        "label": "Oportunidad única hasta fin de año!! \r\n           100% de quita en intereses y multas \r\n           Planes online, opciones presenciales y beneficios acumulables para ordenar tus tasas antes de fin de año.",
+        "url": "https://www.sanvicente.gob.ar/campanas/rentas-2026/track.php?campania=home-slide-beneficios-tasas&accion=landing_general&dest=https%3A%2F%2Fwww.sanvicente.gob.ar%2Fcampanas%2Frentas-2026%2Fbeneficios-tasas-municipales.html"
+      },
+      {
+        "label": "",
+        "url": "https://www.sanvicente.gob.ar/campanas/rentas-2026/track.php?campania=home-slide-beneficios-tasas&accion=landing_general&dest=https%3A%2F%2Fwww.sanvicente.gob.ar%2Fcampanas%2Frentas-2026%2Fbeneficios-tasas-municipales.html"
+      },
+      {
+        "label": "Hasta 50% \r\n           30% buen contribuyente + 15% débito + 5% boleta electrónica",
+        "url": "https://www.sanvicente.gob.ar/campanas/rentas-2026/track.php?campania=home-slide-beneficios-tasas&accion=landing_general&dest=https%3A%2F%2Fwww.sanvicente.gob.ar%2Fcampanas%2Frentas-2026%2Fbeneficios-tasas-municipales.html"
+      },
+      {
+        "label": "â†—",
+        "url": "https://www.sanvicente.gob.ar/agenda-vencimientos-2026.html"
+      },
+      {
+        "label": "Ver calendario completo",
+        "url": "https://www.sanvicente.gob.ar/agenda-vencimientos-2026.html"
+      }
+    ]
+  },
+  "saavedra-transp": {
+    "url": "https://hcd.saavedra.gob.ar/transparencia/",
+    "finalUrl": "https://hcd.saavedra.gob.ar/transparencia/",
+    "sha256": "76cb8dcaeedcb3a7bd5b7e2a183d4b1ee30bae3a98328f2f5fa638f4b02b6877",
+    "bytes": 77760,
+    "archive": "outputs\\pendientes-20261129\\sources\\saavedra-transp.html",
+    "links": [
+      {
+        "label": "Institucional",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/#"
+      },
+      {
+        "label": "Transparencia",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/"
+      },
+      {
+        "label": "Actividad Legislativa",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/#"
+      },
+      {
+        "label": "Digestos",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/#"
+      },
+      {
+        "label": "Digesto de Ordenanzas",
+        "url": "https://hcd.saavedra.gob.ar/digesto/"
+      },
+      {
+        "label": "",
+        "url": "https://hcd.saavedra.gob.ar/transparencia/#"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/10/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/11/ejecucion-gastos-hcd-31-10-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 30/09/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/10/ejecucion-gastos-hcd-30-09-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/08/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/09/ejecucion-gastos-hcd-31-08-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/07/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/09/HCD-Ejecucion-presupuestaria-al-31-07-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 30/06/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/ejecucion-gastos-hcd-30-06-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/05/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/HCD-Ejecucion-presupuestaria-al-31-05-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 30/04/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/HCD-Ejecucion-presupuestaria-al-30-04-2026-copia.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/03/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/ejecucion-gastos-hcd-31-03-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 28/02/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/HCD-Ejecucion-presupuestaria-al-28-02-2026.pdf"
+      },
+      {
+        "label": "Estado de ejecución presupuestaria al 31/01/2026",
+        "url": "https://hcd.saavedra.gob.ar/wp-content/uploads/2026/07/HCD-Ejecucion-presupuestaria-al-31-01-2026.pdf"
+      }
+    ]
+  }
+}

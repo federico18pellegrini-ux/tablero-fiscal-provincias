@@ -25,7 +25,7 @@ class AnnualBudgets(unittest.TestCase):
         _, coverage = apply_annual_budgets(municipalities, REGISTER)
         self.assertEqual(coverage, self.data['annualBudgetCoverage'])
         self.assertEqual(coverage['verifiedAt'], self.audit['verifiedAt'])
-        self.assertEqual((coverage['available'], coverage['currentYear'], coverage['historical'], coverage['pending']), (121, 117, 4, 14))
+        self.assertEqual((coverage['available'], coverage['currentYear'], coverage['historical'], coverage['pending']), (123, 120, 3, 12))
         self.assertIsNone(municipalities['06028']['annualBudget'])
         for m in municipalities.values():
             b = m['annualBudget']

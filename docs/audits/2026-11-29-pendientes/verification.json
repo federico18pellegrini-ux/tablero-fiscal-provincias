@@ -1,0 +1,59 @@
+{
+  "python_tests": 218,
+  "node_tests": 169,
+  "all_pass": true,
+  "reports": {
+    "municipalities": 135,
+    "full_and_brief": 270,
+    "brief_pages": 3
+  },
+  "browser": [
+    {
+      "width": 320,
+      "municipalities": 4,
+      "fiscalRanking": 89,
+      "budgetJuneRanking": 83,
+      "budgetOriginalRanking": 35,
+      "pdfDownload": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "municipalities": 4,
+      "fiscalRanking": 89,
+      "budgetJuneRanking": 83,
+      "budgetOriginalRanking": 35,
+      "pdfDownload": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "municipalities": 4,
+      "fiscalRanking": 89,
+      "budgetJuneRanking": 83,
+      "budgetOriginalRanking": 35,
+      "pdfDownload": true,
+      "noOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "municipalities": 4,
+      "fiscalRanking": 89,
+      "budgetJuneRanking": 83,
+      "budgetOriginalRanking": 35,
+      "pdfDownload": true,
+      "noOverflow": true,
+      "errors": []
+    }
+  ],
+  "visual_pages": [
+    "Pila 1 y 2",
+    "San Vicente 1 y 2",
+    "Dolores 2",
+    "Saavedra 2"
+  ],
+  "source_scope": "Dos CAIF nuevas y tres presupuestos; no se afirma conciliación de todos los originales municipales."
+}

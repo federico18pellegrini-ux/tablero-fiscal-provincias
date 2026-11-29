@@ -1,0 +1,124 @@
+{
+  "dolores-budget": {
+    "url": "https://hcd.mundolores.com.ar/api/Document/GetPdf?ordenanzaId=7814",
+    "finalUrl": "https://hcd.mundolores.com.ar/api/Document/GetPdf?ordenanzaId=7814",
+    "sha256": "35c1c66098aed12eda005e1671b38c6ae14014a8404b4eea81f2b51f2abd21f6",
+    "bytes": 223902,
+    "archive": "outputs\\pendientes-20261129\\sources\\dolores-budget.pdf",
+    "links": []
+  },
+  "dolores-meta": {
+    "url": "https://hcd.mundolores.com.ar/api/Document/document/7814",
+    "finalUrl": "https://hcd.mundolores.com.ar/api/Document/document/7814",
+    "sha256": "079c3b60407bda336761f4a8bb2be6126ad3c0a516a3e9c4ee546925745f6c3e",
+    "bytes": 288,
+    "archive": "outputs\\pendientes-20261129\\sources\\dolores-meta.html",
+    "links": []
+  },
+  "dolores-modification": {
+    "url": "https://hcd.mundolores.com.ar/api/Document/GetPdf?ordenanzaId=7890",
+    "finalUrl": "https://hcd.mundolores.com.ar/api/Document/GetPdf?ordenanzaId=7890",
+    "sha256": "6a18e38a693712fa9354469bec0b208f99bf7b95ccf3e5537ef8d005c5395e06",
+    "bytes": 253535,
+    "archive": "outputs\\pendientes-20261129\\sources\\dolores-modification.pdf",
+    "links": []
+  },
+  "lomas-files": {
+    "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx",
+    "finalUrl": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx",
+    "sha256": "857c48520a03a88e8bc5cd1b3a836b93b38fe9a1700820bcce3ceb5101ee1206",
+    "bytes": 22539,
+    "archive": "outputs\\pendientes-20261129\\sources\\lomas-files.html",
+    "links": [
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      }
+    ]
+  },
+  "arenales-search": {
+    "url": "https://www.generalarenales.gob.ar/?s=presupuesto",
+    "finalUrl": "https://www.generalarenales.gob.ar/?s=presupuesto",
+    "sha256": "9f8db61b9f9393ffac54e35bc0971794698dfd0086a173ea92c34774e4f62272",
+    "bytes": 61422,
+    "archive": "outputs\\pendientes-20261129\\sources\\arenales-search.html",
+    "links": [
+      {
+        "label": "Gobierno",
+        "url": "https://www.generalarenales.gob.ar/?s=presupuesto#"
+      },
+      {
+        "label": "Áreas",
+        "url": "https://www.generalarenales.gob.ar/?s=presupuesto#"
+      },
+      {
+        "label": "Servicios",
+        "url": "https://www.generalarenales.gob.ar/?s=presupuesto#"
+      },
+      {
+        "label": "",
+        "url": "https://www.generalarenales.gob.ar/?s=presupuesto#"
+      },
+      {
+        "label": "Presupuesto",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/"
+      },
+      {
+        "label": "Presupuesto de Gastos Anual",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2025/03/Presupuestos-de-Gastos-2025.pdf"
+      },
+      {
+        "label": "Programación de Recursos",
+        "url": "https://www.generalarenales.gob.ar/wp-content/uploads/2025/03/Presupuestos-de-Recursos-2025.pdf"
+      },
+      {
+        "label": "Presupuesto de Gastos Anual",
+        "url": "http://www.generalarenales.gob.ar/wp-content/uploads/2024/05/00-Presupuesto-Gastos-2024.pdf"
+      },
+      {
+        "label": "Situación Económico - Financiera",
+        "url": "http://www.generalarenales.gob.ar/wp-content/uploads/2024/05/06-Sit-econom-financiera-2024-03.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e...",
+        "url": "http://www.generalarenales.gob.ar/wp-content/uploads/2024/05/00-Ordenanza-fiscal-e-impositiva-2024.pdf"
+      },
+      {
+        "label": "Read more +",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/"
+      }
+    ]
+  },
+  "arenales-transparencia": {
+    "url": "https://www.generalarenales.gob.ar/transparencia",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "brown-digesto": {
+    "url": "https://www.hcdalmirantebrown.gob.ar/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "maipu-ba": {
+    "url": "https://maipu.gba.gob.ar/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  }
+}

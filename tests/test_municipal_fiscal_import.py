@@ -42,7 +42,7 @@ class MunicipalFiscalImportTests(unittest.TestCase):
         self.assertEqual(self.rows['06469']['fiscalOther']['fin'], '2026-09-30')
         self.assertIsNone(self.rows['06294']['fiscal'])
         self.assertEqual(self.rows['06294']['fiscalOther']['fin'], '2024-03-31')
-        for ident in ['06630', '06760']:
+        for ident in ['06760']:
             self.assertIsNone(self.rows[ident]['fiscal'])
             self.assertNotIn('resultado_financiero', self.rows[ident]['fiscalExecution'])
 

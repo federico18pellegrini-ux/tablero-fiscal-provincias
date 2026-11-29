@@ -1,0 +1,60 @@
+{
+  "sanvicente-sef": {
+    "url": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+    "finalUrl": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+    "sha256": "50f3bc1c7750f7f7384c17847d8a174d7b7b08f96a3cbc487bd9b03f191f71c2",
+    "bytes": 210758,
+    "archive": "outputs\\pendientes-20261129\\sources\\sanvicente-sef.pdf",
+    "links": []
+  },
+  "maipu-finanzas": {
+    "url": "https://www.maipu-gba.gob.ar/",
+    "finalUrl": "https://www.maipu-gba.gob.ar/",
+    "sha256": "df07f8e94f58ac74368950c8fb497ec4c291b9b2cacafda232066bf5a60d1550",
+    "bytes": 30425,
+    "archive": "outputs\\pendientes-20261129\\sources\\maipu-finanzas.html",
+    "links": [
+      {
+        "label": "Boletín Oficial",
+        "url": "https://www.maipu-gba.gob.ar/?q=boletines-oficiales"
+      }
+    ]
+  },
+  "lomas-sef-search": {
+    "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx",
+    "finalUrl": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx",
+    "sha256": "857c48520a03a88e8bc5cd1b3a836b93b38fe9a1700820bcce3ceb5101ee1206",
+    "bytes": 22539,
+    "archive": "outputs\\pendientes-20261129\\sources\\lomas-sef-search.html",
+    "links": [
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      },
+      {
+        "label": "",
+        "url": "https://formularios.lomasdezamora.gov.ar/BoletinOficial.aspx"
+      }
+    ]
+  },
+  "pila-economia": {
+    "url": "https://pila.gob.ar/situacion-economico-financiera/",
+    "error": "HTTP Error 404: Not Found"
+  }
+}

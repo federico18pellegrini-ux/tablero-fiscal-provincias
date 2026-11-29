@@ -19,3 +19,6 @@ data/authorities/* -text
 
 # Archived official HTML is preserved byte-for-byte, including source whitespace.
 nacion/data/rigi-sources/bo-res-*.html.txt binary
+
+municipios/data/budget-sources/2026-11-29-followup/* -text
+municipios/data/budget-sources/2026-11-29-followup/*.html.txt binary

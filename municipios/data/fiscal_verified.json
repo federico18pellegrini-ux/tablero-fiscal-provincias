@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "verifiedAt": "2026-11-19",
+  "verifiedAt": "2026-11-29",
   "periodEnd": "2026-06-30",
   "currency": "ARS",
   "priceBasis": "nominal",
@@ -1622,6 +1622,75 @@
       "verifiedAt": "2026-10-04"
     },
     {
+      "id": "06466",
+      "inicio": "2026-01-01",
+      "fin": "2026-06-30",
+      "method": "published_caif",
+      "scope": "Organismos incluidos en el resumen oficial municipal. No se presume consolidación de otros entes.",
+      "landingUrl": "https://lezama.gov.ar/situacion-financiera/",
+      "amounts": {
+        "ingresos_corrientes": "4935552783.42",
+        "gastos_corrientes": "4843064347.96",
+        "ingresos_capital": "2319076.67",
+        "gastos_capital": "42321163.88",
+        "ingresos_totales": "4937871860.09",
+        "gastos_totales": "4885385511.84",
+        "resultado_financiero": "52486348.25",
+        "personal_devengado": "3206639202.67"
+      },
+      "documents": [
+        {
+          "url": "https://lezama.gov.ar/wp-content/uploads/2026/07/Resena-Anual-2026.-1%C2%B0-Semestre.xlsx",
+          "sha256": "f359818189319e407c370b374ca6395bc1e391ea1a72367655e99757367e110b",
+          "bytes": 47945,
+          "locator": "Hoja Situación Económico-Financiera: CAIF J13:J26; personal G30; crédito vigente D30:D36. Valores calculados guardados por el emisor; identidades verificadas al centavo.",
+          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/lezama-resena.xlsx",
+          "format": "xlsx",
+          "consultedSheets": [
+            {
+              "sheet": "Situación Económico-Financiera",
+              "range": "B8:J36"
+            }
+          ]
+        }
+      ],
+      "note": "CAIF oficial del primer semestre conciliada al centavo. Se excluyen las aplicaciones financieras del gasto fiscal; el total presupuestario devengado es $5.124.142.760,80.",
+      "verifiedAt": "2026-11-19"
+    },
+    {
+      "id": "06469",
+      "inicio": "2026-01-02",
+      "fin": "2026-06-30",
+      "method": "published_caif",
+      "scope": "Organismos incluidos en el resumen oficial municipal. No se presume consolidación de otros entes.",
+      "landingUrl": "https://lincoln.gob.ar/transparencia/transparencia-fiscal",
+      "amounts": {
+        "ingresos_corrientes": "18184514535.74",
+        "gastos_corrientes": "28557662673.74",
+        "ingresos_capital": "337679949.80",
+        "gastos_capital": "815807560.24",
+        "ingresos_totales": "18522194485.54",
+        "gastos_totales": "29373470233.98",
+        "resultado_financiero": "-10851275748.44",
+        "personal_devengado": "19175932411.54"
+      },
+      "documents": [
+        {
+          "url": "https://mi.lincoln.gob.ar/modules/transparencia-fiscal/public.php?action=file&uuid=0f4a2fed-83bc-4b70-93ff-b1cc8aa72741",
+          "sha256": "352e2604fdea2b43babd54a30bf25a95bd762895a3dca812d0bcceb6dc8856e6",
+          "bytes": 362989,
+          "locator": "CAIF y personal devengado del semestre, contrastados visualmente.",
+          "pages": 8,
+          "consultedPages": [
+            1
+          ],
+          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/lincoln-38.pdf"
+        }
+      ],
+      "note": "CAIF conciliada al centavo. El total fiscal excluye aplicaciones financieras y operaciones extrapresupuestarias.",
+      "verifiedAt": "2026-11-19"
+    },
+    {
       "id": "06476",
       "inicio": "2026-01-02",
       "fin": "2026-06-30",
@@ -2039,6 +2108,39 @@
       ],
       "note": "Importes de la CAIF publicados por el municipio; ingresos, gastos y resultado conciliados al centavo.",
       "verifiedAt": "2026-09-07"
+    },
+    {
+      "id": "06630",
+      "inicio": "2026-01-01",
+      "fin": "2026-06-30",
+      "method": "published_caif",
+      "scope": "Situación económico-financiera municipal publicada. No se presume consolidación de entes no incluidos.",
+      "landingUrl": "https://pila.gob.ar/digesto.php",
+      "amounts": {
+        "ingresos_corrientes": "7247660656.43",
+        "gastos_corrientes": "7008871489.62",
+        "ingresos_capital": "399731540.24",
+        "gastos_capital": "543182876.43",
+        "ingresos_totales": "7647392196.67",
+        "gastos_totales": "7552054366.05",
+        "resultado_financiero": "95337830.62",
+        "personal_devengado": "3753241016.15"
+      },
+      "documents": [
+        {
+          "url": "https://pila.gob.ar/descargar_digesto.php?id=23",
+          "sha256": "c57e20fa42f16082d2eb0bbc3acc6ce168981fcfc13ce8ae6aaa0959ccc610d7",
+          "bytes": 342196,
+          "archive": "municipios/data/budget-sources/2026-11-29-followup/pila-sef-junio2026.pdf",
+          "locator": "Página 1, Cuenta Ahorro Inversión Financiamiento: importes corrientes, capital, totales y resultado; Personal en columna Devengado. Encabezado enero-junio 2026, emitido el 21/10/2026.",
+          "pages": 2,
+          "consultedPages": [
+            1
+          ]
+        }
+      ],
+      "note": "CAIF publicada y conciliada al centavo. El gasto fiscal de $7.552.054.366,05 se distingue del gasto presupuestario devengado de $8.108.901.106,97; no se añaden aplicaciones financieras al gasto fiscal.",
+      "verifiedAt": "2026-11-29"
     },
     {
       "id": "06638",
@@ -2574,6 +2676,39 @@
         }
       ],
       "verifiedAt": "2026-09-07"
+    },
+    {
+      "id": "06778",
+      "inicio": "2026-01-01",
+      "fin": "2026-06-30",
+      "method": "published_caif",
+      "scope": "Situación económico-financiera municipal publicada. No se presume consolidación de entes no incluidos.",
+      "landingUrl": "https://www.sanvicente.gob.ar/",
+      "amounts": {
+        "ingresos_corrientes": "30034785584.63",
+        "gastos_corrientes": "27840909146.67",
+        "ingresos_capital": "3691320696.55",
+        "gastos_capital": "4347530735.60",
+        "ingresos_totales": "33726106281.18",
+        "gastos_totales": "32188439882.27",
+        "resultado_financiero": "1537666398.91",
+        "personal_devengado": "15904497101.95"
+      },
+      "documents": [
+        {
+          "url": "https://www.sanvicente.gob.ar/documentos/SITUACION%20ECONOMICA%20FINANCIERA%20DEL%2001-01-2026%20A%2030-06-2026.pdf",
+          "sha256": "50f3bc1c7750f7f7384c17847d8a174d7b7b08f96a3cbc487bd9b03f191f71c2",
+          "bytes": 210758,
+          "archive": "municipios/data/budget-sources/2026-11-29-followup/sanvicente-sef-junio2026.pdf",
+          "locator": "Página 1 escaneada, CAIF: ingresos, gastos corrientes y de capital, totales y resultado. Personal: columna Devengado del cuadro por objeto. Transcripción visual y conciliación al centavo.",
+          "pages": 2,
+          "consultedPages": [
+            1
+          ]
+        }
+      ],
+      "note": "Documento escaneado firmado. Transcripción visual; tres identidades fiscales conciliadas al centavo. Se conserva el antecedente de otro período sin sumarlo al semestre.",
+      "verifiedAt": "2026-11-29"
     },
     {
       "id": "06791",
@@ -3306,75 +3441,6 @@
       ],
       "note": "Resultado transcripto de la CAIF y conciliado con sus ingresos y gastos. Lectura visual de documento escaneado.",
       "verifiedAt": "2026-09-07"
-    },
-    {
-      "id": "06466",
-      "inicio": "2026-01-01",
-      "fin": "2026-06-30",
-      "method": "published_caif",
-      "scope": "Organismos incluidos en el resumen oficial municipal. No se presume consolidación de otros entes.",
-      "landingUrl": "https://lezama.gov.ar/situacion-financiera/",
-      "amounts": {
-        "ingresos_corrientes": "4935552783.42",
-        "gastos_corrientes": "4843064347.96",
-        "ingresos_capital": "2319076.67",
-        "gastos_capital": "42321163.88",
-        "ingresos_totales": "4937871860.09",
-        "gastos_totales": "4885385511.84",
-        "resultado_financiero": "52486348.25",
-        "personal_devengado": "3206639202.67"
-      },
-      "documents": [
-        {
-          "url": "https://lezama.gov.ar/wp-content/uploads/2026/07/Resena-Anual-2026.-1%C2%B0-Semestre.xlsx",
-          "sha256": "f359818189319e407c370b374ca6395bc1e391ea1a72367655e99757367e110b",
-          "bytes": 47945,
-          "locator": "Hoja Situación Económico-Financiera: CAIF J13:J26; personal G30; crédito vigente D30:D36. Valores calculados guardados por el emisor; identidades verificadas al centavo.",
-          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/lezama-resena.xlsx",
-          "format": "xlsx",
-          "consultedSheets": [
-            {
-              "sheet": "Situación Económico-Financiera",
-              "range": "B8:J36"
-            }
-          ]
-        }
-      ],
-      "note": "CAIF oficial del primer semestre conciliada al centavo. Se excluyen las aplicaciones financieras del gasto fiscal; el total presupuestario devengado es $5.124.142.760,80.",
-      "verifiedAt": "2026-11-19"
-    },
-    {
-      "id": "06469",
-      "inicio": "2026-01-02",
-      "fin": "2026-06-30",
-      "method": "published_caif",
-      "scope": "Organismos incluidos en el resumen oficial municipal. No se presume consolidación de otros entes.",
-      "landingUrl": "https://lincoln.gob.ar/transparencia/transparencia-fiscal",
-      "amounts": {
-        "ingresos_corrientes": "18184514535.74",
-        "gastos_corrientes": "28557662673.74",
-        "ingresos_capital": "337679949.80",
-        "gastos_capital": "815807560.24",
-        "ingresos_totales": "18522194485.54",
-        "gastos_totales": "29373470233.98",
-        "resultado_financiero": "-10851275748.44",
-        "personal_devengado": "19175932411.54"
-      },
-      "documents": [
-        {
-          "url": "https://mi.lincoln.gob.ar/modules/transparencia-fiscal/public.php?action=file&uuid=0f4a2fed-83bc-4b70-93ff-b1cc8aa72741",
-          "sha256": "352e2604fdea2b43babd54a30bf25a95bd762895a3dca812d0bcceb6dc8856e6",
-          "bytes": 362989,
-          "locator": "CAIF y personal devengado del semestre, contrastados visualmente.",
-          "pages": 8,
-          "consultedPages": [
-            1
-          ],
-          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/lincoln-38.pdf"
-        }
-      ],
-      "note": "CAIF conciliada al centavo. El total fiscal excluye aplicaciones financieras y operaciones extrapresupuestarias.",
-      "verifiedAt": "2026-11-19"
     }
   ],
   "budgetExecutions": [
@@ -3468,59 +3534,6 @@
         "supplier_advances": "5266544986.17",
         "note": "Se corroboraron las fuentes financieras, los pagos de pasivos anteriores y los anticipos. Las planillas por objeto y programa no publican la clasificación económica completa: los insumos y servicios destinados a obras no se pueden asignar íntegramente a gasto corriente sin más respaldo. El nombre de algunos archivos dice cuarto trimestre, pero sus encabezados corresponden a enero–marzo de 2026."
       }
-    },
-    {
-      "id": "06630",
-      "inicio": "2026-01-01",
-      "fin": "2026-06-30",
-      "method": "published_budget_execution",
-      "scope": "Ejecución presupuestaria oficial. Falta la clasificación económica del gasto y la separación de aplicaciones financieras para completar la CAIF.",
-      "landingUrl": "https://pila.gob.ar/digesto.php",
-      "amounts": {
-        "recursos_presupuestarios_percibidos": "7647392196.67",
-        "gastos_presupuestarios_devengados": "8108901106.97",
-        "gastos_presupuestarios_pagados": "7594338264.57",
-        "presupuesto_vigente": "21682318981.82"
-      },
-      "documents": [
-        {
-          "url": "https://pila.gob.ar/descargar_digesto.php?id=11",
-          "sha256": "98cdd8d604c089a5d2a7928049cf30f0a854108fb4bdd561ea9fa98ebd66f603",
-          "bytes": 451315,
-          "locator": "Recursos percibidos, total general al 30/06/2026.",
-          "pages": 8,
-          "consultedPages": [
-            1,
-            8
-          ],
-          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-rec.pdf"
-        },
-        {
-          "url": "https://pila.gob.ar/descargar_digesto.php?id=12",
-          "sha256": "411dc5f974947248c782bdc2e65d1f0c4026dc3c8c1c9ef7d68e5c4c95c653b1",
-          "bytes": 747183,
-          "locator": "Totales generales devengado, pagado y presupuesto vigente.",
-          "pages": 59,
-          "consultedPages": [
-            1,
-            59
-          ],
-          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-gas.pdf"
-        },
-        {
-          "url": "https://pila.gob.ar/descargar_digesto.php?id=13",
-          "sha256": "adb109c15f89f07b1292065a226a5f5a5b61da3c89498523a888771623893f55",
-          "bytes": 396180,
-          "locator": "Contraste de los totales de gastos por finalidad y función.",
-          "pages": 2,
-          "consultedPages": [
-            1,
-            2
-          ],
-          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-fun.pdf"
-        }
-      ],
-      "verifiedAt": "2026-11-19"
     }
   ],
   "otherPeriods": [
@@ -5273,5 +5286,60 @@
       "verifiedAt": "2026-11-19"
     }
   ],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-11-29",
+  "previousBudgetExecutions": [
+    {
+      "id": "06630",
+      "inicio": "2026-01-01",
+      "fin": "2026-06-30",
+      "method": "published_budget_execution",
+      "scope": "Ejecución presupuestaria oficial. Falta la clasificación económica del gasto y la separación de aplicaciones financieras para completar la CAIF.",
+      "landingUrl": "https://pila.gob.ar/digesto.php",
+      "amounts": {
+        "recursos_presupuestarios_percibidos": "7647392196.67",
+        "gastos_presupuestarios_devengados": "8108901106.97",
+        "gastos_presupuestarios_pagados": "7594338264.57",
+        "presupuesto_vigente": "21682318981.82"
+      },
+      "documents": [
+        {
+          "url": "https://pila.gob.ar/descargar_digesto.php?id=11",
+          "sha256": "98cdd8d604c089a5d2a7928049cf30f0a854108fb4bdd561ea9fa98ebd66f603",
+          "bytes": 451315,
+          "locator": "Recursos percibidos, total general al 30/06/2026.",
+          "pages": 8,
+          "consultedPages": [
+            1,
+            8
+          ],
+          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-rec.pdf"
+        },
+        {
+          "url": "https://pila.gob.ar/descargar_digesto.php?id=12",
+          "sha256": "411dc5f974947248c782bdc2e65d1f0c4026dc3c8c1c9ef7d68e5c4c95c653b1",
+          "bytes": 747183,
+          "locator": "Totales generales devengado, pagado y presupuesto vigente.",
+          "pages": 59,
+          "consultedPages": [
+            1,
+            59
+          ],
+          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-gas.pdf"
+        },
+        {
+          "url": "https://pila.gob.ar/descargar_digesto.php?id=13",
+          "sha256": "adb109c15f89f07b1292065a226a5f5a5b61da3c89498523a888771623893f55",
+          "bytes": 396180,
+          "locator": "Contraste de los totales de gastos por finalidad y función.",
+          "pages": 2,
+          "consultedPages": [
+            1,
+            2
+          ],
+          "archive": "municipios/data/fiscal-sources/2026-11-19-followup/pila-fun.pdf"
+        }
+      ],
+      "verifiedAt": "2026-11-19"
+    }
+  ]
 }
