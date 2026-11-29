@@ -16,3 +16,6 @@ nacion/data/tax-sources/* -text
 
 nacion/data/rigi-sources/* -text
 data/authorities/* -text
+
+# Archived official HTML is preserved byte-for-byte, including source whitespace.
+nacion/data/rigi-sources/bo-res-*.html.txt binary

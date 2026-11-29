@@ -88,7 +88,31 @@ def build():
             checked_status='Aprobación contrastada en el Boletín Oficial',
             fiscal_cost_2027=None,annual_investment_2027_usd_millions=None,
             dividend_reduction_from='2033-10-14')
+    approval_updates=json.loads((SRC/'additional-approvals.json').read_text(encoding='utf8'))
+    for item in approval_updates['records']:
+        item=dict(item)
+        filename=item.pop('resolution_source'); tokens=item.pop('legal_amount_tokens',[])
+        act=plain((SRC/filename).read_text(encoding='utf8'))
+        assert item['id'] not in registry and item['resolution'] in act and item['name'] in act
+        assert 'ARTÍCULO 1' in act and all(token in act for token in tokens)
+        published_amount=float(tokens[0].split('USD ')[1].replace('.',''))/1e6
+        assert abs(published_amount-item['investment_usd_millions'])<1e-8
+        item.update(source_url=urls[filename],resolution_url=urls[filename],resolution_file='data/rigi-sources/'+filename,
+                    checked_status='Aprobación contrastada en el Boletín Oficial',fiscal_cost_2027=None)
+        item.setdefault('annual_investment_2027_usd_millions',None)
+        date=dt.date.fromisoformat(item['accession_date'])
+        assert date<=dt.date.fromisoformat(item['published'])
+        month_name=next(name for name,number in MONTHS.items() if number==date.month)
+        assert f'{date.day} de {month_name} de {date.year}' in act
+        item['dividend_reduction_from']=date.replace(year=date.year+7).isoformat()
+        if item.get('stages_usd_millions'):
+            assert abs(item['investment_usd_millions']-sum(item['stages_usd_millions'])-item['stages_rounding_difference_usd_millions'])<1e-8
+        registry[item['id']]=item
     projects=sorted(registry.values(),key=lambda x:(x['published'],x['id']))
+    current_raw=(SRC/'registry-gviz-2026-11-29.json').read_text(encoding='utf8')
+    current_registry,_=json.JSONDecoder().raw_decode(current_raw[current_raw.index('{'):])
+    current_rows=current_registry['table']['rows'][2:]
+    assert len({row['c'][1]['v'].strip() for row in current_rows})==len(projects)
     assert all(p['accession_date'] for p in projects)
     assert min(p['dividend_reduction_from'] for p in projects)>='2031-01-01'
     incentives=plain((SRC/'arca-incentives.html').read_text(encoding='utf8'))
@@ -111,14 +135,15 @@ def build():
         scenarios.append(dict(name=name,import_share=imports,incremental_share=additional,tariff=rate,
             import_base_usd_millions=annual*imports*additional,
             cost_usd_millions=customs_cost(annual,imports,additional,rate)))
-    return dict(schema_version=1,reviewed='2026-11-14',year=2027,
+    return dict(schema_version=1,reviewed=approval_updates['reviewed'],year=2027,
         estimate_status='Escenarios condicionales de derechos de importación; no estimación del costo total',
         official_fiscal_cost_2027=None,total_estimated_cost_2027=None,
-        registry=dict(raw_territorial_rows=len(rows)-2,project_count=len(projects),
+        registry=dict(raw_territorial_rows=len(current_rows),baseline_territorial_rows=len(rows)-2,project_count=len(projects),
             investment_usd_millions=sum(p['investment_usd_millions'] for p in projects),
             last_publication=max(p['published'] for p in projects),projects=projects,
-            method='Se cuenta cada resolución una vez. El registro de Economía informa montos redondeados. Para las dos altas del 13 de noviembre se suman los activos computables declarados en el Boletín Oficial. Son montos de los planes, sin identificar ejecución ni bases tributarias anuales.'),
+            method='Se cuenta cada resolución una vez. Los 27 registros iniciales conservan el corte y los montos redondeados de Economía; las cuatro altas posteriores usan activos computables declarados en el Boletín Oficial. Un proyecto con dos VPU o dos provincias no se duplica. Las etapas de Argentina LNG suman USD 1 millón menos que el total declarado: se conserva este último. Son planes, no ejecución ni bases tributarias anuales.'),
         customs=dict(investment_2027_usd_millions=annual,scenarios=scenarios,
+            plan_vintage='2026-11-01',plan_review_status='Último calendario sectorial archivado. La consulta del 29/11 devolvió HTTP 403; no se presume actualizado con las 31 aprobaciones.',
             formula='Plan anual × proporción importada × proporción que pagaría arancel sin RIGI × arancel medio contrafactual',
             assumptions='Las tres proporciones/tasas son supuestos de sensibilidad, no datos observados ni un intervalo estadístico. La proporción que pagaría descuenta arancel cero, origen Mercosur y exenciones previas, entre ellas Ley 24.196. No incluye tasa de estadística ni otros impuestos.',
             scope='Solo derechos de importación de las compras supuestas del plan sectorial 2027. No se reparte el monto por proyecto sin cronograma y NCM.'),
@@ -128,7 +153,7 @@ def build():
             dict(name='Amortización acelerada',kind='Diferimiento',value=None,reading='Adelanta deducciones; depende de activos, vida útil, quebrantos y ganancias disponibles. No sumar el adelanto como pérdida definitiva.'),
             dict(name='IVA',kind='Diferimiento y efecto financiero',value=None,reading='Certificados evitan financiar ciertos créditos. Hace falta el saldo y el plazo de recupero sin RIGI; no imputar 21% de la inversión como costo definitivo.'),
             dict(name='Derechos de exportación',kind='Renuncia luego del plazo legal',value=None,reading='Dos años desde adhesión para exportación estratégica y tres para los demás. Además hacen falta exportaciones propias y alícuota vigente por producto.'),
-            dict(name='Dividendos: baja de 7% a 3,5%',kind='Beneficio futuro',value=0,reading='La reducción requiere siete años desde adhesión. Ninguno de estos 27 proyectos cumple ese plazo en 2027. Este cero se limita a esa reducción, no al costo del RIGI.'),
+            dict(name='Dividendos: baja de 7% a 3,5%',kind='Beneficio futuro',value=0,reading=f'La reducción requiere siete años desde adhesión. Ninguno de estos {len(projects)} proyectos cumple ese plazo en 2027. Este cero se limita a esa reducción, no al costo del RIGI.'),
             dict(name='Crédito por débitos y créditos y pagos al exterior',kind='Base adicional pendiente',value=None,reading='Requiere pagos bancarios, créditos computables bajo el régimen general, contratos y convenios; no sumar beneficios sin conciliar su interacción con Ganancias.')],
         vat_example=dict(credit_usd_millions=100,annual_discount_rate=.08,months_advanced=6,
             financial_value_usd_millions=100*(1-1.08**(-.5)),
@@ -143,5 +168,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args();data=build()
     if args.check:
         assert json.loads(OUT.read_text(encoding='utf8'))==data,'Regenerar estimación RIGI'
-        print('RIGI: 27 resoluciones, registro sin duplicados y escenarios tributarios verificados.')
+        print(f'RIGI: {data["registry"]["project_count"]} resoluciones, registro sin duplicados y escenarios tributarios verificados.')
     else:OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print('Generado',OUT)

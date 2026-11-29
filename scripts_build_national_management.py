@@ -140,7 +140,7 @@ def build():
         'execution': {'closed': load(DATA / 'execution-closed.json'), 'total': stages, 'project_baseline': baseline, 'comparison': get('gasto_comparacion_real_total'),
             'functions_comparison': get('gasto_comparacion_real_funcion'), 'monthly': monthly,
             'groups': {k: get('gasto_etapas_' + k) for k in ['jurisdiccion','funcion','objeto','territorio','programa']}},
-        'cash': {'latest': verified_cash_latest(), 'reviewed': '2026-09-19', 'cutoff': '2026-08', 'comparison': cash, 'monthly': get('resultado_fiscal_caja_mensual')},
+        'cash': {'latest': verified_cash_latest(), 'reviewed': '2026-09-19', 'cutoff': '2026-08', 'comparison': cash, 'monthly': verified_cash_monthly(get('resultado_fiscal_caja_mensual'), get('ipc_observado'))},
         'resources': revenue_comparison,
         'debt': {'monthly': get('deuda_stock_pagos'), 'schedule': get('vencimientos_perfil_marzo2026'),
                  'annual_schedule': get('vencimientos_anuales_perfil_marzo2026'), 'cutoff_schedule': '2026-03-31'},
@@ -153,13 +153,32 @@ def build():
 
 def verified_cash_latest():
     data=load(DATA / 'cash-latest.json')
-    source=ROOT / data['source']['path']
-    assert sha256(source.read_bytes()).hexdigest()==data['source']['sha256'], 'Cash source changed'
-    values=data['values']
-    for field in ['month','ytd']:
-        assert abs(values['ingresos_totales'][field]-values['gasto_primario'][field]-values['resultado_primario'][field])<.01
-        assert abs(values['resultado_primario'][field]-values['intereses_netos'][field]-values['resultado_financiero'][field])<.01
+    for observation in [*data.get('previous_observations',[]),data]:
+        source=ROOT / observation['source']['path']
+        assert sha256(source.read_bytes()).hexdigest()==observation['source']['sha256'], 'Cash source changed'
+        values=observation['values']
+        for field in ['month','ytd']:
+            assert abs(values['ingresos_totales'][field]-values['gasto_primario'][field]-values['resultado_primario'][field])<.01
+            assert abs(values['resultado_primario'][field]-values['intereses_netos'][field]-values['resultado_financiero'][field])<.01
     return data
+
+
+def verified_cash_monthly(rows, ipc):
+    rows=[dict(r) for r in rows]
+    known={(r['periodo'],r['indicador']) for r in rows}
+    factors={r['periodo']:r['factor_a_agosto_2026'] for r in ipc}
+    latest=verified_cash_latest()
+    for observation in [*latest.get('previous_observations',[]),latest]:
+        for key,values in observation['values'].items():
+            identity=(observation['period'],key)
+            if identity in known:continue
+            factor=factors.get(observation['period'])
+            rows.append(dict(periodo=observation['period'],indicador=key,nominal_millones=values['month'],
+                real_agosto2026=values['month']*factor if factor is not None else None,
+                celda=values['cell'].split('/')[0],archivo=observation['source']['path'].rsplit('/',1)[-1],
+                source_url=observation['source']['url'],comparable_2025_2026=False))
+            known.add(identity)
+    return sorted(rows,key=lambda r:(r['periodo'],r['indicador']))
 
 def run(folder=None, check=False):
     if folder:

@@ -1,0 +1,2041 @@
+{
+  "ipc": {
+    "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+    "finalUrl": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\ipc.csv",
+    "sha256": "0776b25299b68f70496b6d717fd567becb26c4d2c018df1a82620cdd62546e9d",
+    "bytes": 1252806
+  },
+  "prov-top": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/recursos-de-origen-provincial",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "prov-ron": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/recursos-de-origen-nacional",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "prov-execution": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ejecuciones",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ejecuciones",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\prov-execution.html",
+    "sha256": "79e7b3724dea97a65700626841626ad0a43ac2ac7e2a28767a95d7bcf829d174",
+    "bytes": 65034,
+    "links": [
+      {
+        "label": "Compartir en Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fcoordinacion-fiscal-provincial%2Fejecucion-presupuestaria-provincial%2Fejecuciones&amp;title=Ejecuciones+presupuestarias"
+      },
+      {
+        "label": "Compartir en X",
+        "url": "https://x.com/share?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fcoordinacion-fiscal-provincial%2Fejecucion-presupuestaria-provincial%2Fejecuciones&amp;title=Ejecuciones+presupuestarias"
+      },
+      {
+        "label": "Compartir en Linkedin",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fcoordinacion-fiscal-provincial%2Fejecucion-presupuestaria-provincial%2Fejecuciones"
+      },
+      {
+        "label": "Compartir en Whatsapp",
+        "url": "https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fcoordinacion-fiscal-provincial%2Fejecucion-presupuestaria-provincial%2Fejecuciones"
+      },
+      {
+        "label": "Compartir en Telegram",
+        "url": "https://t.me/share/url?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fcoordinacion-fiscal-provincial%2Fejecucion-presupuestaria-provincial%2Fejecuciones"
+      },
+      {
+        "label": "Descargar informe",
+        "url": "https://www.argentina.gob.ar/sites/default/files/serie_aif-apnf-2025.xlsx"
+      },
+      {
+        "label": "Trimestre I",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2026_-_trim._i.xls"
+      },
+      {
+        "label": "Trimestre II",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2026_-_trim_ii_0.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2025_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2025_-_trim_ii_2.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2025_-_trim_iii_1.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2025_-_trim_iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2024_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2024_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2024_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2024_-_trim_iv_2.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2023_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2023_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2023_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2023_-_trim._iv.xlsx"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2022_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2022_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2022_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2022_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2021_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2021_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2021_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2021_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2020_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2020_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2020_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2020_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2019_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2019_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2019_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2019_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2018_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2018_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2018_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2018_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2017_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2017_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2017_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2017_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2016_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2016_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2016_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2016_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2015_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2015_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2015_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2015_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2014_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2014_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2014_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2014_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2013_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2013_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2013_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2013_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2012_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2012_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2012_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2012_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2011_-_trim._i.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2011_-_trim._ii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2011_-_trim._iii.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2011_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2010_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2009_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2008_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2007_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2006_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejecuciones_presupuestarias_apnf_2005_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_2004_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_2003_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_2002_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_2001_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_2000_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1999_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1998_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1997_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1996_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1995_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1994_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1993_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1992_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1991_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1990_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1989_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1988_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1987_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1986_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1985_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1984_-_trim._iv.xls"
+      },
+      {
+        "label": "Descargar",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ejec._presup._acod_1983_-_trim._iv.xls"
+      },
+      {
+        "label": "Ejecución Presupuestaria Provincial",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial"
+      },
+      {
+        "label": "Información estadística",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/informacion"
+      },
+      {
+        "label": "Ejecuciones presupuestarias",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ejecuciones"
+      },
+      {
+        "label": "Gastos por finalidad y función",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/gastos-por"
+      }
+    ]
+  },
+  "prov-debt": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/deuda-publica-provincial",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/deuda-publica-provincial",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\prov-debt.html",
+    "sha256": "3a77975a39248e5627010f11d2e23b67c124fe1003cf2699f723412aa6c9a118",
+    "bytes": 34663,
+    "links": []
+  },
+  "nat-fiscal": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/infoestadistica",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/infoestadistica",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\nat-fiscal.html",
+    "sha256": "f1d122425ddafbc626661f25c7c6a70a155b0a2e6b4ce4ce0041ecdb74079324",
+    "bytes": 48627,
+    "links": [
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2026/02/sector_publico_base_caja_enero_2026.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2026/03/sector_publico_base_caja_febrero_2026.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/marzo_26.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2026/05/cuentas_publicas3.rar"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/mayo.zip"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/junio.zip"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/agosto_1.zip"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/septiembre_2.zip"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/octubre.zip"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/02/sector_publico_base_caja_enero_2025.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/03/sector_publico_base_caja_febrero_2025.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/04/sector_publico_base_caja_marzo_2025.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/05/sector_publico_base_caja_abril_2025.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_mayo_2025.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_junio_2025.xlsx"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_julio_2025.xlsx"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/09/sector_publico_base_caja_agosto_2025.xlsx"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/10/sector_publico_base_caja_septiembre_2025_1.xlsx"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/11/sector_publico_base_caja_octubre_2025_1.xlsx"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/12/sector_publico_base_caja_noviembre_2025.xlsx"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2026/01/sector_publico_base_caja_diciembre_2025.xlsx"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_enero_2024.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_febrero_2024.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_marzo_2024.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/05/sector_publico_base_caja_abril_2024.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/06/sector_publico_base_caja_mayo_2024.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/sector_publico_base_caja_junio_2024.xlsx"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_julio_2024_.xlsx"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/09/sector_publico_base_caja_agosto_2024.xlsx"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/10/sector_publico_base_caja_septiembre_2024.xlsx"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/11/sector_publico_base_caja_octubre_2024.xlsx"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/12/sector_publico_base_caja_noviembre_2024.xlsx"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2025/01/sector_publico_base_caja_diciembre_2024_1.xlsx"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_-_enero_2023.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/03/feb_-_23.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/04/sector_publico_base_caja_-_marzo_23.xlsx"
+      },
+      {
+        "label": "Abil",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_-_abril_23.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_-_mayo_23.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_-_junio_23.xlsx"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/08/julio-2023.xls"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/09/agosto-2023.xls"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/10/septiembre-2023_0.xls"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/11/octubre-2023.xls"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/12/noviembre-2023.xlsx"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2024/01/diciembre-2023_0.xlsx"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/02/resultado_fiscal_enero_2022.xls"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/03/resultado-fiscal_febrero_2022.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/resultado-fiscal_marzo-2022.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/05/resultado-fiscal_abril-2022.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/06/may-22.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/07/resultado-fiscal_junio-2022.xlsx"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal_julio-2022.xlsx"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal_agosto-2022.xlsx"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal_septiembre-2022.xlsx"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/11/resultado-fiscal_octubre-2022.xlsx"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/12/resultado-fiscal_noviembre-2022.xlsx"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2023/01/sector_publico_base_caja_-_diciembre_2022_1.xlsx"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_enero_2021.xls"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_febrero_2021.xls"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2021/05/resultado_fiscal_marzo_2021.xls"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2021/05/resultado-fiscal-abril21.xls"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sector_publico_base_caja_-_2206mayo_2021.xls"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_junio_2021.xls"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_julio_2021.xls"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_agosto_2021.xls"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sep-2127102021.xls"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_octubre_2021.xlsx"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_noviembre_2021.xls"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_diciembre_2021-1.xlsx"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/aif-enero2020.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2020.02-aif-imig.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/aif-20200420-imig_marzo.xls"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal-abril-2020.xls"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_mayo-20.xls"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultadojun20_0.xls"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal-julio_20.xls"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado-fiscal-agosto20.xls"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_sep20.xls"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal-oct20.xls"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_noviembre_2020.xls"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/resultado_fiscal_diciembre_2020.xls"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_ene19.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_febrero_2019.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_marzo_2019.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_abril_2019.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_mayo-19_0.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_07-19.xls"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imigjul-19.xlsx"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_ago-19.xls"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_septiembre.xls"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig_octubre_2019_final.xlsx"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-nov19.xls"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.argentina.gob.ar/sites/default/files/caja_diciembre_2019_1.xls"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-2018-01.xlsx"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-2018-02.xlsx"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-2018-03.xlsx"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-2018-04_0.xlsx"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-mayo-2018.xlsx"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-junio-2018.xlsx"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.argentina.gob.ar/sites/default/files/imig-julio.xlsx"
+      }
+    ]
+  },
+  "nat-opc": {
+    "url": "https://opc.gob.ar/ejecucion-presupuestaria/analisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026/",
+    "finalUrl": "https://opc.gob.ar/ejecucion-presupuestaria/analisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\nat-opc.html",
+    "sha256": "408863ddc91b641ae843711f0109a04a9bb23b300c46cfe8c5eccc0e2e04497d",
+    "bytes": 218701,
+    "links": [
+      {
+        "label": "PRESUPUESTO",
+        "url": "http://PRESUPUESTO"
+      },
+      {
+        "label": "Presupuesto de la Admin. Nacional",
+        "url": "https://opc.gob.ar/presupuesto-del-la-administracion-nacional/"
+      },
+      {
+        "label": "Ejecución Presupuestaria",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Ejecución mensual base devengado",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Modificaciones presupuestarias",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Transferencias a Empresas Públicas",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Transferencias a Provincias",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Subsidios a la Energía",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Subsidios al Transporte",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Inversión pública",
+        "url": "https://opc.gob.ar/ejecucion-presupuestaria-2/"
+      },
+      {
+        "label": "Estudios Presupuestarios",
+        "url": "https://opc.gob.ar/estudios-especificos-presupuestarios/"
+      },
+      {
+        "label": "Ejecución Presupuestaria",
+        "url": "https://opc.gob.ar/categoria/ejecucion-presupuestaria/"
+      },
+      {
+        "label": "Ejecución mensual base devengado",
+        "url": "https://opc.gob.ar/categoria/ejecucion-presupuestaria/ejecucion-mensual-base-devengado/"
+      },
+      {
+        "label": "",
+        "url": "https://opc.gob.ar/wp-content/uploads/ANALISIS-DE-LA-EJECUCION-PRESUPUESTARIA-DE-LA-ADMINISTRACION-NACIONAL-OCTUBRE-2026.jpg"
+      },
+      {
+        "label": "ANÁLISIS DE LA EJECUCIÓN PRESUPUESTARIA DE LA ADMINISTRACIÓN NACIONAL - OCTUBRE 2026",
+        "url": "https://opc.gob.ar/download/53320/?tmstv=1794593381"
+      },
+      {
+        "label": "",
+        "url": "http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&title=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026"
+      },
+      {
+        "label": "",
+        "url": "https://twitter.com/share?text=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026&url=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&via=WebAdmin"
+      },
+      {
+        "label": "",
+        "url": "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&t=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026"
+      },
+      {
+        "label": "",
+        "url": "https://mail.google.com/mail/u/0/?view=cm&fs=1&su=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026&body=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&ui=2&tf=1"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&title=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://twitter.com/share?text=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026&url=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&via=WebAdmin"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/sharer.php?u=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&t=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026"
+      },
+      {
+        "label": "Gmail",
+        "url": "https://mail.google.com/mail/u/0/?view=cm&fs=1&su=AN%C3%81LISIS%20DE%20LA%20EJECUCI%C3%93N%20PRESUPUESTARIA%20DE%20LA%20ADMINISTRACI%C3%93N%20NACIONAL%20%E2%80%93%20OCTUBRE%202026&body=https%3A%2F%2Fopc.gob.ar%2Fejecucion-presupuestaria%2Fanalisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-octubre-2026%2F&ui=2&tf=1"
+      }
+    ]
+  },
+  "nat-rigi": {
+    "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
+    "finalUrl": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\nat-rigi.html",
+    "sha256": "e7e2cffec9d4af9b99a7a4f81adbd5aae9c3c597c80980bc757ca962fd3f313a",
+    "bytes": 78485,
+    "links": [
+      {
+        "label": "Primera",
+        "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261126"
+      },
+      {
+        "label": "Resoluciones",
+        "url": "https://www.boletinoficial.gob.ar/seccion/primera/20261126?rubro=1715"
+      }
+    ]
+  },
+  "nat-rigi-registry": {
+    "url": "https://docs.google.com/spreadsheets/d/1eytHJrzUjIFOXI-P1Hx_wbmZiSqPxVle059Djdos6u8/gviz/tq?tqx=out:json&sheet=dataset",
+    "finalUrl": "https://docs.google.com/spreadsheets/d/1eytHJrzUjIFOXI-P1Hx_wbmZiSqPxVle059Djdos6u8/gviz/tq?tqx=out:json&sheet=dataset",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\nat-rigi-registry.html",
+    "sha256": "ad6df45d149f23fadb476db169b298e0a18f1989474841ebbb7726135df9da7f",
+    "bytes": 24947,
+    "links": []
+  },
+  "nat-ARCA-rigi": {
+    "url": "https://biblioteca.afip.gob.ar/cuadroslegislativos/cuadroLegislativo.aspx?i=541",
+    "finalUrl": "https://biblioteca.afip.gob.ar/cuadroslegislativos/cuadroLegislativo.aspx?i=541",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\nat-ARCA-rigi.html",
+    "sha256": "8f1c936a90af13f158ede7e27167df83401391a857397973c552f20ea9abb5fc",
+    "bytes": 50782,
+    "links": [
+      {
+        "label": "Resolución N° 2027/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:2027%7Co:6%7Ca:2026%7Cf:25/11/2026"
+      },
+      {
+        "label": "Resolución N° 1983/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1983%7Co:6%7Ca:2026%7Cf:13/11/2026"
+      },
+      {
+        "label": "Resolución N° 1977/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1977%7Co:6%7Ca:2026%7Cf:12/11/2026"
+      },
+      {
+        "label": "Resolución N° 1976/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1976%7Co:6%7Ca:2026%7Cf:12/11/2026"
+      },
+      {
+        "label": "Resolución N° 1854/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1854%7Co:6%7Ca:2026%7Cf:25/10/2026"
+      },
+      {
+        "label": "Resolución N° 1848/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1848%7Co:6%7Ca:2026%7Cf:21/10/2026"
+      },
+      {
+        "label": "Resolución N° 1808/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1808%7Co:6%7Ca:2026%7Cf:15/10/2026"
+      },
+      {
+        "label": "Resolución N° 1771/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1771%7Co:6%7Ca:2026%7Cf:08/10/2026"
+      },
+      {
+        "label": "Resolución N° 1468/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1468%7Co:6%7Ca:2026%7Cf:03/09/2026"
+      },
+      {
+        "label": "Resolución N° 1381/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1381%7Co:6%7Ca:2026%7Cf:25/08/2026"
+      },
+      {
+        "label": "Resolución N° 1157/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1157%7Co:6%7Ca:2026%7Cf:29/07/2026"
+      },
+      {
+        "label": "Resolución N° 1154/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1154%7Co:6%7Ca:2026%7Cf:28/07/2026"
+      },
+      {
+        "label": "Resolución N° 1153/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1153%7Co:6%7Ca:2026%7Cf:27/07/2026"
+      },
+      {
+        "label": "Resolución N° 1025/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:1025%7Co:6%7Ca:2026%7Cf:20/07/2026"
+      },
+      {
+        "label": "Resolución N° 873/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:873%7Co:6%7Ca:2026%7Cf:25/06/2026"
+      },
+      {
+        "label": "Resolución N° 825/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:825%7Co:6%7Ca:2026%7Cf:04/06/2026"
+      },
+      {
+        "label": "Resolución N° 801/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:801%7Co:6%7Ca:2026%7Cf:26/05/2026"
+      },
+      {
+        "label": "Resolución N° 676/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:676%7Co:6%7Ca:2026%7Cf:12/05/2026"
+      },
+      {
+        "label": "Resolución N° 562/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:562%7Co:6%7Ca:2026%7Cf:07/05/2026"
+      },
+      {
+        "label": "Resolución N° 431/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:431%7Co:6%7Ca:2026%7Cf:31/03/2026"
+      },
+      {
+        "label": "Resolución N° 413/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:413%7Co:6%7Ca:2026%7Cf:30/03/2026"
+      },
+      {
+        "label": "Resolución N° 6/2026",
+        "url": "https://biblioteca.afip.gob.ar/search/query/norma.aspx?p=t:RES%7Cn:6%7Co:6%7Ca:2026%7Cf:13/01/2026"
+      }
+    ]
+  },
+  "nat-budget-status": {
+    "url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-LE-DIO-MEDIA-SANCION-AL-PRESUPUESTO-2027-Y-CONVIRTIO-EN-LEY-LA-REFORMA-DEL-BANCO-CENTRAL/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "nat-onp": {
+    "url": "https://www.mecon.gob.ar/onp/presupuestos/2027",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  "asap-provinces": {
+    "url": "https://www.asap.org.ar/nodo_provincial",
+    "finalUrl": "https://www.asap.org.ar/nodo_provincial",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\asap-provinces.html",
+    "sha256": "4e8b85261e155d00fd9cb40ab48c730ff1753e4a74887dd672face442e814f73",
+    "bytes": 36339,
+    "links": [
+      {
+        "label": "» Introducción",
+        "url": "https://www.asap.org.ar/informes/presupuestos/1"
+      },
+      {
+        "label": "» Modificaciones Presupuestarias de la APN",
+        "url": "https://www.asap.org.ar/informes-detalle/modificaciones-presupuestarias-apn-/3"
+      },
+      {
+        "label": "» Introducción",
+        "url": "https://www.asap.org.ar/informes/ejecucion-presupuestaria/2"
+      },
+      {
+        "label": "PROYECTOS DE PRESUPUESTO 2027",
+        "url": "https://www.asap.org.ar/nodo_provincial#tablero-1"
+      },
+      {
+        "label": "EJECUCIÓN PRESUPUESTARIA (desde 2015)",
+        "url": "https://www.asap.org.ar/nodo_provincial#ejecucion-presupuestaria"
+      },
+      {
+        "label": "Informe de Cumplimiento de la Ley de Responsabilidad Fiscal Septiembre 2026",
+        "url": "https://www.asap.org.ar/img_informes/11251206_INFORMEASAP-CumplimientoLRFaSeptiembre2026.pdf"
+      },
+      {
+        "label": "Presupuestos",
+        "url": "https://www.asap.org.ar/informes/presupuestos/1"
+      },
+      {
+        "label": "Ejecución Presupuestaria",
+        "url": "https://www.asap.org.ar/informes/ejecucion-presupuestaria/2"
+      },
+      {
+        "label": "",
+        "url": "https://www.youtube.com/@asociacion.presupuesto"
+      },
+      {
+        "label": "",
+        "url": "https://www.facebook.com/asociacion.presupuesto?fref=ts"
+      }
+    ]
+  },
+  "asap-municipal": {
+    "url": "https://www.asap.org.ar/relevamiento-municipios",
+    "finalUrl": "https://www.asap.org.ar/relevamiento-municipios",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\asap-municipal.html",
+    "sha256": "fad3b70ecbef4cad739238b2af90d25c945c92c9600225864304e0287f6804d1",
+    "bytes": 21165,
+    "links": [
+      {
+        "label": "» Introducción",
+        "url": "https://www.asap.org.ar/informes/presupuestos/1"
+      },
+      {
+        "label": "» Modificaciones Presupuestarias de la APN",
+        "url": "https://www.asap.org.ar/informes-detalle/modificaciones-presupuestarias-apn-/3"
+      },
+      {
+        "label": "» Introducción",
+        "url": "https://www.asap.org.ar/informes/ejecucion-presupuestaria/2"
+      },
+      {
+        "label": "Metodología 2026",
+        "url": "https://www.asap.org.ar/img/11111611_MetodologiaRankingTFMASAP.pdf"
+      },
+      {
+        "label": "Descargar Planilla de relevamiento completa",
+        "url": "https://www.asap.org.ar/img/11161233_RankingTFMASAP.xlsx"
+      },
+      {
+        "label": "Presupuestos",
+        "url": "https://www.asap.org.ar/informes/presupuestos/1"
+      },
+      {
+        "label": "Ejecución Presupuestaria",
+        "url": "https://www.asap.org.ar/informes/ejecucion-presupuestaria/2"
+      },
+      {
+        "label": "",
+        "url": "https://www.youtube.com/@asociacion.presupuesto"
+      },
+      {
+        "label": "",
+        "url": "https://www.facebook.com/asociacion.presupuesto?fref=ts"
+      }
+    ]
+  },
+  "mun-san-miguel": {
+    "url": "https://www.msm.gov.ar/gobierno-abierto/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "mun-lasheras": {
+    "url": "https://gobiernodelasheras.com/category/documentos/",
+    "finalUrl": "https://gobiernodelasheras.com/category/documentos/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-lasheras.html",
+    "sha256": "7bbef6fd094188b68285e76a242f8a5c748104e8aec5e8287a082f2225311594",
+    "bytes": 102565,
+    "links": [
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-tercer-trimestre-2026/"
+      },
+      {
+        "label": "BALANCE DE TESORERIA – TERCER TRIMESTRE 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-tercer-trimestre-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-tercer-trimestre-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-tercer-trimestre-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/decreto-n1232-2026-baja-lic-publica-n1-2026/"
+      },
+      {
+        "label": "DECRETO N°1232-2026 – BAJA LIC. PUBLICA N°1-2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/decreto-n1232-2026-baja-lic-publica-n1-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/decreto-n1232-2026-baja-lic-publica-n1-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/decreto-n1232-2026-baja-lic-publica-n1-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/situacion-economico-financiera-primer-semestre-2026/"
+      },
+      {
+        "label": "SITUACION ECONOMICO-FINANCIERA – PRIMER SEMESTRE 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/situacion-economico-financiera-primer-semestre-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/situacion-economico-financiera-primer-semestre-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/situacion-economico-financiera-primer-semestre-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-semestre-2026/"
+      },
+      {
+        "label": "BALANCE DE TESORERIA – PRIMER SEMESTRE 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-semestre-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-semestre-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-semestre-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-segundo-trimestre-2026/"
+      },
+      {
+        "label": "BALANCE DE TESORERIA – SEGUNDO TRIMESTRE 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-segundo-trimestre-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-segundo-trimestre-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-segundo-trimestre-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-trimestre-2026/"
+      },
+      {
+        "label": "BALANCE DE TESORERIA – PRIMER TRIMESTRE 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-trimestre-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-trimestre-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/balance-de-tesoreria-primer-trimestre-2026/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2025/situacion-economico-financiera-segundo-semestre-2025/"
+      },
+      {
+        "label": "SITUACION ECONOMICO-FINANCIERA – SEGUNDO SEMESTRE 2025",
+        "url": "https://gobiernodelasheras.com/documentos/2025/situacion-economico-financiera-segundo-semestre-2025/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2025/situacion-economico-financiera-segundo-semestre-2025/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2025/situacion-economico-financiera-segundo-semestre-2025/"
+      },
+      {
+        "label": "",
+        "url": "https://gobiernodelasheras.com/documentos/2026/ordenanza-fiscal-e-impositiva-2026/"
+      },
+      {
+        "label": "ORDENANZA FISCAL E IMPOSITIVA 2026",
+        "url": "https://gobiernodelasheras.com/documentos/2026/ordenanza-fiscal-e-impositiva-2026/"
+      },
+      {
+        "label": "2026",
+        "url": "https://gobiernodelasheras.com/category/documentos/2026/"
+      },
+      {
+        "label": "0 Comments",
+        "url": "https://gobiernodelasheras.com/documentos/2026/ordenanza-fiscal-e-impositiva-2026/#respond"
+      },
+      {
+        "label": "Read More",
+        "url": "https://gobiernodelasheras.com/documentos/2026/ordenanza-fiscal-e-impositiva-2026/"
+      }
+    ]
+  },
+  "mun-brown": {
+    "url": "https://www.brown.gob.ar/transparencia-estado-presupuestario/",
+    "finalUrl": "https://www.brown.gob.ar/transparencia-estado-presupuestario/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-brown.html",
+    "sha256": "28210bb61a74c8b60ab8faebf5846934f8822ea77f232e9f21bfa078afe53b42",
+    "bytes": 198380,
+    "links": [
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/ejecucion%20presupuestaria%20de%20recursos%20-%20Primer%20Trimestre%202025.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/ejecucion%20de%20gastos%20por%20finalidad%20y%20funcion%20-%20Primer%20Trimestre%202025.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/situacion%20economico%20financiera%20-%20Primer%20Trimestre%202025.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/evolucion%20del%20pasivo%20-%20Primer%20Trimestre%202025.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Ejecuci%C3%B3n%20de%20Recursos%20Integral_0001.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Ejecuci%C3%B3n%20Presupuesto%20de%20Gastos%20Finalidad%20y%20Funci%C3%B3n_0001.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/sit%20ec%20financ%20marzo%202024.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/reg%20endeudamiento%2031%20marzo%202024.xlsx"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Ejecuci%C3%B3n%20de%20Recursos%20Integral_0001-2.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Estado%20de%20Ejecuci%C3%B3n%20del%20Prespuesto%20de%20Gastos%20Finalidad%20y%20Funci%C3%B3n_0001-2.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACION_EC_FINANCIERA_1_SEMESTRE_2021.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/reg%20endeud%2030%20junio%202024-2.xlsx"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Ejecuci%C3%B3n%20de%20Recursos%20Integral_0001-3.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Estado%20de%20Ejecuci%C3%B3n%20Presupuestaria%20de%20Gastos%20Finalidad%20y%20Funci%C3%B3n_0001-3.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/sit%20ec%20financ%20sept%2024-3.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/REG%20ENDEUDAMIENTO%2030%20SEPT%202024-3.xlsx"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/ESTADO%20DE%20EJECUCION%20DE%20RECURSOS.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/ESTADO%20DE%20EJECUCION%20DE%20GASTOS.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACION%20ECONOMICO%20FIANCIERA.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/EVOL%20PASIVO%20REG%20ENDEUDAMIENTO.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/RESUMENESTADO%20PRESUPUESTARIO%20FINANCIERO%20Y%20PATRIMONIAL_0001.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACIONECFINANCIERAPRIMERSEMESTRE2023_0001_NEW.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACIONECFINANCIERAANUAL2023_0001_NEW.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/RESUMENESTADOPRESUPUESTARIOFINANCIEROYPATRIMONIAL2023_0001_NEW.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Estados%20Econ%C3%B3micos%20Financieros%201er%20semestre%202022.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/situacion_economico_financiera_anual_2022.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/resumen%20estado%20presupuestario,%20financiero%20y%20patrimonial%202022.xlsx"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACION_EC_FINANCIERA_1_SEMESTRE_2021.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/Situaci%C3%B3n%20Econ-Finan%202021.pdf"
+      },
+      {
+        "label": "",
+        "url": "https://minio.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/resumen%20estado%20presupuestario,%20financiero%20y%20patrimonial%202021.xlsx"
+      }
+    ]
+  },
+  "mun-escobar": {
+    "url": "https://www.escobar.gob.ar/transparencia/",
+    "finalUrl": "https://www.escobar.gob.ar/transparencia/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-escobar.html",
+    "sha256": "454e8f1696a26af27660492a7d2e044a0febe91d8032f7816432949894bdd0f2",
+    "bytes": 46572,
+    "links": [
+      {
+        "label": "Política Antisoborno · ISO 37001 PDF",
+        "url": "https://www.escobar.gob.ar/subidas/documentos/politica-antisoborno.pdf"
+      }
+    ]
+  },
+  "mun-06028": {
+    "url": "https://files.brown.gob.ar/brown-web/bundles/site/pdf/estado_presupuestario/SITUACION-ECONOMICO-FINANCIERA.pdf",
+    "error": "HTTP Error 502: Bad Gateway"
+  },
+  "mun-06134": {
+    "url": "https://www.canuelas.gov.ar",
+    "finalUrl": "https://www.canuelas.gov.ar",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06134.html",
+    "sha256": "dd8afe38bfa55aad3b2d39c05257ea3ff6f7c73827cae3db70c2bfdb84ad82fb",
+    "bytes": 98739,
+    "links": [
+      {
+        "label": "Ordenanza Fiscal 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Fiscal",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Fiscal",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      },
+      {
+        "label": "Expo Cañuelas 2026 generó un impacto económico estimado en 2.200 millones de pesos",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/expo-canuelas-2026-genero-un-impacto-economico-estimado-en-2-200-millones-de-pesos"
+      },
+      {
+        "label": "La Expo Cañuelas 2026 cerró con una convocatoria récord: 60 mil personas recorrieron el predio durante la última jornada",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/la-expo-canuelas-2026-cerro-con-una-convocatoria-record-60-mil-personas-recorrieron-el-predio-durante-la-ultima-jornada"
+      },
+      {
+        "label": "45 mil personas pasaron por la Expo Cañuelas durante la segunda jornada",
+        "url": "https://www.canuelas.gov.ar/noticias/noviembre-2026/45-mil-personas-pasaron-por-la-expo-canuelas-durante-la-segunda-jornada"
+      },
+      {
+        "label": "Ordenanza Fiscal 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-fiscal-2026"
+      },
+      {
+        "label": "Ordenanza Tributaria 2026",
+        "url": "https://www.canuelas.gov.ar/ordenanza-tributaria-2026"
+      }
+    ]
+  },
+  "mun-06238": {
+    "url": "https://dolores.gob.ar/wp-content/uploads/2026/03/SIT-ECONOMICA-FINANCIERA-AL-31.12.2025.pdf",
+    "finalUrl": "https://dolores.gob.ar/wp-content/uploads/2026/03/SIT-ECONOMICA-FINANCIERA-AL-31.12.2025.pdf",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06238.pdf",
+    "sha256": "92116d6545ac66162aa2503f867cd9b554ae7ec9d5865b64bd2843fc7d9c0877",
+    "bytes": 797879
+  },
+  "mun-06260": {
+    "url": "https://www.estebanecheverria.gob.ar/secretaria-de-hacienda/",
+    "finalUrl": "https://www.estebanecheverria.gob.ar/secretaria-de-hacienda/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06260.html",
+    "sha256": "ea9a0363cf5f28ae33cf5be6446470eb835dedc3cce05698cd442fc1ae176928",
+    "bytes": 233675,
+    "links": [
+      {
+        "label": "CALENDARIO FISCAL 2026",
+        "url": "https://www.estebanecheverria.gob.ar/wp-content/uploads/2018/01/Calendario-fiscal-2026.pdf"
+      },
+      {
+        "label": "ORDENANZA FISCAL 2026",
+        "url": "https://www.estebanecheverria.gob.ar/wp-content/uploads/2018/01/Ordenanza-2026_ok.pdf"
+      },
+      {
+        "label": "DECLARACIÓN ANUAL",
+        "url": "https://www.estebanecheverria.gob.ar/wp-content/uploads/2017/05/Declaracion_Jurada_Anual.xls"
+      }
+    ]
+  },
+  "mun-06270": {
+    "url": "https://www.ezeiza.gob.ar/datos_abiertos.php",
+    "finalUrl": "https://www.ezeiza.gob.ar/datos_abiertos.php",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06270.html",
+    "sha256": "a495221c6d48ea2ea6e9ca947cc18ebc5f744195a750a0ead19a61e5989057e3",
+    "bytes": 41003,
+    "links": [
+      {
+        "label": "Año 2026",
+        "url": "https://www.ezeiza.gob.ar/datos_abiertos.php#"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco.rpt 1er Sem 2026.pdf"
+      },
+      {
+        "label": "Balance de Tesorería 3er trimestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/Balance 3er trimestre 2026 - Tes_BalanceTesoreria.pdf"
+      },
+      {
+        "label": "Balance de Sumas y Saldos 3er trimestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/Balance 3er trimestre 2026 - CTA_Balance_SyS.pdf"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco.rpt 1er Sem 2025.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2025.pdf"
+      },
+      {
+        "label": "Situación Económica 2025",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2025.pdf"
+      },
+      {
+        "label": "Balance 2025",
+        "url": "https://www.ezeiza.gob.ar/descargas/BalanceGeneral 2025.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2025",
+        "url": "https://www.ezeiza.gob.ar/descargas/Memoria General Anual 2025.pdf"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/Situacion Economica 1er Sem 2024.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2024.pdf"
+      },
+      {
+        "label": "Situación Económica 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2024.pdf"
+      },
+      {
+        "label": "Balance 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/BalanceGeneral 2024.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/Memoria General Anual 2024.xlsx"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 1er sem 2023.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/Situacion Economica 2do Sem 2023.pdf"
+      },
+      {
+        "label": "Situación Económica 2023",
+        "url": "https://www.ezeiza.gob.ar/descargas/Situacion Economica Financiera 2023.pdf"
+      },
+      {
+        "label": "Balance 2023",
+        "url": "https://www.ezeiza.gob.ar/descargas/BalanceGeneral 2023.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2023",
+        "url": "https://www.ezeiza.gob.ar/descargas/Memoria General Anual 2023.pdf"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 1er sem 2022.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2022.pdf"
+      },
+      {
+        "label": "Situación Económica 2022",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2022.pdf"
+      },
+      {
+        "label": "Balance 2022",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2022.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2022",
+        "url": "https://www.ezeiza.gob.ar/descargas/memoria general anual 2022.pdf"
+      },
+      {
+        "label": "Situación Económica 1er semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 1er sem 2021.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2021.pdf"
+      },
+      {
+        "label": "Balance 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2021.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/memoria general anual 2021.pdf"
+      },
+      {
+        "label": "Situación Económica al 30/06/2020",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 1er sem 2020.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2020.pdf"
+      },
+      {
+        "label": "Balance 2020",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco cierre 2020.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2020",
+        "url": "https://www.ezeiza.gob.ar/descargas/memoria general anual 2020.pdf"
+      },
+      {
+        "label": "Situación Económica al 30/06/2019",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco_30-6-2019.pdf"
+      },
+      {
+        "label": "Situación Económica 2do semestre",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco 2do sem 2019_mod.pdf"
+      },
+      {
+        "label": "Balance 2019",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco cierre 2019_mod.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2019",
+        "url": "https://www.ezeiza.gob.ar/descargas/memoria general anual 2019.xlsx"
+      },
+      {
+        "label": "Situación Económica al 30/06/2018",
+        "url": "https://www.ezeiza.gob.ar/descargas/CTA_Sit_Eco_30-6-2018.pdf"
+      },
+      {
+        "label": "Memoria General Anual 2018",
+        "url": "https://www.ezeiza.gob.ar/descargas/memoria_general_anual_2018.pdf"
+      },
+      {
+        "label": "Ejercicio 2018",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2018.pdf"
+      },
+      {
+        "label": "Ejercicio 2017",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2017.pdf"
+      },
+      {
+        "label": "Ejercicio 2016",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2016.pdf"
+      },
+      {
+        "label": "Ejercicio 2015",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2015.pdf"
+      },
+      {
+        "label": "Ejercicio 2014",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2014.pdf"
+      },
+      {
+        "label": "Ejercicio 2013",
+        "url": "https://www.ezeiza.gob.ar/descargas/balance-2013.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva 2026",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal e Impositiva 2026.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva 2025",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal e Impositiva 2025.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal e Impositiva 2024.pdf"
+      },
+      {
+        "label": "Anexo I 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/Anexo I 2024.pdf"
+      },
+      {
+        "label": "Anexo II 2024",
+        "url": "https://www.ezeiza.gob.ar/descargas/Anexo II 2024.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva 2023",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal e Impositiva 2023.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal e Impositiva 2022",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal e Impositiva 2022.pdf"
+      },
+      {
+        "label": "Decreto Ordenanzas 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/Decreto Ordenanzas 2021.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Fiscal 2021.pdf"
+      },
+      {
+        "label": "Ordenanza Impositiva 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/Ordenanza Impositiva 2021.pdf"
+      },
+      {
+        "label": "Anexo 2022",
+        "url": "https://www.ezeiza.gob.ar/descargas/Anexo II 2022.pdf"
+      },
+      {
+        "label": "Calendarios de Vencimientos 2021",
+        "url": "https://www.ezeiza.gob.ar/descargas/Calendarios de Vencimientos 2021.pdf"
+      }
+    ]
+  },
+  "mun-06294": {
+    "url": "https://www.generalarenales.gob.ar/gobierno-abierto/",
+    "finalUrl": "https://www.generalarenales.gob.ar/gobierno-abierto/?doing_wp_cron=1795942789.0461909770965576171875",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06294.html",
+    "sha256": "413e90b4bda63b48dc697930d85473cade3fd686c485688185d8b8f5e983b065",
+    "bytes": 55409,
+    "links": [
+      {
+        "label": "Presupuesto Consultá la ejecución presupuestaria municipal Ver más",
+        "url": "https://www.generalarenales.gob.ar/gobierno-abierto/presupuesto/"
+      }
+    ]
+  },
+  "mun-06343": {
+    "url": "https://municipalidaddegeneralpaz.gob.ar/index.php/transparencia/",
+    "finalUrl": "https://municipalidaddegeneralpaz.gob.ar/index.php/transparencia/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06343.html",
+    "sha256": "9f1256550c5f55f6c2d818bab7b18b0a1b52170dbf84e2c49f882594d88da24a",
+    "bytes": 100368,
+    "links": []
+  },
+  "mun-06408": {
+    "url": "https://www.hurlingham.gob.ar/gobierno-abierto/",
+    "finalUrl": "https://www.hurlingham.gob.ar/gobierno-abierto/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06408.html",
+    "sha256": "fbef458d763a97a626299c25ea2fba98eceaba2b9a44d00ff7aaa0525f26038c",
+    "bytes": 170334,
+    "links": [
+      {
+        "label": "",
+        "url": "https://www.hurlingham.gob.ar/wp-content/uploads/2019/09/Municipio-de-Hurlingham-Gobierno-Abierto-Base-de-datos-de-proveedores.pdf"
+      },
+      {
+        "label": "PROVEEDORES",
+        "url": "https://www.hurlingham.gob.ar/wp-content/uploads/2019/09/Municipio-de-Hurlingham-Gobierno-Abierto-Base-de-datos-de-proveedores.pdf"
+      }
+    ]
+  },
+  "mun-06410": {
+    "url": "https://miituzaingo.gov.ar/es/gobierno-abierto/transparencia/cuentas-claras/2024#main-content",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>"
+  },
+  "mun-06420": {
+    "url": "http://www.lacosta.gov.ar/",
+    "finalUrl": "https://lacosta.gob.ar/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06420.html",
+    "sha256": "9f3e59959a5637b3182e0725ca081082ba453c696aebe512604f31315e459382",
+    "bytes": 112398,
+    "links": []
+  },
+  "mun-06462": {
+    "url": "https://municipioalem.gob.ar/?q=transparencia",
+    "finalUrl": "https://municipioalem.gob.ar/?q=transparencia",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06462.html",
+    "sha256": "a8fb09fef508fa57e92186d297528487139bb33d4168a2959765c8686d29e1f0",
+    "bytes": 23441,
+    "links": []
+  },
+  "mun-06490": {
+    "url": "https://www.lomasdezamora.gov.ar/",
+    "finalUrl": "https://lomasdezamora.gov.ar/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06490.html",
+    "sha256": "d910a1d76bc590995fa0d521d505c165edd2cfc181260664a7db60a90e68bfd3",
+    "bytes": 442471,
+    "links": [
+      {
+        "label": "",
+        "url": "https://lomasdezamora.gov.ar/municipio/gobierno-de-la-comunidad-2026"
+      },
+      {
+        "label": "",
+        "url": "https://lomasdezamora.gov.ar/municipio/gobierno-de-la-comunidad-2026"
+      }
+    ]
+  },
+  "mun-06511": {
+    "url": "https://www.maipu-gba.gob.ar/",
+    "finalUrl": "https://www.maipu-gba.gob.ar/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06511.html",
+    "sha256": "8e1e286ddbdda043d9e968ef8cce77e5eaae3fa3b0205b0ce0e39b2e1709fae7",
+    "bytes": 30425,
+    "links": [
+      {
+        "label": "",
+        "url": "http://paisdigital.modernizacion.gob.ar/banners/nada_como_la_teta.pdf"
+      }
+    ]
+  },
+  "mun-06518": {
+    "url": "https://www.marchiquita.gob.ar/secretaria-de-economia/",
+    "finalUrl": "https://www.marchiquita.gob.ar/secretaria-de-economia/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06518.html",
+    "sha256": "56f1f097179583beee2145bbdeacabd088d509d6365e38edbca8a2c28fde3d39",
+    "bytes": 69300,
+    "links": [
+      {
+        "label": "Solicitud de ALTA/BAJA de débito automático",
+        "url": "http://www.marchiquita.gob.ar/formularios/solicitud-de-adhesion-baja-a-debito-automatico.pdf"
+      },
+      {
+        "label": "Requisitos de habilitación comercial",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/requisitos-habilitacion.pdf"
+      },
+      {
+        "label": "Solicitud de habilitación comercial",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/solicitud-habilitacion.pdf"
+      },
+      {
+        "label": "Solicitud de uso de suelo",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/solicitud-habilitacion-suelo.pdf"
+      },
+      {
+        "label": "Solicitud de ALTA/BAJA de débito automático",
+        "url": "http://www.marchiquita.gob.ar/formularios/solicitud-de-adhesion-baja-a-debito-automatico.pdf"
+      },
+      {
+        "label": "Requisitos de habilitación comercial",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/requisitos-habilitacion.pdf"
+      },
+      {
+        "label": "Solicitud de habilitación comercial",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/solicitud-habilitacion.pdf"
+      },
+      {
+        "label": "Solicitud de uso de suelo",
+        "url": "https://www.marchiquita.gob.ar/wp-content/uploads/2022/03/solicitud-habilitacion-suelo.pdf"
+      },
+      {
+        "label": "ORDENANZA IMPOSITIVA 2023",
+        "url": "http://www.marchiquita.gob.ar/wp-content/uploads/2023/01/ORDENANZA-IMPOSITIVA-2023.pdf"
+      },
+      {
+        "label": "ORDENANZA FISCAL 2023",
+        "url": "http://www.marchiquita.gob.ar/wp-content/uploads/2023/01/ORDENANZA-FISCAL-2023.pdf"
+      }
+    ]
+  },
+  "mun-06525": {
+    "url": "https://www.marcospaz.gov.ar/trámites-y-servicios/cuentas-claras/item/download/205_a4333fc70712ead503d574a54bdb731a.html",
+    "error": "'ascii' codec can't encode character '\\xe1' in position 7: ordinal not in range(128)"
+  },
+  "mun-06539": {
+    "url": "https://www.merlo.gob.ar/",
+    "finalUrl": "https://www.merlo.gob.ar/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06539.html",
+    "sha256": "e9c761f3efa5d142e6548229e19f1dbc55d57693b036e51d000acede44f4daf3",
+    "bytes": 213486,
+    "links": []
+  },
+  "mun-06574": {
+    "url": "https://navarro.gob.ar/situacion-economica/Segundo-semestre-2025.pdf",
+    "finalUrl": "https://navarro.gob.ar/situacion-economica/Segundo-semestre-2025.pdf",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06574.pdf",
+    "sha256": "c1a3cabf36bd922df7d4d7c55a8882621ef37d70fb2034bdd990072696c75cf7",
+    "bytes": 441543
+  },
+  "mun-06648": {
+    "url": "http://presidenteperon.gob.ar/wp-content/uploads/2026/03/sit-economica-financiera-2025-.pdf",
+    "finalUrl": "https://presidenteperon.gob.ar/wp-content/uploads/2026/03/sit-economica-financiera-2025-.pdf",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06648.pdf",
+    "sha256": "01906319dc57f2ee741fedd8614ee79bebbe765270c40dbb7472b33604bfc264",
+    "bytes": 2334159
+  },
+  "mun-06655": {
+    "url": "https://puntaindio.gov.ar/",
+    "finalUrl": "https://puntaindio.gov.ar/",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06655.html",
+    "sha256": "ad2b5608811b319b19b7245d2dfdd6278813d64c7be91349d922890019160d48",
+    "bytes": 36077,
+    "links": []
+  },
+  "mun-06700": {
+    "url": "https://drive.google.com/uc?export=download&id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV",
+    "finalUrl": "https://drive.usercontent.google.com/download?id=1a9pxkIUN8Pgn0JEr4sYkw7b-NTVIurRV&export=download",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06700.pdf",
+    "sha256": "aae797ca6c0ff7f3651dbcdc26ca523751cd1397dcd3a39fdc9867206f3a6671",
+    "bytes": 598780
+  },
+  "mun-06778": {
+    "url": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+    "finalUrl": "http://www.sanvicente.gob.ar/documentos/situacioneconomicofinancieradel-01-01-2025-al-31-12-2025.pdf",
+    "status": 200,
+    "archive": "outputs\\audit-20261129\\sources\\mun-06778.pdf",
+    "sha256": "a2113127bb514937786ad28692bd29da9b0f259fc86911cdd07d687f5ffdc5c2",
+    "bytes": 335297
+  },
+  "mun-06812": {
+    "url": "https://tordillomunicipio.com/",
+    "error": "The read operation timed out"
+  }
+}

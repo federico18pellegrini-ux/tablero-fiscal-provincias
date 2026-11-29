@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-01",
+  "reviewed": "2026-11-29",
   "unit": "ARS millones corrientes; porcentajes del PIB",
   "scope": "Estimaciones nacionales de gasto tributario, no gasto devengado de la Administración Nacional",
   "comparison": {
@@ -131,16 +131,17 @@
     "investment_status": "Planes de inversión publicados; no ejecución observada",
     "estimate": {
       "schema_version": 1,
-      "reviewed": "2026-11-14",
+      "reviewed": "2026-11-29",
       "year": 2027,
       "estimate_status": "Escenarios condicionales de derechos de importación; no estimación del costo total",
       "official_fiscal_cost_2027": null,
       "total_estimated_cost_2027": null,
       "registry": {
-        "raw_territorial_rows": 33,
-        "project_count": 29,
-        "investment_usd_millions": 79417.2825762,
-        "last_publication": "2026-11-13",
+        "raw_territorial_rows": 41,
+        "baseline_territorial_rows": 33,
+        "project_count": 31,
+        "investment_usd_millions": 130385.5700392,
+        "last_publication": "2026-11-26",
         "projects": [
           {
             "id": 408210,
@@ -792,9 +793,64 @@
             "fiscal_cost_2027": null,
             "annual_investment_2027_usd_millions": null,
             "dividend_reduction_from": "2033-10-14"
+          },
+          {
+            "id": 350347,
+            "name": "Parque Eólico La Rinconada",
+            "company": "Vientos La Rinconada S.A.U.",
+            "sector": "Energía eléctrica",
+            "investment_usd_millions": 218.287463,
+            "total_project_investment_usd_millions": 230.754206,
+            "investment_scope": "Activos computables declarados; distintos de la inversión total del proyecto",
+            "years_from_notification_usd_millions": [
+              110.63,
+              1.43
+            ],
+            "provinces": [
+              "Buenos Aires"
+            ],
+            "resolution": "1983/2026",
+            "published": "2026-11-16",
+            "accession_date": "2026-10-23",
+            "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350347/20261116",
+            "resolution_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350347/20261116",
+            "resolution_file": "data/rigi-sources/bo-res-1983-2026.html.txt",
+            "checked_status": "Aprobación contrastada en el Boletín Oficial",
+            "fiscal_cost_2027": null,
+            "annual_investment_2027_usd_millions": null,
+            "dividend_reduction_from": "2033-10-23"
+          },
+          {
+            "id": 432602,
+            "name": "Argentina LNG",
+            "company": "MIDCO ARLNG I SA y UPCO ARLNG I SA",
+            "sector": "Petróleo y gas",
+            "investment_usd_millions": 50750.0,
+            "investment_scope": "Activos computables totales declarados; dos VPU de un único proyecto",
+            "years_from_notification_usd_millions": null,
+            "provinces": [
+              "Neuquén",
+              "Río Negro"
+            ],
+            "resolution": "2027/2026",
+            "published": "2026-11-26",
+            "accession_date": "2026-11-19",
+            "stages_usd_millions": [
+              26377,
+              24372
+            ],
+            "stages_rounding_difference_usd_millions": 1.0,
+            "minimum_investment_deadline": "2028-12-31",
+            "annual_investment_2027_usd_millions": null,
+            "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
+            "resolution_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
+            "resolution_file": "data/rigi-sources/bo-res-2027-2026.html.txt",
+            "checked_status": "Aprobación contrastada en el Boletín Oficial",
+            "fiscal_cost_2027": null,
+            "dividend_reduction_from": "2033-11-19"
           }
         ],
-        "method": "Se cuenta cada resolución una vez. El registro de Economía informa montos redondeados. Para las dos altas del 13 de noviembre se suman los activos computables declarados en el Boletín Oficial. Son montos de los planes, sin identificar ejecución ni bases tributarias anuales."
+        "method": "Se cuenta cada resolución una vez. Los 27 registros iniciales conservan el corte y los montos redondeados de Economía; las cuatro altas posteriores usan activos computables declarados en el Boletín Oficial. Un proyecto con dos VPU o dos provincias no se duplica. Las etapas de Argentina LNG suman USD 1 millón menos que el total declarado: se conserva este último. Son planes, no ejecución ni bases tributarias anuales."
       },
       "customs": {
         "investment_2027_usd_millions": 7827,
@@ -824,6 +880,8 @@
             "cost_usd_millions": 410.9175
           }
         ],
+        "plan_vintage": "2026-11-01",
+        "plan_review_status": "Último calendario sectorial archivado. La consulta del 29/11 devolvió HTTP 403; no se presume actualizado con las 31 aprobaciones.",
         "formula": "Plan anual × proporción importada × proporción que pagaría arancel sin RIGI × arancel medio contrafactual",
         "assumptions": "Las tres proporciones/tasas son supuestos de sensibilidad, no datos observados ni un intervalo estadístico. La proporción que pagaría descuenta arancel cero, origen Mercosur y exenciones previas, entre ellas Ley 24.196. No incluye tasa de estadística ni otros impuestos.",
         "scope": "Solo derechos de importación de las compras supuestas del plan sectorial 2027. No se reparte el monto por proyecto sin cronograma y NCM."
@@ -863,7 +921,7 @@
           "name": "Dividendos: baja de 7% a 3,5%",
           "kind": "Beneficio futuro",
           "value": 0,
-          "reading": "La reducción requiere siete años desde adhesión. Ninguno de estos 27 proyectos cumple ese plazo en 2027. Este cero se limita a esa reducción, no al costo del RIGI."
+          "reading": "La reducción requiere siete años desde adhesión. Ninguno de estos 31 proyectos cumple ese plazo en 2027. Este cero se limita a esa reducción, no al costo del RIGI."
         },
         {
           "name": "Crédito por débitos y créditos y pagos al exterior",
@@ -1107,6 +1165,24 @@
           "url": "https://otslist.boletinoficial.gob.ar/ots/download/a6902564dea92c864d69f6aae6e0e753e2ccf960219494ee6dc34b1db392357b/0/",
           "sha256": "a6902564dea92c864d69f6aae6e0e753e2ccf960219494ee6dc34b1db392357b",
           "path": "data/rigi-sources/bo-36032.pdf"
+        },
+        {
+          "file": "bo-res-1983-2026.html.txt",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350347/20261116",
+          "sha256": "80c21015d2f7adb8f77c4f9ffedc565c92e7b9abf58c25312b134fb28840b253",
+          "path": "data/rigi-sources/bo-res-1983-2026.html.txt"
+        },
+        {
+          "file": "bo-res-2027-2026.html.txt",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350818/20261126",
+          "sha256": "e7e2cffec9d4af9b99a7a4f81adbd5aae9c3c597c80980bc757ca962fd3f313a",
+          "path": "data/rigi-sources/bo-res-2027-2026.html.txt"
+        },
+        {
+          "file": "registry-gviz-2026-11-29.json",
+          "url": "https://docs.google.com/spreadsheets/d/1eytHJrzUjIFOXI-P1Hx_wbmZiSqPxVle059Djdos6u8/gviz/tq?tqx=out:json&sheet=dataset",
+          "sha256": "ad6df45d149f23fadb476db169b298e0a18f1989474841ebbb7726135df9da7f",
+          "path": "data/rigi-sources/registry-gviz-2026-11-29.json"
         }
       ]
     },

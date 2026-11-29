@@ -1,0 +1,59 @@
+{
+  "reviewed": "2026-11-29",
+  "records": [
+    {
+      "id": 350347,
+      "name": "Parque Eólico La Rinconada",
+      "company": "Vientos La Rinconada S.A.U.",
+      "sector": "Energía eléctrica",
+      "investment_usd_millions": 218.287463,
+      "total_project_investment_usd_millions": 230.754206,
+      "investment_scope": "Activos computables declarados; distintos de la inversión total del proyecto",
+      "years_from_notification_usd_millions": [
+        110.63,
+        1.43
+      ],
+      "provinces": [
+        "Buenos Aires"
+      ],
+      "resolution": "1983/2026",
+      "published": "2026-11-16",
+      "accession_date": "2026-10-23",
+      "resolution_source": "bo-res-1983-2026.html.txt",
+      "legal_amount_tokens": [
+        "USD 218.287.463",
+        "USD 230.754.206",
+        "USD 110.630.000",
+        "USD 1.430.000"
+      ]
+    },
+    {
+      "id": 432602,
+      "name": "Argentina LNG",
+      "company": "MIDCO ARLNG I SA y UPCO ARLNG I SA",
+      "sector": "Petróleo y gas",
+      "investment_usd_millions": 50750.0,
+      "investment_scope": "Activos computables totales declarados; dos VPU de un único proyecto",
+      "years_from_notification_usd_millions": null,
+      "provinces": [
+        "Neuquén",
+        "Río Negro"
+      ],
+      "resolution": "2027/2026",
+      "published": "2026-11-26",
+      "accession_date": "2026-11-19",
+      "resolution_source": "bo-res-2027-2026.html.txt",
+      "legal_amount_tokens": [
+        "USD 50.750.000.000"
+      ],
+      "stages_usd_millions": [
+        26377,
+        24372
+      ],
+      "stages_rounding_difference_usd_millions": 1.0,
+      "minimum_investment_deadline": "2028-12-31",
+      "annual_investment_2027_usd_millions": null
+    }
+  ],
+  "method": "Una resolución/proyecto, incluso si tiene dos VPU o dos provincias. Los años desde notificación no se transforman en años calendario. Total declarado conservado frente a etapas redondeadas."
+}
