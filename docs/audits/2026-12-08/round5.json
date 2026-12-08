@@ -1,0 +1,26 @@
+{
+  "apn-monthly": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-mensual-2026.zip",
+    "sha256": "09cc0754203a697e35f2373bb7c726e8b7e767288081bb7b627e35f768a9a3c3",
+    "bytes": 12601197,
+    "archive": "outputs\\actualizacion-20261208\\sources\\apn-monthly.zip"
+  },
+  "apn-annual": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
+    "sha256": "10a906d8e0c8a9c9bdcee35cc98d43b3a845c071cdc135c04b1b2696e1bbbc4a",
+    "bytes": 2948512,
+    "archive": "outputs\\actualizacion-20261208\\sources\\apn-annual.zip"
+  },
+  "apn-totals": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/totales-de-presupuesto.zip",
+    "sha256": "264faa6aae518350ab2d58f57cef59b128fe01163500ee86f4f1358ce422df0a",
+    "bytes": 2208,
+    "archive": "outputs\\actualizacion-20261208\\sources\\apn-totals.zip"
+  },
+  "asap-ranking": {
+    "url": "https://www.asap.org.ar/img/11161233_RankingTFMASAP.xlsx",
+    "sha256": "ab2a8c1427b4498bbedf0197734992efc732f2161d488045d1be70c62497c311",
+    "bytes": 16253,
+    "archive": "outputs\\actualizacion-20261208\\sources\\asap-ranking.xlsx"
+  }
+}

@@ -124,7 +124,7 @@ def build():
     assert '94.076.795' in plain((SRC/'arca-res-26.html').read_text(encoding='utf8'))
     assert re.search(r'1[°º]? de octubre del? 2031',plain((SRC/'arca-res-0.html').read_text(encoding='utf8')))
     # Plan anual oficial sectorial; no se distribuye a cada proyecto por su peso en el stock.
-    raw=plain((SRC/'official-rigi.html').read_text(encoding='utf8'))
+    raw=plain((SRC/'rigi-2026-12-08.html').read_text(encoding='utf8'))
     start=raw.rfind('[',0,raw.index('"year": "2024-01-02"'))
     plans,_=json.JSONDecoder().raw_decode(raw[start:])
     plan=next(p for p in plans if p['year'].startswith('2027'))
@@ -135,15 +135,16 @@ def build():
         scenarios.append(dict(name=name,import_share=imports,incremental_share=additional,tariff=rate,
             import_base_usd_millions=annual*imports*additional,
             cost_usd_millions=customs_cost(annual,imports,additional,rate)))
-    return dict(schema_version=1,reviewed=approval_updates['reviewed'],year=2027,
+    return dict(schema_version=1,reviewed='2026-12-08',year=2027,
         estimate_status='Escenarios condicionales de derechos de importación; no estimación del costo total',
         official_fiscal_cost_2027=None,total_estimated_cost_2027=None,
         registry=dict(raw_territorial_rows=len(current_rows),baseline_territorial_rows=len(rows)-2,project_count=len(projects),
             investment_usd_millions=sum(p['investment_usd_millions'] for p in projects),
             last_publication=max(p['published'] for p in projects),projects=projects,
             method='Se cuenta cada resolución una vez. Los 27 registros iniciales conservan el corte y los montos redondeados de Economía; las cuatro altas posteriores usan activos computables declarados en el Boletín Oficial. Un proyecto con dos VPU o dos provincias no se duplica. Las etapas de Argentina LNG suman USD 1 millón menos que el total declarado: se conserva este último. Son planes, no ejecución ni bases tributarias anuales.'),
+        approval_announcement=dict(date='2026-12-02',reported_count=32,verified_detailed_count=len(projects),source_file='economia-2026-12-02.html',source_url='https://www.argentina.gob.ar/noticias/luis-caputo-las-rondas-de-negocios-rigi-van-concretar-miles-de-oportunidades-de-negocios',status='Economía informa 32 aprobaciones; el registro público detallado y las resoluciones conciliadas reúnen 31 proyectos únicos. Diferencia de conteo pendiente de conciliación.'),
         customs=dict(investment_2027_usd_millions=annual,scenarios=scenarios,
-            plan_vintage='2026-11-01',plan_review_status='Último calendario sectorial archivado. La consulta del 29/11 devolvió HTTP 403; no se presume actualizado con las 31 aprobaciones.',
+            plan_vintage='2026-12-08',plan_review_status='Calendario sectorial oficial consultado el 08/12. La fuente no identifica el reparto anual por proyecto ni su ejecución.',
             formula='Plan anual × proporción importada × proporción que pagaría arancel sin RIGI × arancel medio contrafactual',
             assumptions='Las tres proporciones/tasas son supuestos de sensibilidad, no datos observados ni un intervalo estadístico. La proporción que pagaría descuenta arancel cero, origen Mercosur y exenciones previas, entre ellas Ley 24.196. No incluye tasa de estadística ni otros impuestos.',
             scope='Solo derechos de importación de las compras supuestas del plan sectorial 2027. No se reparte el monto por proyecto sin cronograma y NCM.'),

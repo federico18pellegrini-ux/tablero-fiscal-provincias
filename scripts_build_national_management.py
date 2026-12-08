@@ -11,6 +11,7 @@ import math
 from pathlib import Path
 import shutil
 from national_management_updates import build_updates
+from national_debt_updates import verified_debt_monthly, debt_csv
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'nacion/data'
@@ -132,6 +133,7 @@ def build():
                         'modificacion_pct': change(r['credito_vigente'], r['credito_presupuestado'])})
     datasets = {r['dataset']: {'unit': r['unit'], 'scope': r['scope'], 'method': r['method'],
                  'sources': [{'url': s['url'], 'file': s['file']} for s in r['sources']], 'files': r['files'], 'rows': r['rows']} for r in catalog}
+    debt_rows,debt_latest=verified_debt_monthly(get('deuda_stock_pagos'))
     return {
         'meta': {'reviewed': stages['corte'], 'execution_cutoff': stages['corte'], 'project_comparison_cutoff': '2026-09-15', 'real_base': '2026-08',
                  'published_datasets': 28, 'pending_datasets': 1, 'money_unit': 'ARS millones',
@@ -142,7 +144,7 @@ def build():
             'groups': {k: get('gasto_etapas_' + k) for k in ['jurisdiccion','funcion','objeto','territorio','programa']}},
         'cash': {'latest': verified_cash_latest(), 'reviewed': '2026-09-19', 'cutoff': '2026-08', 'comparison': cash, 'monthly': verified_cash_monthly(get('resultado_fiscal_caja_mensual'), get('ipc_observado'))},
         'resources': revenue_comparison,
-        'debt': {'monthly': get('deuda_stock_pagos'), 'schedule': get('vencimientos_perfil_marzo2026'),
+        'debt': {'monthly': debt_rows, 'latest_source': debt_latest, 'schedule': get('vencimientos_perfil_marzo2026'),
                  'annual_schedule': get('vencimientos_anuales_perfil_marzo2026'), 'cutoff_schedule': '2026-03-31'},
         'provinces': {'comparison': provincial, 'monthly': get('ron_provincias_mensual'), 'history': get('ron_historia_provincias_anual'), 'latest': load(ROOT / 'data/ron_latest.json')},
         'physical': {'coverage': get('metas_cobertura'), 'works_count': len(get('obras_ejecucion_fisica_financiera')),
@@ -185,10 +187,13 @@ def run(folder=None, check=False):
         import_package(folder)
     data = build()
     target = DATA / 'gestion.json'
+    csv_target=DATA/'debt-monthly.csv';csv_expected=debt_csv(data['debt']['monthly'])
     if check:
         assert load(target) == data, 'Regenerar gestion.json'
+        assert csv_target.read_text(encoding='utf8')==csv_expected,'Regenerar CSV de deuda'
     else:
         target.write_text(dump(data), encoding='utf-8')
+        csv_target.write_text(csv_expected,encoding='utf8',newline='')
     print('Gestión nacional: 28 conjuntos incorporados; serie de PIB separada. Integridad y totales conciliados.')
 
 if __name__ == '__main__':

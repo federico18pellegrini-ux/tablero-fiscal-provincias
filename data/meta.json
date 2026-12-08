@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-11-01T20:17:10.596832Z",
-  "structural_cutoff": "2026-06-30",
+  "generated_at": "2026-12-08T22:38:07.257046Z",
+  "structural_cutoff": "2026-03-31",
   "sources": {
     "recaudacion_propia_2026": {
-      "url": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026_1311.xlsx",
-      "max_period": "2026-10",
-      "pba_max_period": "2026-09",
-      "reviewed_at": "2026-11-29",
+      "url": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026.xlsx",
+      "max_period": "2026-11",
+      "pba_max_period": "2026-10",
+      "reviewed_at": "2026-12-08",
       "original": {
-        "path": "data/top_sources/top_mensual_2026_1311.xlsx",
-        "sha256": "10daadb4e195c881b8d12e61de85e8bda904c65b1ee75e78c88adb581ad1c497",
-        "bytes": 145092
+        "path": "data/top_sources/top_mensual_2026_20261208.xlsx",
+        "sha256": "80f089b945cd6ea707ab9d9dd8782522f4f11a3cfa734ab1adcecd5d2e5a27f0",
+        "bytes": 144744
       }
     },
     "transferencias_nacion_2026": {
-      "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
-      "max_period": "2026-10",
-      "pba_max_period": "2026-10",
-      "reviewed_at": "2026-11-01",
+      "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_8.xlsx",
+      "max_period": "2026-11",
+      "pba_max_period": "2026-11",
+      "reviewed_at": "2026-12-08",
       "original": {
-        "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
-        "path": "data/ron_sources/informacion_consolidada_2026_7.xlsx",
-        "sha256": "a6abf18e8c79beb0d79db1c243f4455508487c7ddec5f22e08fd80c56522ac9f",
-        "bytes": 431752,
-        "reviewed": "2026-11-01",
-        "period": "2026-10",
+        "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_8.xlsx",
+        "path": "data/ron_sources/ron-noviembre2026.xlsx",
+        "sha256": "3c918358a3e85fdcfd3a4dba1283f2f4209387e4017c81e49b4df51234ae20c7",
+        "bytes": 461672,
+        "reviewed": "2026-12-08",
+        "period": "2026-11",
         "unit": "ARS millones"
       }
     },
@@ -105,7 +105,7 @@
   },
   "rules": {
     "missing_values": "No se imputan. Los meses sin total oficial no se publican.",
-    "top_reconciliation": "DNAP: total mensual reconciliado con cinco componentes. Suplementos provinciales: conjunto exacto de impuestos provinciales verificados, sin ingresos no tributarios ni imputación de rubros ausentes.",
+    "top_reconciliation": "DNAP: cinco componentes conciliados. Suplementos provinciales verificados: prevalece su perímetro tributario, sin rubros no tributarios, meses repetidos ni ceros imputados.",
     "mixed_vintages": "Cada vista y tarjeta debe mostrar su fecha de corte específica."
   }
 }

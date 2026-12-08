@@ -24,7 +24,7 @@ test('execution uses full matched months and observed monthly deflation',()=>{
   const model=M.comparisons(B,G,'execution');
   assert.equal(model.rows.filter(r=>r.change!==null).length,29);
   near(model.total.after,G.execution.closed.total.real);
-  const intel=model.rows.find(r=>r.id==='2-12');near(intel.after,306632.5399899969);
+  const intel=model.rows.find(r=>r.id==='2-12');near(intel.after,306717.8330739776);
   const r=model.rows.find(r=>r.id==='1-1');
   near(r.before,490950.69875492);near(r.after,483887.199216574);
   near(r.change,-1.43873907426,1e-7);

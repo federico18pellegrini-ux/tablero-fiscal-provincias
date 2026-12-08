@@ -1,0 +1,333 @@
+{
+  "top-current": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026.xlsx",
+    "finalUrl": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026.xlsx",
+    "sha256": "80f089b945cd6ea707ab9d9dd8782522f4f11a3cfa734ab1adcecd5d2e5a27f0",
+    "bytes": 144744,
+    "archive": "outputs\\actualizacion-20261208\\sources\\top-current.html",
+    "links": []
+  },
+  "ron-current": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
+    "finalUrl": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
+    "sha256": "a6abf18e8c79beb0d79db1c243f4455508487c7ddec5f22e08fd80c56522ac9f",
+    "bytes": 431752,
+    "archive": "outputs\\actualizacion-20261208\\sources\\ron-current.html",
+    "links": []
+  },
+  "debt-oct": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx",
+    "finalUrl": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx",
+    "sha256": "9c394df7424ad27ff963e9faed8f8b09ad31128cfb5a5ea866eb05bb3bc38aa7",
+    "bytes": 837806,
+    "archive": "outputs\\actualizacion-20261208\\sources\\debt-oct.html",
+    "links": []
+  },
+  "arca-nov": {
+    "url": "https://www.arca.gob.ar/institucional/documentos/ARCA-Recaudacion-112026.pdf",
+    "finalUrl": "https://www.arca.gob.ar/institucional/documentos/ARCA-Recaudacion-112026.pdf",
+    "sha256": "eb5b1a8ce25cbf0b0eb6cfb39d04d72f1fb8ab2b14402c0c9e9f7cbbafda51f9",
+    "bytes": 1019797,
+    "archive": "outputs\\actualizacion-20261208\\sources\\arca-nov.pdf",
+    "links": []
+  },
+  "arca-months": {
+    "url": "https://contenidos.afip.gob.ar/institucional/estudios/archivos/serie2026.xls",
+    "finalUrl": "https://contenidos.afip.gob.ar/institucional/estudios/archivos/serie2026.xls",
+    "sha256": "0328f371db74e32a0b8dd378ed8d4b93d6d93adeb50b6e639bbbd0b094ca9780",
+    "bytes": 264704,
+    "archive": "outputs\\actualizacion-20261208\\sources\\arca-months.html",
+    "links": []
+  },
+  "arca-comparison": {
+    "url": "https://contenidos.afip.gob.ar/institucional/estudios/archivos/comparativo.noviembre26.xlsx",
+    "finalUrl": "https://contenidos.afip.gob.ar/institucional/estudios/archivos/comparativo.noviembre26.xlsx",
+    "sha256": "bb99b3ed5e7cd2cae0d8c793487f755c16a7bf1bf87859a88bdb166d46df3c9d",
+    "bytes": 28891,
+    "archive": "outputs\\actualizacion-20261208\\sources\\arca-comparison.html",
+    "links": []
+  },
+  "asuntos": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales",
+    "sha256": "4d5e2d53c065f7b2f2596f39922a446e6ff85e99323e909a0bdb7c26e57540b2",
+    "bytes": 35247,
+    "archive": "outputs\\actualizacion-20261208\\sources\\asuntos.html",
+    "links": [
+      {
+        "label": "Pasar al contenido principal",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales#main-content"
+      },
+      {
+        "label": "Ministerio de Economía",
+        "url": "https://www.argentina.gob.ar/economia"
+      },
+      {
+        "label": "Hacienda",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda"
+      },
+      {
+        "label": "Coordinación Fiscal Provincial",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial"
+      },
+      {
+        "label": "Recursos tributarios provinciales",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales/recursos-provinciales"
+      },
+      {
+        "label": "Ejecución presupuestaria provincial",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial"
+      },
+      {
+        "label": "Deuda pública provincial",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/deuda-publica-provincial"
+      },
+      {
+        "label": "Sector público municipal",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/sector-publico-municipal"
+      },
+      {
+        "label": "Información económica provincial",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/informacion-economica-provincial"
+      },
+      {
+        "label": "Ocupación y salarios",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ocupacion-y"
+      },
+      {
+        "label": "Coparticipación Federal \n             \n         Información más reciente.",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales/ron"
+      },
+      {
+        "label": "Ejecución Presupuestaria \n             \n         Información más reciente.",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/ejecucion-presupuestaria-provincial/ejecuciones"
+      },
+      {
+        "label": "Deuda pública Provincial \n             \n         Evolución de stock y servicios",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/deuda-publica-provincial/ultima-informacion"
+      },
+      {
+        "label": "Información fiscal municipal",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/sector-publico-municipal/esquema-de-ahorro-e"
+      },
+      {
+        "label": "Informes tributarios provinciales",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/coordinacion-fiscal-provincial/recursos-tributarios-de-origen-provincial-top"
+      },
+      {
+        "label": "Alícuotas Impuesto sobre Ingresos Brutos",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales/direccion-de-recursos-provinciales/ingresos-brutos"
+      }
+    ]
+  },
+  "senado": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1950.26/CD/PL",
+    "finalUrl": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1950.26/CD/PL",
+    "sha256": "3f16f07877a09274cfd25049f116ed60680b0a07a12fd6afc773c1a181ba5c58",
+    "bytes": 45891,
+    "archive": "outputs\\actualizacion-20261208\\sources\\senado.html",
+    "links": [
+      {
+        "label": "AGENDA",
+        "url": "https://www.senado.gob.ar/parlamentario/Agenda/AgendaWeb/08,12,2026"
+      },
+      {
+        "label": "Boletín de Novedades",
+        "url": "https://www.senado.gob.ar/parlamentario/sesiones/"
+      },
+      {
+        "label": "Dirección de Transparencia  y Fortalecimiento Institucional",
+        "url": "https://www.senado.gob.ar/micrositios/oficinatransparencia"
+      },
+      {
+        "label": "Partidas presupuestarias",
+        "url": "https://www.senado.gob.ar/administrativo/partida"
+      },
+      {
+        "label": "Guía de información disponible en el sitio",
+        "url": "https://www.senado.gob.ar/bundles/senadomicrositios/pdf/transparencia/guia.pdf"
+      }
+    ]
+  },
+  "sanmiguel-2026": {
+    "url": "https://www.msm.gov.ar/transparencia/",
+    "finalUrl": "https://www.msm.gov.ar/transparencia/",
+    "sha256": "ed0532963c69cbf0f0b0b31f1f379a4fe2add70d1543c42dfa599141efe9f490",
+    "bytes": 69248,
+    "archive": "outputs\\actualizacion-20261208\\sources\\sanmiguel-2026.html",
+    "links": [
+      {
+        "label": "1.2. Prespuesto de Gastos Aprobado 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/1.2.-Prespuesto-de-Gastos-Aprobado-2025.pdf"
+      },
+      {
+        "label": "1Fiscal e Impositiva 2025 registrada",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/1Fiscal-e-Impositiva-2025-registrada.pdf"
+      },
+      {
+        "label": "3.1 Estado de Ejecución del Calculo de Recursos por Procedencia 4to Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.1-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Procedencia-4to-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.2 Estado de Ejecución del Calculo de Recursos por Caracter Economico 4to Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.2-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Caracter-Economico-4to-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.5 Ejecución de Gastos por Objeto hasta Programa",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.5-Ejecucion-de-Gastos-por-Objeto-hasta-Programa.pdf"
+      },
+      {
+        "label": "3.5 Ejecución de Gastos por Objeto",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.5-Ejecucion-de-Gastos-por-Objeto.pdf"
+      },
+      {
+        "label": "3.5 Estado de Ejecución de Gastos por Objeto hasta Partida Principal 4to Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.5-Estado-de-Ejecucion-de-Gastos-por-Objeto-hasta-Partida-Principal-4to-Trimestre-2025.pdf"
+      },
+      {
+        "label": "4.1 Estado de Ejecución de Gastos por Finalidad y Función",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/4.1-Estado-de-Ejecucion-de-Gastos-por-Finalidad-y-Funcion.pdf"
+      },
+      {
+        "label": "STOCK DE DEUDA 31-12-2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/STOCK-DE-DEUDA-31-12-2025-.pdf"
+      },
+      {
+        "label": "1.2 Presupuesto de Gastos Aprobado 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/1.2-Presupuesto-de-Gastos-Aprobado-2026.pdf"
+      },
+      {
+        "label": "3.1 Estado de Ejecución de Recursos por Procedencia 1er Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.1-Estado-de-Ejecucion-de-Recursos-por-Procedencia-1er-Trimestre-2026.pdf"
+      },
+      {
+        "label": "3.2 Estado de Ejecución de Recursos por Caracter Económico 1er Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.2-Estado-de-Ejecucion-de-Recursos-por-Caracter-Economico-1er-Trimestre-2026.pdf"
+      },
+      {
+        "label": "3.4 Estado de Ejeución de Gastos por Objeto 4to Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.4-Estado-de-Ejeucion-de-Gastos-por-Objeto-4to-Trimestre-2026.pdf"
+      },
+      {
+        "label": "3.5 Estado de Ejecución de Gastos hasta partida Principal 4to Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.5-Estado-de-Ejecucion-de-Gastos-hasta-partida-Principal-4to-Trimestre-2026.pdf"
+      },
+      {
+        "label": "3.5 Estado de Ejecución de Gastos hasta Programa 4to Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/3.5-Estado-de-Ejecucion-de-Gastos-hasta-Programa-4to-Trimestre-2026.pdf"
+      },
+      {
+        "label": "4.1 Estado de Ejecución de Gastos por Finalidad y Función 1er Trimestre 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/4.1-Estado-de-Ejecucion-de-Gastos-por-Finalidad-y-Funcion-1er-Trimestre-2026.pdf"
+      },
+      {
+        "label": "Ordenanza Fiscal y Tarifaria 2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/Ordenanza-Fiscal-y-Tarifaria-2026.pdf"
+      },
+      {
+        "label": "STOCK DE DEUDA 31-03-2026",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2026/04/STOCK-DE-DEUDA-31-03-2026.pdf"
+      },
+      {
+        "label": "1.1. Fiscal e Impositiva 2025 registrada.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/Fiscal-e-Impositiva-2025-registrada.pdf"
+      },
+      {
+        "label": "1.2. Prespuesto de Gastos Aprobado 2025 – Partida Principal.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/1.2.-Prespuesto-de-Gastos-Aprobado-2025-Partida-Principal.pdf"
+      },
+      {
+        "label": "3.1. Estado de Ejecución del Calculo de Recursos por Procedencia.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/3.1.-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Procedencia.pdf"
+      },
+      {
+        "label": "3.2. Estado de Ejecución de Recursos por Caracter Economico.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/3.2.-Estado-de-Ejecucion-de-Recursos-por-Caracter-Economico.pdf"
+      },
+      {
+        "label": "3.4 Estado de Ejecución de Gastos por objeto.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/3.4-Estado-de-Ejecucion-de-Gastos-por-objeto.pdf"
+      },
+      {
+        "label": "3.5. Ejecución de Gastos – hasta partida principal y Programas.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/3.5.-Ejeucucion-de-Gastos-hasta-partida-principal-y-Programas.pdf"
+      },
+      {
+        "label": "3.5. bis Ejecución de Gastos – PArtida Principal y hasta obras.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/3.5.-bis-Ejecucion-de-Gastos-PArtida-Principal-y-hasta-obras.pdf"
+      },
+      {
+        "label": "4.1. Estado de finalidad y función.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/4.1-Estado-de-finalidad-y-funcion.pdf"
+      },
+      {
+        "label": "5.1. Stock de deuda y perfil de vencimientos – Planilla Modelo 31-03-2025.pdf",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/05/05.01-STOCK-DE-DEUDA-Y-PERFIL-DE-VENCIMIENTOS-Planilla-Modelo-31-03-2025.pdf"
+      },
+      {
+        "label": "1. Fiscal e Impositiva 2025 registrada",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/1Fiscal-e-Impositiva-2025-registrada.pdf"
+      },
+      {
+        "label": "1.2. Prespuesto de Gastos Aprobado 2025 – Partida Principal",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/1.2.-Prespuesto-de-Gastos-Aprobado-2025-Partida-Principal.pdf"
+      },
+      {
+        "label": "3.1 Estado de Ejecución del Calculo de Recursos por Procedencia 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.1-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Procedencia-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.2 Estado de Ejecución del Calculo de Recursos por Caracter Economico 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.2-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Caracter-Economico-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.4 Estado de Ejecución de Gastos por Objeto 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.4-Estado-de-Ejecucion-de-Gastos-por-Objeto-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.5 Estado de Ejecución de Gastos por Objeto 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.5-Estado-de-Ejecucion-de-Gastos-por-Objeto-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.5 BIS Estado de Ejecución de Gastos por Objeto gasta programa 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.5-BIS-Estado-de-Ejecucion-de-Gastos-por-Objeto-gasta-programa-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "4.1 Estado de Ejecución de Gastos por Finalidad y Función 2do Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/4.1-Estado-de-Ejecucion-de-Gastos-por-Finalidad-y-Funcion-2do-Trimestre-2025.pdf"
+      },
+      {
+        "label": "1. Fiscal e Impositiva 2025 registrada",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/1Fiscal-e-Impositiva-2025-registrada-1.pdf"
+      },
+      {
+        "label": "1.2. Prespuesto de Gastos Aprobado 2025 – Partida Principal",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/1.2.-Prespuesto-de-Gastos-Aprobado-2025-Partida-Principal-1.pdf"
+      },
+      {
+        "label": "3.1 Estado de Ejecución del Calculo de Recursos por Procedencia 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.1-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Procedencia-3er-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.2 Estado de Ejecución del Calculo de Recursos por Caracter Economico 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.2-Estado-de-Ejecucion-del-Calculo-de-Recursos-por-Caracter-Economico-3er-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.4 Estado de Ejecución de Gastos por Objeto 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.4-Estado-de-Ejecucion-de-Gastos-por-Objeto-3er-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.5 Estado de Ejecución de Gastos por Objeto 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.5-Estado-de-Ejecucion-de-Gastos-por-Objeto-3er-Trimestre-2025.pdf"
+      },
+      {
+        "label": "3.5 BIS Estado de Ejecución de Gastos por Objeto gasta programa 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/3.5-BIS-Estado-de-Ejecucion-de-Gastos-por-Objeto-gasta-programa-3er-Trimestre-2025.pdf"
+      },
+      {
+        "label": "4.1 Estado de Ejecución de Gastos por Finalidad y Función 3er Trimestre 2025",
+        "url": "https://www.msm.gov.ar/wp-content/uploads/2025/10/4.1-Estado-de-Ejecucion-de-Gastos-por-Finalidad-y-Funcion-3er-Trimestre-2025.pdf"
+      }
+    ]
+  }
+}

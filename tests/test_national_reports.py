@@ -65,15 +65,15 @@ class NationalReportsTest(unittest.TestCase):
             all_text = ' '.join('\n'.join(texts).split())
             self.assertIn('IPC promedio', all_text)
             self.assertIn('no significa necesariamente haberla pagado', all_text)
-            self.assertIn('85,2%', texts[7])
-            self.assertIn('Noviembre (parcial)', texts[7])
+            self.assertIn('85,0%', texts[7])
+            self.assertIn('Diciembre (parcial)', texts[7])
             if entry['price'] == 'real':
-                self.assertRegex(texts[7], r'Noviembre \(parcial\)\s+s/d')
+                self.assertRegex(texts[7], r'Diciembre \(parcial\)\s+s/d')
             self.assertGreater(len(reader.pages[9].get('/Annots', [])), 9)
             for phrase in ['LECTURA CENTRAL', 'PRIORIDADES', 'ORGANISMOS', 'FUNCIONES', 'PROGRAMAS', 'TERRITORIO', 'INGRESOS Y ECONOMÍA', 'EJECUCIÓN', 'HISTORIA Y LECTURA FINAL', 'MÉTODO Y FUENTES']:
                 self.assertIn(phrase, all_text)
             self.assertEqual(reader.metadata.author, 'Federico Pellegrini')
-            self.assertIn('484.917', all_text)
+            self.assertIn('489.634', all_text)
             self.assertIn('2007', all_text)
             self.assertIn('1.894', all_text)
             self.assertIn('31/03/2026', all_text)
@@ -118,7 +118,7 @@ class NationalReportsTest(unittest.TestCase):
             self.assertEqual(len(reader.pages),1)
             text=reader.pages[0].extract_text()
             latest=next(x for x in management['provinces']['latest']['rows'] if x['province']==entry['province'])
-            for term in [entry['province'],'Federico Pellegrini','Página 1','no se suman','Cierre estimado','enero-octubre',money(latest['ytd_nominal']),money(latest['month_nominal']),money(t['worksTotal'])]:
+            for term in [entry['province'],'Federico Pellegrini','Página 1','no se suman','Cierre estimado','enero-noviembre',money(latest['ytd_nominal']),money(latest['month_nominal']),money(t['worksTotal'])]:
                 self.assertIn(term,text)
             self.assertGreaterEqual(len(reader.pages[0].get('/Annots',[])),4)
         with self.assertRaises(AssertionError):territory_data(self.data,management,999)
@@ -169,7 +169,7 @@ class PrioritiesPdfTests(unittest.TestCase):
         self.assertEqual(len(rows),29)
         self.assertAlmostEqual(totals[1],134812231.62659156,places=5)
         intel=next(r for r in rows if r['id']=='2-12')
-        self.assertAlmostEqual(intel['after'],306632.5399899969,places=5)
+        self.assertAlmostEqual(intel['after'],306717.8330739776,places=5)
         self.assertAlmostEqual(sum(r['share_after'] for r in rows),100)
 
 if __name__ == '__main__':

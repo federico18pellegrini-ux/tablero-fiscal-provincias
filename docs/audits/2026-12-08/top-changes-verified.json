@@ -1,0 +1,603 @@
+{
+  "new_province_months": [
+    [
+      "Buenos Aires",
+      "2026-10"
+    ],
+    [
+      "Catamarca",
+      "2026-11"
+    ],
+    [
+      "Chubut",
+      "2026-11"
+    ],
+    [
+      "Formosa",
+      "2026-11"
+    ],
+    [
+      "La Pampa",
+      "2026-10"
+    ],
+    [
+      "La Rioja",
+      "2026-10"
+    ],
+    [
+      "Misiones",
+      "2026-11"
+    ],
+    [
+      "Río Negro",
+      "2026-11"
+    ],
+    [
+      "San Juan",
+      "2026-11"
+    ],
+    [
+      "San Luis",
+      "2026-11"
+    ],
+    [
+      "Santa Fe",
+      "2026-10"
+    ],
+    [
+      "Santiago del Estero",
+      "2026-11"
+    ],
+    [
+      "Tierra del Fuego",
+      "2026-10"
+    ],
+    [
+      "Tucumán",
+      "2026-10"
+    ]
+  ],
+  "new_records": 70,
+  "revised_records": 7,
+  "changed": [
+    {
+      "province": "Buenos Aires",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 73896.54674832463
+    },
+    {
+      "province": "Buenos Aires",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 1222995.81461852
+    },
+    {
+      "province": "Buenos Aires",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 89713.89112810821
+    },
+    {
+      "province": "Buenos Aires",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 53094.2702663672
+    },
+    {
+      "province": "Buenos Aires",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 149987.03380540005
+    },
+    {
+      "province": "Catamarca",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 414.80773605
+    },
+    {
+      "province": "Catamarca",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 20945.92642803
+    },
+    {
+      "province": "Catamarca",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 278.81750715
+    },
+    {
+      "province": "Catamarca",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 130.77956561
+    },
+    {
+      "province": "Catamarca",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 862.09860113
+    },
+    {
+      "province": "Chubut",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 0.0
+    },
+    {
+      "province": "Chubut",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 55371.81427061
+    },
+    {
+      "province": "Chubut",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 51.87675324
+    },
+    {
+      "province": "Chubut",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 32.14648193
+    },
+    {
+      "province": "Chubut",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 9646.92456685
+    },
+    {
+      "province": "Entre Ríos",
+      "period": "2026-02",
+      "tax": "Otros",
+      "previous": 1922.430093,
+      "current": 1922.430412
+    },
+    {
+      "province": "Entre Ríos",
+      "period": "2026-03",
+      "tax": "Automotores",
+      "previous": 6963.69165,
+      "current": 6963.69195
+    },
+    {
+      "province": "Formosa",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 0.0
+    },
+    {
+      "province": "Formosa",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 16452.04458024
+    },
+    {
+      "province": "Formosa",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 152.45096115
+    },
+    {
+      "province": "Formosa",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 25.2330838
+    },
+    {
+      "province": "Formosa",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 1946.77513632
+    },
+    {
+      "province": "La Pampa",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 4759.981613180001
+    },
+    {
+      "province": "La Pampa",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 43502.91815608
+    },
+    {
+      "province": "La Pampa",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 2320.73630538
+    },
+    {
+      "province": "La Pampa",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 144.15879145
+    },
+    {
+      "province": "La Pampa",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 5748.6830638500005
+    },
+    {
+      "province": "La Rioja",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 1085.52569743
+    },
+    {
+      "province": "La Rioja",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 13199.08660696
+    },
+    {
+      "province": "La Rioja",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 327.12826414
+    },
+    {
+      "province": "La Rioja",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 0.0
+    },
+    {
+      "province": "La Rioja",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 1833.58547697
+    },
+    {
+      "province": "Misiones",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 322.29880762
+    },
+    {
+      "province": "Misiones",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 87687.94495172
+    },
+    {
+      "province": "Misiones",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 2181.14093352
+    },
+    {
+      "province": "Misiones",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 244.03617903
+    },
+    {
+      "province": "Misiones",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 6252.6244958
+    },
+    {
+      "province": "Río Negro",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 6062.95057001
+    },
+    {
+      "province": "Río Negro",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 68116.76931586
+    },
+    {
+      "province": "Río Negro",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 1808.01804696
+    },
+    {
+      "province": "Río Negro",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 2730.80071219
+    },
+    {
+      "province": "Río Negro",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 5029.35881661
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": 3718.21950561,
+      "current": 395.841308
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 2651.586136
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 28713.201565
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 443.706916
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 410.40607800000004
+    },
+    {
+      "province": "San Juan",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 2994.905296
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-01",
+      "tax": "Iibb",
+      "previous": 27476.85782109,
+      "current": 27476.77368004
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 2348.0671591
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 31913.02159004
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 1562.82114357
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 0.88714339
+    },
+    {
+      "province": "San Luis",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 3762.33944363
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-07",
+      "tax": "Automotores",
+      "previous": 477.28668588125004,
+      "current": 324.64
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-08",
+      "tax": "Automotores",
+      "previous": 417.423283382,
+      "current": 274.98
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-09",
+      "tax": "Automotores",
+      "previous": 680.7615633168,
+      "current": 603.55
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 305.36
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 270629.04
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 15987.22
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 983.46
+    },
+    {
+      "province": "Santa Fe",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 27288.87
+    },
+    {
+      "province": "Santiago del Estero",
+      "period": "2026-11",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 1254.65597267
+    },
+    {
+      "province": "Santiago del Estero",
+      "period": "2026-11",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 26865.1806961
+    },
+    {
+      "province": "Santiago del Estero",
+      "period": "2026-11",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 2934.76924911
+    },
+    {
+      "province": "Santiago del Estero",
+      "period": "2026-11",
+      "tax": "Otros",
+      "previous": null,
+      "current": 184.01412163
+    },
+    {
+      "province": "Santiago del Estero",
+      "period": "2026-11",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 2777.04349285
+    },
+    {
+      "province": "Tierra del Fuego",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 0.0
+    },
+    {
+      "province": "Tierra del Fuego",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 17283.230873809996
+    },
+    {
+      "province": "Tierra del Fuego",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 59.46385453
+    },
+    {
+      "province": "Tierra del Fuego",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 13495.99540335
+    },
+    {
+      "province": "Tierra del Fuego",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 2420.51723719
+    },
+    {
+      "province": "Tucumán",
+      "period": "2026-10",
+      "tax": "Automotores",
+      "previous": null,
+      "current": 4876.481901
+    },
+    {
+      "province": "Tucumán",
+      "period": "2026-10",
+      "tax": "Iibb",
+      "previous": null,
+      "current": 103773.456725
+    },
+    {
+      "province": "Tucumán",
+      "period": "2026-10",
+      "tax": "Inmobiliario",
+      "previous": null,
+      "current": 1121.858498
+    },
+    {
+      "province": "Tucumán",
+      "period": "2026-10",
+      "tax": "Otros",
+      "previous": null,
+      "current": 5183.159379
+    },
+    {
+      "province": "Tucumán",
+      "period": "2026-10",
+      "tax": "Sellos",
+      "previous": null,
+      "current": 13303.55795
+    }
+  ]
+}

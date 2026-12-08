@@ -45,7 +45,7 @@ def build():
     assert 'etapas posteriores' in PdfReader(SOURCES/'mensaje2027.pdf').pages[41].extract_text()
     # HTML oficial: se toma la lista sectorial de planes aprobados, no los contadores
     # animados inicializados en cero ni la suma de subsectores redondeados por separado.
-    raw = (SOURCES/'rigi-2026-11-01.html').read_text(encoding='utf8')
+    raw = (SOURCES/'rigi-2026-12-08.html').read_text(encoding='utf8')
     plain = html.unescape(re.sub('<[^>]+>','',raw))
     start = plain.rfind('[',0,plain.index('"year": "2024-01-02"'))
     plans, _ = json.JSONDecoder().raw_decode(plain[start:])

@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'nacion/reports'
 SITE = 'https://tablero.federicopellegrini.com.ar/nacion/'
 BASES = {'current': 'Vigente 2026', 'law': 'Inicial 2026', 'closing': 'Cierre estimado 2026'}
-INPUTS = ['nacion/data/legislative-status.json', 'nacion/data/execution-closed.json', 'nacion/data/rigi-estimate.json', 'scripts_build_rigi_estimate.py', 'nacion/data/tax-expenditures.json', 'national_tax_report.py', 'nacion/data/execution-latest.json', 'national_priorities_report.py', 'nacion/data/benefits.json', 'nacion/priorities-model.js', 'nacion/data/budget.json', 'data/ipc_source.json', 'scripts_export_national_reports.py', 'national_management_report.py', 'nacion/data/gestion.json',
+INPUTS = ['nacion/data/debt-latest.json','national_debt_updates.py','nacion/data/legislative-status.json', 'nacion/data/execution-closed.json', 'nacion/data/rigi-estimate.json', 'scripts_build_rigi_estimate.py', 'nacion/data/tax-expenditures.json', 'national_tax_report.py', 'nacion/data/execution-latest.json', 'national_priorities_report.py', 'nacion/data/benefits.json', 'nacion/priorities-model.js', 'nacion/data/budget.json', 'data/ipc_source.json', 'scripts_export_national_reports.py', 'national_management_report.py', 'nacion/data/gestion.json',
           'national_decision_report.py', 'national_territory_report.py', 'national_portfolio_report.py', 'nacion/data/decisions.json',
           'municipios/assets/manrope-400.ttf', 'municipios/assets/manrope-700.ttf']
 INK, TEAL, MUTED, LINE, PALE, RED = map(colors.HexColor, ['#0a192f', '#254b73', '#64748b', '#e2e8f0', '#f1f5f9', '#b91c1c'])
@@ -127,7 +127,7 @@ class Report:
     def note(self, text):
         self.add(text, 'small')
 
-    def table(self, headings, rows, widths, compact=False):
+    def table(self, headings, rows, widths, compact=False, padding=None):
         def cell(value, index, header=False):
             text = escape(str(value))
             if not header and index > 0 and str(value).startswith('-'):
@@ -140,7 +140,7 @@ class Report:
             ('ROWBACKGROUNDS', (0, 1), (-1, -1), [colors.white, colors.HexColor('#f8faf8')]),
             ('LINEBELOW', (0, 0), (-1, 0), .6, LINE), ('LINEBELOW', (0, -1), (-1, -1), .4, LINE),
             ('LEFTPADDING', (0, 0), (-1, -1), 6), ('RIGHTPADDING', (0, 0), (-1, -1), 6),
-            ('TOPPADDING', (0, 0), (-1, -1), 3 if compact else 5), ('BOTTOMPADDING', (0, 0), (-1, -1), 3 if compact else 5),
+            ('TOPPADDING', (0, 0), (-1, -1), padding if padding is not None else 3 if compact else 5), ('BOTTOMPADDING', (0, 0), (-1, -1), padding if padding is not None else 3 if compact else 5),
         ]))
         self.story.extend([t, Spacer(1, 10)])
 
@@ -260,12 +260,12 @@ class Report:
         self.table(['Jurisdicción', 'Vigente', 'Devengado', 'Ejecución'],
                    [[r['name'], num(r['current'], 0), num(sum(m['accrued'] for m in r['months']), 0), pct(ratio(sum(m['accrued'] for m in r['months']), r['current']))] for r in d['execution'][1:]],
                    [WIDTH - 231, 86, 86, 59], compact=True)
-        self.note('Cuadro por jurisdicción: millones de pesos corrientes. El porcentaje siempre divide devengado nominal por vigente nominal; no cambia al elegir precios constantes.')
+        self.note('Organismos: millones corrientes. Ejecución = gasto reconocido / crédito vigente; no cambia con la unidad elegida.')
         self.add('El recorrido mensual del total', 'heading')
         self.table(['Mes 2026', 'Gasto del mes', 'Acumulado / vigente'],
                    [[MONTHS[m['month'] - 1] + (' (parcial)' if m['partial'] else ''), num(m['real'] if self.mode == 'real' else m['accrued'], 0), pct(ratio(sum(x['accrued'] for x in ex['months'][:i+1]), ex['current']))] for i, m in enumerate(ex['months'])],
-                   [WIDTH - 235, 105, 130], compact=True)
-        self.note(f"Gasto mensual en millones · {self.units}. Octubre está completo. Noviembre llega al {date(d['execution_display_cutoff'])} y es parcial. El ajuste real llega a octubre, último mes con IPC observado.")
+                   [WIDTH - 235, 105, 130], compact=True, padding=2)
+        self.note(f"Gasto mensual en millones · {self.units}. Noviembre completo; diciembre parcial al {date(d['execution_display_cutoff'])}. Ajuste real hasta octubre, último IPC observado.")
 
         self.section('09 / Historia y lectura final', 'Mirar más allá de un solo año', 'Presupuesto Abierto: totales anuales de ejecución. ONP: proyecto 2027. INDEC: IPC; 2026-2027, escenario.')
         self.add('Entre 2023 y 2025 se muestra el gasto reconocido al cierre de cada año. En 2026, el presupuesto vigente; en 2027, el proyecto. La diferencia entre una autorización y su ejecución importa porque parte de lo aprobado puede quedar sin usar.')
@@ -395,7 +395,7 @@ class Report:
             self.appendix()
             closed = json.loads((ROOT / 'nacion/data/execution-closed.json').read_text(encoding='utf8'))
             self.section('Anexo / Octubre completo', 'Ejecución por programa',
-                         'Presupuesto Abierto: ejecución mensual 2026, revisión 17/11/2026. IPC observado.')
+                         'Presupuesto Abierto: ejecución mensual 2026, revisión 02/12/2026. IPC observado.')
             self.note('Montos en millones · ' + self.units + '. Enero–octubre completo. '
                       'Cada fila identifica organismo ejecutor y programa. El cambio interanual individual requiere verificar la continuidad del programa.')
             real = self.mode == 'real'

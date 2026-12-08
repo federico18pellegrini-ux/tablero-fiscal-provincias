@@ -1,160 +1,160 @@
 {
-  "reviewed": "2026-11-01",
-  "period": "2026-10",
+  "reviewed": "2026-12-08",
+  "period": "2026-11",
   "real_available_through": "2026-10",
   "source": {
-    "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_7.xlsx",
-    "path": "data/ron_sources/informacion_consolidada_2026_7.xlsx",
-    "sha256": "a6abf18e8c79beb0d79db1c243f4455508487c7ddec5f22e08fd80c56522ac9f",
-    "bytes": 431752,
-    "reviewed": "2026-11-01",
-    "period": "2026-10",
+    "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_8.xlsx",
+    "path": "data/ron_sources/ron-noviembre2026.xlsx",
+    "sha256": "3c918358a3e85fdcfd3a4dba1283f2f4209387e4017c81e49b4df51234ae20c7",
+    "bytes": 461672,
+    "reviewed": "2026-12-08",
+    "period": "2026-11",
     "unit": "ARS millones"
   },
   "rows": [
     {
       "province": "Buenos Aires",
-      "month_nominal": 1648339.9817444761,
-      "ytd_nominal": 14915314.407227343,
-      "ytd_nominal_change_pct": 32.7198911082796
+      "month_nominal": 1504732.77562996,
+      "ytd_nominal": 16420047.182857303,
+      "ytd_nominal_change_pct": 32.21382154269668
     },
     {
       "province": "CABA",
-      "month_nominal": 160695.791102608,
-      "ytd_nominal": 1411559.8454607497,
-      "ytd_nominal_change_pct": 31.85646849854502
+      "month_nominal": 147317.6574300825,
+      "ytd_nominal": 1558877.5028908323,
+      "ytd_nominal_change_pct": 31.302646099264877
     },
     {
       "province": "Catamarca",
-      "month_nominal": 187169.11953963427,
-      "ytd_nominal": 1684408.7402897512,
-      "ytd_nominal_change_pct": 34.474866659825246
+      "month_nominal": 169998.7873445916,
+      "ytd_nominal": 1854407.527634343,
+      "ytd_nominal_change_pct": 33.72286665848505
     },
     {
       "province": "Chaco",
-      "month_nominal": 348215.3002598992,
-      "ytd_nominal": 3098096.5059042606,
-      "ytd_nominal_change_pct": 32.53555604544538
+      "month_nominal": 317307.5244871483,
+      "ytd_nominal": 3415404.0303914086,
+      "ytd_nominal_change_pct": 31.988871524034025
     },
     {
       "province": "Chubut",
-      "month_nominal": 112571.52237701947,
-      "ytd_nominal": 1000195.077365603,
-      "ytd_nominal_change_pct": 33.117059295435894
+      "month_nominal": 101754.89365930353,
+      "ytd_nominal": 1101949.9710249065,
+      "ytd_nominal_change_pct": 32.54574707463676
     },
     {
       "province": "Corrientes",
-      "month_nominal": 263212.6883681437,
-      "ytd_nominal": 2343939.49477414,
-      "ytd_nominal_change_pct": 32.662372583625235
+      "month_nominal": 239732.8016646916,
+      "ytd_nominal": 2583672.296438832,
+      "ytd_nominal_change_pct": 32.11657587057719
     },
     {
       "province": "Córdoba",
-      "month_nominal": 611182.2774235723,
-      "ytd_nominal": 5453805.861441196,
-      "ytd_nominal_change_pct": 32.695054602158805
+      "month_nominal": 557983.6946599921,
+      "ytd_nominal": 6011789.556101188,
+      "ytd_nominal_change_pct": 32.09549307056334
     },
     {
       "province": "Entre Ríos",
-      "month_nominal": 336779.08419493545,
-      "ytd_nominal": 2995904.9898416125,
-      "ytd_nominal_change_pct": 32.465105857387975
+      "month_nominal": 306910.636801293,
+      "ytd_nominal": 3302815.6266429056,
+      "ytd_nominal_change_pct": 31.90387712128122
     },
     {
       "province": "Formosa",
-      "month_nominal": 252102.28840597835,
-      "ytd_nominal": 2240412.93137889,
-      "ytd_nominal_change_pct": 32.59415506758165
+      "month_nominal": 229388.65725544683,
+      "ytd_nominal": 2469801.5886343364,
+      "ytd_nominal_change_pct": 32.03785227409064
     },
     {
       "province": "Jujuy",
-      "month_nominal": 197238.9593404498,
-      "ytd_nominal": 1752084.595264989,
-      "ytd_nominal_change_pct": 32.68151413177496
+      "month_nominal": 179372.16343087069,
+      "ytd_nominal": 1931456.7586958597,
+      "ytd_nominal_change_pct": 32.12944209055981
     },
     {
       "province": "La Pampa",
-      "month_nominal": 131055.2480155603,
-      "ytd_nominal": 1166445.485853283,
-      "ytd_nominal_change_pct": 32.77985512079267
+      "month_nominal": 118791.43707577435,
+      "ytd_nominal": 1285236.9229290574,
+      "ytd_nominal_change_pct": 32.20369064429425
     },
     {
       "province": "La Rioja",
-      "month_nominal": 142082.22232721903,
-      "ytd_nominal": 1260745.5037789585,
-      "ytd_nominal_change_pct": 32.5253849024584
+      "month_nominal": 128766.51312264283,
+      "ytd_nominal": 1389512.0169016013,
+      "ytd_nominal_change_pct": 31.96228653577191
     },
     {
       "province": "Mendoza",
-      "month_nominal": 288638.3393018941,
-      "ytd_nominal": 2564437.368156267,
-      "ytd_nominal_change_pct": 32.60658724932779
+      "month_nominal": 263224.3915184867,
+      "ytd_nominal": 2827661.7596747535,
+      "ytd_nominal_change_pct": 32.05619674538682
     },
     {
       "province": "Misiones",
-      "month_nominal": 235150.88871027713,
-      "ytd_nominal": 2096647.385199893,
-      "ytd_nominal_change_pct": 32.8950912381927
+      "month_nominal": 214096.34319105538,
+      "ytd_nominal": 2310743.7283909484,
+      "ytd_nominal_change_pct": 32.335641730331034
     },
     {
       "province": "Neuquén",
-      "month_nominal": 124098.56890030958,
-      "ytd_nominal": 1102828.62609789,
-      "ytd_nominal_change_pct": 33.304747480034806
+      "month_nominal": 112717.12194074382,
+      "ytd_nominal": 1215545.748038634,
+      "ytd_nominal_change_pct": 32.74227809028771
     },
     {
       "province": "Río Negro",
-      "month_nominal": 175205.45207265328,
-      "ytd_nominal": 1555074.0706907688,
-      "ytd_nominal_change_pct": 32.90526868025707
+      "month_nominal": 159488.91633343042,
+      "ytd_nominal": 1714562.9870241992,
+      "ytd_nominal_change_pct": 32.34127243332641
     },
     {
       "province": "Salta",
-      "month_nominal": 272455.850387935,
-      "ytd_nominal": 2474579.2354451017,
-      "ytd_nominal_change_pct": 33.256336859413096
+      "month_nominal": 248103.41352236818,
+      "ytd_nominal": 2722682.6489674696,
+      "ytd_nominal_change_pct": 32.355024506851635
     },
     {
       "province": "San Juan",
-      "month_nominal": 231442.60707184434,
-      "ytd_nominal": 2054552.7798233817,
-      "ytd_nominal_change_pct": 32.62980791830235
+      "month_nominal": 210898.00625168363,
+      "ytd_nominal": 2265450.7860750654,
+      "ytd_nominal_change_pct": 32.06857014353612
     },
     {
       "province": "San Luis",
-      "month_nominal": 155359.53491976697,
-      "ytd_nominal": 1381737.2574553716,
-      "ytd_nominal_change_pct": 32.75847725095058
+      "month_nominal": 141360.13202919322,
+      "ytd_nominal": 1523097.3894845648,
+      "ytd_nominal_change_pct": 32.18196557078621
     },
     {
       "province": "Santa Cruz",
-      "month_nominal": 111130.5337797727,
-      "ytd_nominal": 985098.2488831917,
-      "ytd_nominal_change_pct": 33.105217863071104
+      "month_nominal": 100043.61913547365,
+      "ytd_nominal": 1085141.8680186654,
+      "ytd_nominal_change_pct": 32.52127140128831
     },
     {
       "province": "Santa Fe",
-      "month_nominal": 627956.1442035032,
-      "ytd_nominal": 5589645.64617658,
-      "ytd_nominal_change_pct": 32.43627252896388
+      "month_nominal": 573291.5092643156,
+      "ytd_nominal": 6162937.155440896,
+      "ytd_nominal_change_pct": 31.874891887128886
     },
     {
       "province": "Santiago del Estero",
-      "month_nominal": 287464.32981011324,
-      "ytd_nominal": 2554886.742167316,
-      "ytd_nominal_change_pct": 32.545478445128495
+      "month_nominal": 262009.61281055523,
+      "ytd_nominal": 2816896.3549778713,
+      "ytd_nominal_change_pct": 32.0006818461257
     },
     {
       "province": "Tierra del Fuego",
-      "month_nominal": 85615.60951252881,
-      "ytd_nominal": 759354.1180092298,
-      "ytd_nominal_change_pct": 33.01167326350678
+      "month_nominal": 77659.26282923683,
+      "ytd_nominal": 837013.3808384666,
+      "ytd_nominal_change_pct": 32.435870343116214
     },
     {
       "province": "Tucumán",
-      "month_nominal": 330152.3312247631,
-      "ytd_nominal": 2966351.9178422666,
-      "ytd_nominal_change_pct": 32.612744694228304
+      "month_nominal": 301120.25082813995,
+      "ytd_nominal": 3267472.1686704066,
+      "ytd_nominal_change_pct": 31.946726419734972
     }
   ]
 }
