@@ -22,7 +22,7 @@ class ProvincialSeptember(unittest.TestCase):
         self.assertNotEqual(totals['Santa Cruz','2026-08'],totals['Santa Cruz','2026-04'])
         self.assertAlmostEqual(totals['La Pampa','2026-09'],48765.40227457,places=6)
         self.assertAlmostEqual(totals['Buenos Aires','2026-09'],1582201.037974436,places=6)
-        self.assertAlmostEqual(totals['Santa Fe','2026-09'],308009.5339686068,places=6)
+        self.assertAlmostEqual(totals['Santa Fe','2026-09'],307932.32240529,places=6)
 
     def test_verified_totals_exclude_non_tax_and_do_not_impute(self):
         with (ROOT/'top_mensual_2026_normalizado.csv').open(encoding='utf8') as f:rows=list(csv.DictReader(f))

@@ -108,7 +108,7 @@ test('all 24 provinces preserve population denominators and separate budget tran
 });
 test('debt currency uses normal debt denominator; schedules preserve March vintage and partial year',()=>{
   const d=G.debt.monthly.at(-1);
-  assert.equal(G.debt.monthly.length,92);assert.equal(d.periodo,'2026-08');assert.equal(d.stock_bruto,484917);
+  assert.equal(G.debt.monthly.length,94);assert.equal(d.periodo,'2026-10');assert.equal(d.stock_bruto,489634.2);
   near(d.stock_moneda_local+d.stock_moneda_extranjera,d.stock_situacion_normal,.2);
   near(d.capital_pagado+d.intereses_pagados,d.pagos_totales,.2);
   near(d.transacciones_netas+d.ajustes_valuacion+d.ajustes_elegible+d.ajustes_avales+d.consolidacion_deudas,d.variacion_stock,.2);

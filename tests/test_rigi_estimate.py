@@ -27,14 +27,14 @@ class RigiEstimateTests(unittest.TestCase):
     def test_customs_scenarios_are_not_total_cost_or_a_statistical_interval(self):
         d=self.data;c=d['customs']
         self.assertIsNone(d['official_fiscal_cost_2027']);self.assertIsNone(d['total_estimated_cost_2027'])
-        self.assertEqual(c['investment_2027_usd_millions'],7827)
-        expected=[7.827,95.88075,410.9175]
+        self.assertEqual(c['investment_2027_usd_millions'],14630)
+        expected=[14.630,179.2175,768.075]
         for row,value in zip(c['scenarios'],expected):
             self.assertAlmostEqual(row['cost_usd_millions'],value)
-            self.assertAlmostEqual(row['cost_usd_millions'],customs_cost(7827,row['import_share'],row['incremental_share'],row['tariff']))
-        self.assertEqual(customs_cost(7827,.35,0,.07),0)
-        self.assertEqual(customs_cost(7827,.35,.5,0),0)
-        for values in [(None,.2,.5,.1),(7827,-.1,.5,.1),(7827,.5,1.1,.1),(7827,.5,.5,float('nan')),(True,.5,.5,.1)]:
+            self.assertAlmostEqual(row['cost_usd_millions'],customs_cost(14630,row['import_share'],row['incremental_share'],row['tariff']))
+        self.assertEqual(customs_cost(14630,.35,0,.07),0)
+        self.assertEqual(customs_cost(14630,.35,.5,0),0)
+        for values in [(None,.2,.5,.1),(14630,-.1,.5,.1),(14630,.5,1.1,.1),(14630,.5,.5,float('nan')),(True,.5,.5,.1)]:
             self.assertIsNone(customs_cost(*values))
 
     def test_dividend_zero_is_only_for_rate_reduction_and_vat_is_financial(self):

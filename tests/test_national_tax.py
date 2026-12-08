@@ -25,7 +25,7 @@ class NationalTaxTests(unittest.TestCase):
     def test_rigi_uses_six_sector_totals_and_keeps_fiscal_cost_missing(self):
         r=self.data['rigi']
         self.assertIsNone(r['fiscal_cost_2027'])
-        self.assertEqual([x['total_usd_millions'] for x in r['plans']],[7612,7827])
+        self.assertEqual([x['total_usd_millions'] for x in r['plans']],[8794,14630])
         for year in r['plans']:
             self.assertEqual(len(year['sectors']),6)
             self.assertEqual(year['total_usd_millions'],sum(x['usd_millions'] for x in year['sectors']))
@@ -37,7 +37,7 @@ class NationalTaxTests(unittest.TestCase):
             for kind in ['main','full']:
                 pages=PdfReader(ROOT/'nacion/reports'/item[kind]['file']).pages
                 text=' '.join(' '.join(p.extract_text() for p in pages).split())
-                for phrase in ['3,67%','3,72%','0,05','3,45%','1,13%','7.827','130.386','95,9','componente parcial','supuestos']:
+                for phrase in ['3,67%','3,72%','0,05','3,45%','1,13%','14.630','130.386','179,2','componente parcial','supuestos']:
                     self.assertIn(phrase,text)
         focused=next(x for x in m['focused'] if x['scope']=='gasto-tributario')
         self.assertEqual(focused['pages'],2)

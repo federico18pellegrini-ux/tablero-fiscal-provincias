@@ -1,27 +1,29 @@
 {
-  "reviewed": "2026-11-17",
-  "execution_cutoff": "2026-11-17",
+  "reviewed": "2026-12-02",
+  "execution_cutoff": "2026-12-02",
   "project_comparison_cutoff": "2026-09-15",
   "inputs": {
+    "nacion/data/debt-latest.json": "95ba9ee688e2e87d95144662ed8cc79d75f7a5d510603ba1e485d72bc1d8e7ec",
+    "national_debt_updates.py": "24dc531a2adc97d1010dfc63c72cad58e6aee8010de4bf0228678b685eaa55b8",
     "nacion/data/legislative-status.json": "6893044d7848a6c4eb1bd201feecf30c07dd0b5787f831a209f1c273d8633048",
-    "nacion/data/execution-closed.json": "6675684b63c5d13917d8f15a9891c785cf25fdf2ff047618bfd2727729fc1def",
-    "nacion/data/rigi-estimate.json": "103fe0c868ac8a0ce3388eba98e0e2d2e59a240c1c63865a866e1d0845586e29",
-    "scripts_build_rigi_estimate.py": "c1aec8437e49fbc38df73850a9ba5860d0e1e24e746125df2fdcac543262c155",
-    "nacion/data/tax-expenditures.json": "7934948b1509ea7c760685d4dad570604d1982e64195630dac68da6907bd3228",
-    "national_tax_report.py": "74ab534a4784e93ce3e5a24df74db907a729cbbf2c611a6d95f76ee4429e7e1a",
-    "nacion/data/execution-latest.json": "755bdfac696e4f5ca8e84016eee39087c50137afc4074d567c84da80251a9704",
+    "nacion/data/execution-closed.json": "ae04a78a1604627987b76d0db8ec833b210cf0900a1efe5483b316424f8a1462",
+    "nacion/data/rigi-estimate.json": "dec7ed2e10fd818a854ec21fd0f1b8134ce7cf02f5887631908ed6117342e09a",
+    "scripts_build_rigi_estimate.py": "184f4a4531f11d59b779a2e3cfe02255e5e8ee1839acd8f4e4603ab0fc302a13",
+    "nacion/data/tax-expenditures.json": "ae9267c257c8866cdc4917968a7f088122e29d09ba9cb5468d66f771033a971f",
+    "national_tax_report.py": "1cc34b27c20e5a485faf0949561fd64279429ef9a9039c54b13d3784ff7ce022",
+    "nacion/data/execution-latest.json": "62521c00b1c0ebf9089919e70fed7b166233bb926b837502697af28cbea80bd6",
     "national_priorities_report.py": "707b3418461bac74eb4baedbd96760271e1cc5d4d4fded964feef752d509ad28",
     "nacion/data/benefits.json": "f3f5d08715e037e8fcb4a1a33b783e20be362da8526a9de6652bab2956dd98cd",
     "nacion/priorities-model.js": "1f0b9788e2504bf9d33664fd3320d7ac47bfea42e945202135d9b62c2030ee8c",
     "nacion/data/budget.json": "19f709358a173c309d4567d1d28456c8007e36faf735e74caaac075a5848df42",
     "data/ipc_source.json": "a640790c59f81ccf138ca5dfe0c8ceb3e6db739139ceb3fb373c3480f9d46f94",
-    "scripts_export_national_reports.py": "6bf9d197b043d3f0ed8eabd1c403c7cf6514c1beae405e8cb84446a3544e2353",
-    "national_management_report.py": "0c57d9766ab9798567b2f2b0a2d2643478a5e0afa48bf55cd39c410e269159f0",
-    "nacion/data/gestion.json": "b6e06d38f1a8aa176a476e401ce5d7fc6f624640245467b0fa5bf303ec5cc276",
+    "scripts_export_national_reports.py": "cb8a1ff450b8f9cb1cfcea7ff120d32e906651236817171fa1b1c09d86cea963",
+    "national_management_report.py": "107741b38e736a2702f31d257717e7217689dc2ebeeda9cb0a113767c1034501",
+    "nacion/data/gestion.json": "0d15188749385e4d51a40915b589217650ce63f7cf25339607c5c5ec9f976c83",
     "national_decision_report.py": "29d85d5579d361c5139d503de7fd21b3760cdeb6984aba2135aa80ab2fe6c057",
     "national_territory_report.py": "28c7690cfb069f57ee7b5fd292870870312a4a8223f9cb6d066cf142c25c953f",
     "national_portfolio_report.py": "dd76d9323753b13aa1d1647c33611c095bf0d53d1b3707116a473442a2fda9d9",
-    "nacion/data/decisions.json": "82f9c72e0d4ba0a27f08114a2bb2516aa7a33aeb59b6992db200c1e6806fb467",
+    "nacion/data/decisions.json": "11d26b415b9e0cd4d3b02caa6ce1fd83fd10c3164ea693e08cd273032708982f",
     "municipios/assets/manrope-400.ttf": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a",
     "municipios/assets/manrope-700.ttf": "b9584e099e0e7f1e1e914c3037aabb9010c50346a3ce8df5eeeeecc0563044d8"
   },
@@ -32,12 +34,12 @@
       "main": {
         "file": "informe-nacional-nominal-current.pdf",
         "pages": 24,
-        "sha256": "38f29100f83aa0f8665129df8a7f07755382224352324b5b3213e3c42912cefe"
+        "sha256": "dee2802696c677de93ef2bc087ba34b8e6efc567634846dda350d9bcfe6e2c15"
       },
       "full": {
         "file": "informe-nacional-nominal-current-anexo.pdf",
-        "pages": 88,
-        "sha256": "9798b76a426740976f9755847a118ba1fa3b15fe50369564de4b59883fc772da"
+        "pages": 89,
+        "sha256": "76cb715a289e7496f8b6a5ae6ced1a983e147261bfa9dd4757a9d325ea8e30ec"
       }
     },
     {
@@ -46,12 +48,12 @@
       "main": {
         "file": "informe-nacional-nominal-law.pdf",
         "pages": 24,
-        "sha256": "9dd5667cf8ef9eb30494335840d7d88a5d6000b43ae9c30f32637aa5a9e79402"
+        "sha256": "ff66e0664ed20f5a59f9aeca585ea0b30447f237b2f01c1bc6d4c68f8c783c42"
       },
       "full": {
         "file": "informe-nacional-nominal-law-anexo.pdf",
-        "pages": 88,
-        "sha256": "4f92dff1e1db56a670f1edc1f1e9358893de34001e6ff77042523bdbf4a18968"
+        "pages": 89,
+        "sha256": "4cbab30137cd286126c0668c7310c1bbb13d66b51fbdb29ab7d6d6dd402398fe"
       }
     },
     {
@@ -60,12 +62,12 @@
       "main": {
         "file": "informe-nacional-nominal-closing.pdf",
         "pages": 24,
-        "sha256": "3e991882c69f3322522437653bb9d00dc3c6bab0568ee02eb91d3ade31dc45a0"
+        "sha256": "6f32b5fa030bc3db0ea5ab4e18734c724ea63e957be901aaa07b7cb7e5bc4763"
       },
       "full": {
         "file": "informe-nacional-nominal-closing-anexo.pdf",
-        "pages": 88,
-        "sha256": "ac8a9e78722ab8b5bb2361834308c9cb35511cc3b433d31d41a40bba2f3d1b8e"
+        "pages": 89,
+        "sha256": "c40b417081c39fa6cfd33c5ce064fd30d77c5537afb7c368196b1cbd690b8104"
       }
     },
     {
@@ -74,12 +76,12 @@
       "main": {
         "file": "informe-nacional-real-current.pdf",
         "pages": 24,
-        "sha256": "ec50f5170a7c81654b0279b5c32893592a4f16b89e78c34fe74c1424c1781309"
+        "sha256": "6b2bccc690fb1c4f81bc4a1564f2022543e70f5a614a394b01ba70377c13ff6b"
       },
       "full": {
         "file": "informe-nacional-real-current-anexo.pdf",
-        "pages": 88,
-        "sha256": "4afc066f6f00e17b0a3acc4282c4f3953ea9d62e9b784317871a450269f0020a"
+        "pages": 89,
+        "sha256": "ef4344e59d99ea4f2db7e76ebeb87096ee701d3cc4de28c26699d4a5681bce54"
       }
     },
     {
@@ -88,12 +90,12 @@
       "main": {
         "file": "informe-nacional-real-law.pdf",
         "pages": 24,
-        "sha256": "03dc2ed85827d94b2dd5408b30e97dcfe043432bf3f7904955d19dad2e86eac9"
+        "sha256": "0c3cfe091a3ab0dabeb261de2c8b6f70fca66f6d9e24fb101beb40346a1ca0b7"
       },
       "full": {
         "file": "informe-nacional-real-law-anexo.pdf",
-        "pages": 88,
-        "sha256": "8ce2b789a6a3144289c06dfd0a67f4794b8b8c94f216cc103f629dd954c79194"
+        "pages": 89,
+        "sha256": "be6b185fa29ca584e86bdc0c69bdb173b99b96a77f4696a4b41b8cfb53fb8be0"
       }
     },
     {
@@ -102,12 +104,12 @@
       "main": {
         "file": "informe-nacional-real-closing.pdf",
         "pages": 24,
-        "sha256": "f069e0ec2f68cbab62939190b5614bd9bee2da620a843ea675c361fd6c233a75"
+        "sha256": "b0c9c9a49bb04ce6dd95338ed7c1d0bd3680a865e045d23335b702651ff9b736"
       },
       "full": {
         "file": "informe-nacional-real-closing-anexo.pdf",
-        "pages": 88,
-        "sha256": "5d54d9e6ccce4f021d939de41d7e1deab1b61c67fdca04284ee85738e2a7683f"
+        "pages": 89,
+        "sha256": "7b6554f3aa59dd8fb3f43d473ade77d22be382ff496caa126d6a49e9c4c0eeb6"
       }
     }
   ],
@@ -116,7 +118,7 @@
       "scope": "gasto-tributario",
       "file": "ficha-nacional-gasto-tributario.pdf",
       "pages": 2,
-      "sha256": "c20b1247dda13af64aae8fc99a27652063272ba1197d378ad20fc15f950ca6c5"
+      "sha256": "3fa8687c712dc1bfc836595447a026efa077a6819ee89121d0b0f7d32327cef9"
     },
     {
       "scope": "inmunizaciones",
@@ -167,168 +169,168 @@
       "province": "CABA",
       "file": "ficha-nacional-provincia-2.pdf",
       "pages": 1,
-      "sha256": "c61c48f375734b44b53fbd933c09f3a0f7174a3d7d20da02795e6fb82774d616"
+      "sha256": "ef17a3245dc1d1e71b5f127af99619edc8d7d4643f18125e73e67643d71ef187"
     },
     {
       "province_id": 6,
       "province": "Buenos Aires",
       "file": "ficha-nacional-provincia-6.pdf",
       "pages": 1,
-      "sha256": "b9897176e06ceb32b7fe04b6e7ad1ee967c56641e9868a631d8ccc836f4cfaaa"
+      "sha256": "2e9226ea6f002a8b09e2467be34ea9f89cdb1085a76f4b49134f3839bfb7ea70"
     },
     {
       "province_id": 10,
       "province": "Catamarca",
       "file": "ficha-nacional-provincia-10.pdf",
       "pages": 1,
-      "sha256": "35f285ce51ed3e4e18afc466cf91c29dbcaef0dd981fa3053fc9e039dc3e9692"
+      "sha256": "1cb59cdd3fd7d5429f9a6ef1cc01990f02a5bc0c65eb0f1e30b72b131085a783"
     },
     {
       "province_id": 14,
       "province": "Córdoba",
       "file": "ficha-nacional-provincia-14.pdf",
       "pages": 1,
-      "sha256": "271e3778cea4dc30b740dc735e52c2269d2e69868fc701aa7d85667b23f1c596"
+      "sha256": "15947f45cd99e46e76432e6c9df1033fec144200792647e4bc158bb9ff961432"
     },
     {
       "province_id": 18,
       "province": "Corrientes",
       "file": "ficha-nacional-provincia-18.pdf",
       "pages": 1,
-      "sha256": "ce03183e81154e561c6058662c959c58f0355a5d742b04f324fcbab53edaec0f"
+      "sha256": "ad2d9331d043cd8b27cdf1a74af6e7058046d182231f7264d9d4a9a64ad64d63"
     },
     {
       "province_id": 22,
       "province": "Chaco",
       "file": "ficha-nacional-provincia-22.pdf",
       "pages": 1,
-      "sha256": "b8de83d9e5fff97cee305e0ad387c83ed9e0f3c54535ba32a661f557f1d713c2"
+      "sha256": "1632d47bea85b2ff3c7caac07f8b8c565bca03883108ef0fbcce584532af41d0"
     },
     {
       "province_id": 26,
       "province": "Chubut",
       "file": "ficha-nacional-provincia-26.pdf",
       "pages": 1,
-      "sha256": "a175ff056a02f5740d28fb40e3f0ed3b1d6553a86f334a83ae5aed389b5bcca2"
+      "sha256": "2c719b08e34089ad8b86d55571fc8a8674bb3730dcbd1567f69405b2fea4d588"
     },
     {
       "province_id": 30,
       "province": "Entre Ríos",
       "file": "ficha-nacional-provincia-30.pdf",
       "pages": 1,
-      "sha256": "859cd0aa20b9533f082344837e23ebd6e2d6b38cae7aa1abf2c41bc3ba0b4531"
+      "sha256": "e165ee195727e74bc6a12c47f417d140bfe25311f4fb3671004f656a9116b45e"
     },
     {
       "province_id": 34,
       "province": "Formosa",
       "file": "ficha-nacional-provincia-34.pdf",
       "pages": 1,
-      "sha256": "34e0c245e1cc6abca84bd4b8851277be526bda561dcba97aab9eb04eaf430208"
+      "sha256": "afed72bb6fb6225629f7faf383d90c9b80b41ea9001a13fefc981eacdd5ba365"
     },
     {
       "province_id": 38,
       "province": "Jujuy",
       "file": "ficha-nacional-provincia-38.pdf",
       "pages": 1,
-      "sha256": "b57ba64368896fd6d58d1a63670cc251e14be63b1ac15d80933b1c5460751f39"
+      "sha256": "8c5f6272d083ca9fcdd8d7e7446a882a45b939d46c4ceae41107d5e035f20aeb"
     },
     {
       "province_id": 42,
       "province": "La Pampa",
       "file": "ficha-nacional-provincia-42.pdf",
       "pages": 1,
-      "sha256": "2b329eb98b85d44af3605a882feca5ff98ae0aaffbe72e6eb786ca190751c23e"
+      "sha256": "6f0603ae71a20292b88dc64dc725cfac60cae2b9ea5c44012ae48df72b495872"
     },
     {
       "province_id": 46,
       "province": "La Rioja",
       "file": "ficha-nacional-provincia-46.pdf",
       "pages": 1,
-      "sha256": "ca2123a5b85699882b56799ed6f1014c9ca3c4782471b2fdd5b473321c012f25"
+      "sha256": "1e61685b1268e165c393a165c53436dfd50ec093298716e44ca58074ec89c0e6"
     },
     {
       "province_id": 50,
       "province": "Mendoza",
       "file": "ficha-nacional-provincia-50.pdf",
       "pages": 1,
-      "sha256": "bcb0d8319173bcbccb4eefa9aed11cd0811f4bbecd9613f0782f6eb949a62cbf"
+      "sha256": "8fcd2c4413adebb791809914ee5cb9c44aaf97771c7e76c559915212dcd5dbf4"
     },
     {
       "province_id": 54,
       "province": "Misiones",
       "file": "ficha-nacional-provincia-54.pdf",
       "pages": 1,
-      "sha256": "84039694db8e47747d1005c8d34051be5829c27031402257946681531a8ae548"
+      "sha256": "5830242806047dafc8997f192b7c5012d7a94f498b695e44da04f25dab36e4dd"
     },
     {
       "province_id": 58,
       "province": "Neuquén",
       "file": "ficha-nacional-provincia-58.pdf",
       "pages": 1,
-      "sha256": "dd7f8432b118ff3718349ed10444013fc64f75ac8f7785189aeab19649464141"
+      "sha256": "5cb48f43ce9b0f29dd74d5cf665c2cdb49eb1874269cd1eb32fff46f2242215a"
     },
     {
       "province_id": 62,
       "province": "Río Negro",
       "file": "ficha-nacional-provincia-62.pdf",
       "pages": 1,
-      "sha256": "7739751712e56632e7a5b858da6bb008e3feaafd64bbc71ff77a2ce8f6f3db4c"
+      "sha256": "08779e9acb59699b05555ddc9656d0460eb0921861331ed369b26636d3383d76"
     },
     {
       "province_id": 66,
       "province": "Salta",
       "file": "ficha-nacional-provincia-66.pdf",
       "pages": 1,
-      "sha256": "100035e6b4318c1145a741f322dc68b5e79b371d6def9f8697f65c2d2ec22eaf"
+      "sha256": "df4c55d47345d8015beea3066883f8908eb19586633fc102c11f74805d96aa1a"
     },
     {
       "province_id": 70,
       "province": "San Juan",
       "file": "ficha-nacional-provincia-70.pdf",
       "pages": 1,
-      "sha256": "46f19f97898b42e9899adf24ced6cf2ab9fcdd28f49a0872f097aa03020da6e9"
+      "sha256": "4bd94a1003e9381bc0372f5c620f13364d76ecbf906830e923fbbe27e925d058"
     },
     {
       "province_id": 74,
       "province": "San Luis",
       "file": "ficha-nacional-provincia-74.pdf",
       "pages": 1,
-      "sha256": "8a7e16a9dddcdebccaaa12a753419f380a3cd4617bc9ff36e6204cb6df4f3ef8"
+      "sha256": "fa865673f871a18dad9851befc98d60424b88517004e512fef446932c5187dc0"
     },
     {
       "province_id": 78,
       "province": "Santa Cruz",
       "file": "ficha-nacional-provincia-78.pdf",
       "pages": 1,
-      "sha256": "209d1acce6c00489d7b53966fe48d8f963fa5b1bf6a914c0c82c7b7ea34612ce"
+      "sha256": "a57c76f7b0cd9f26d7048aef7ee81841107d23953088e063b0711103287fd98e"
     },
     {
       "province_id": 82,
       "province": "Santa Fe",
       "file": "ficha-nacional-provincia-82.pdf",
       "pages": 1,
-      "sha256": "a7b55dc02bf0f982e4d840176b1f0e8c71efaeb068ba770bedcf9923afcbef88"
+      "sha256": "7e4b0ca141786682a1711516662823760b7348fc40f5d8749d210d9392730aa0"
     },
     {
       "province_id": 86,
       "province": "Santiago del Estero",
       "file": "ficha-nacional-provincia-86.pdf",
       "pages": 1,
-      "sha256": "b234cc99652dbd501b7cffa3f815fec4a9f220594f38225f8e8122b3e4cc672b"
+      "sha256": "03a5a4e6368923198df767287b203b08133753f895bf5b46d822bbe303189962"
     },
     {
       "province_id": 90,
       "province": "Tucumán",
       "file": "ficha-nacional-provincia-90.pdf",
       "pages": 1,
-      "sha256": "c836ad8057878b15fb7ee451387d8d5818d74832f014c04c1e90084f5b590e54"
+      "sha256": "2f3e3d2432e4f808c2956f8f364c1b4f6bc6872b8c1f3298a1ef4b8e5906248e"
     },
     {
       "province_id": 94,
       "province": "Tierra del Fuego",
       "file": "ficha-nacional-provincia-94.pdf",
       "pages": 1,
-      "sha256": "b739c74555c5771b67ab7b7b4d772af2b9ff5b64ae9b00ea4c3daf2046eb449b"
+      "sha256": "e917b50bd259b12f4debb410b309c1d49c5c8d02d4e8af214e98a879031c9314"
     }
   ],
   "portfolios": [

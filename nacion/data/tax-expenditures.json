@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-12-08",
   "unit": "ARS millones corrientes; porcentajes del PIB",
   "scope": "Estimaciones nacionales de gasto tributario, no gasto devengado de la Administración Nacional",
   "comparison": {
@@ -131,7 +131,7 @@
     "investment_status": "Planes de inversión publicados; no ejecución observada",
     "estimate": {
       "schema_version": 1,
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-08",
       "year": 2027,
       "estimate_status": "Escenarios condicionales de derechos de importación; no estimación del costo total",
       "official_fiscal_cost_2027": null,
@@ -852,36 +852,44 @@
         ],
         "method": "Se cuenta cada resolución una vez. Los 27 registros iniciales conservan el corte y los montos redondeados de Economía; las cuatro altas posteriores usan activos computables declarados en el Boletín Oficial. Un proyecto con dos VPU o dos provincias no se duplica. Las etapas de Argentina LNG suman USD 1 millón menos que el total declarado: se conserva este último. Son planes, no ejecución ni bases tributarias anuales."
       },
+      "approval_announcement": {
+        "date": "2026-12-02",
+        "reported_count": 32,
+        "verified_detailed_count": 31,
+        "source_file": "economia-2026-12-02.html",
+        "source_url": "https://www.argentina.gob.ar/noticias/luis-caputo-las-rondas-de-negocios-rigi-van-concretar-miles-de-oportunidades-de-negocios",
+        "status": "Economía informa 32 aprobaciones; el registro público detallado y las resoluciones conciliadas reúnen 31 proyectos únicos. Diferencia de conteo pendiente de conciliación."
+      },
       "customs": {
-        "investment_2027_usd_millions": 7827,
+        "investment_2027_usd_millions": 14630,
         "scenarios": [
           {
             "name": "A",
             "import_share": 0.2,
             "incremental_share": 0.25,
             "tariff": 0.02,
-            "import_base_usd_millions": 391.35,
-            "cost_usd_millions": 7.827000000000001
+            "import_base_usd_millions": 731.5,
+            "cost_usd_millions": 14.63
           },
           {
             "name": "B",
             "import_share": 0.35,
             "incremental_share": 0.5,
             "tariff": 0.07,
-            "import_base_usd_millions": 1369.725,
-            "cost_usd_millions": 95.88075
+            "import_base_usd_millions": 2560.25,
+            "cost_usd_millions": 179.21750000000003
           },
           {
             "name": "C",
             "import_share": 0.5,
             "incremental_share": 0.75,
             "tariff": 0.14,
-            "import_base_usd_millions": 2935.125,
-            "cost_usd_millions": 410.9175
+            "import_base_usd_millions": 5486.25,
+            "cost_usd_millions": 768.075
           }
         ],
-        "plan_vintage": "2026-11-01",
-        "plan_review_status": "Último calendario sectorial archivado. La consulta del 29/11 devolvió HTTP 403; no se presume actualizado con las 31 aprobaciones.",
+        "plan_vintage": "2026-12-08",
+        "plan_review_status": "Calendario sectorial oficial consultado el 08/12. La fuente no identifica el reparto anual por proyecto ni su ejecución.",
         "formula": "Plan anual × proporción importada × proporción que pagaría arancel sin RIGI × arancel medio contrafactual",
         "assumptions": "Las tres proporciones/tasas son supuestos de sensibilidad, no datos observados ni un intervalo estadístico. La proporción que pagaría descuenta arancel cero, origen Mercosur y exenciones previas, entre ellas Ley 24.196. No incluye tasa de estadística ni otros impuestos.",
         "scope": "Solo derechos de importación de las compras supuestas del plan sectorial 2027. No se reparte el monto por proyecto sin cronograma y NCM."
@@ -1183,6 +1191,18 @@
           "url": "https://docs.google.com/spreadsheets/d/1eytHJrzUjIFOXI-P1Hx_wbmZiSqPxVle059Djdos6u8/gviz/tq?tqx=out:json&sheet=dataset",
           "sha256": "ad6df45d149f23fadb476db169b298e0a18f1989474841ebbb7726135df9da7f",
           "path": "data/rigi-sources/registry-gviz-2026-11-29.json"
+        },
+        {
+          "file": "rigi-2026-12-08.html",
+          "url": "https://www.argentina.gob.ar/economia/rigi",
+          "sha256": "12e83d6da87db797ac1e4baeeedcb09af64858d3857096208728bf4d4a4a242a",
+          "path": "data/rigi-sources/rigi-2026-12-08.html"
+        },
+        {
+          "file": "economia-2026-12-02.html",
+          "url": "https://www.argentina.gob.ar/noticias/luis-caputo-las-rondas-de-negocios-rigi-van-concretar-miles-de-oportunidades-de-negocios",
+          "sha256": "29cbed9f94da4ec1949e1a9b13fd1671ac800c896ab8a09373a6af1077df3582",
+          "path": "data/rigi-sources/economia-2026-12-02.html"
         }
       ]
     },
@@ -1193,17 +1213,17 @@
           {
             "id": "energia",
             "name": "Electricidad",
-            "usd_millions": 162
+            "usd_millions": 277
           },
           {
             "id": "petroleo",
             "name": "Petróleo y gas",
-            "usd_millions": 4657
+            "usd_millions": 5673
           },
           {
             "id": "mineria",
             "name": "Minería",
-            "usd_millions": 2579
+            "usd_millions": 2630
           },
           {
             "id": "siderurgia",
@@ -1221,7 +1241,7 @@
             "usd_millions": 10
           }
         ],
-        "total_usd_millions": 7612
+        "total_usd_millions": 8794
       },
       {
         "year": 2027,
@@ -1229,17 +1249,17 @@
           {
             "id": "energia",
             "name": "Electricidad",
-            "usd_millions": 36
+            "usd_millions": 39
           },
           {
             "id": "petroleo",
             "name": "Petróleo y gas",
-            "usd_millions": 3657
+            "usd_millions": 10345
           },
           {
             "id": "mineria",
             "name": "Minería",
-            "usd_millions": 3875
+            "usd_millions": 3987
           },
           {
             "id": "siderurgia",
@@ -1257,7 +1277,7 @@
             "usd_millions": 129
           }
         ],
-        "total_usd_millions": 7827
+        "total_usd_millions": 14630
       }
     ],
     "method": "Total calculado sumando los seis sectores publicados, incluida Tecnología. No se suman subsectores: pueden tener diferencias de redondeo. La inversión no es una base para aplicar una tasa fiscal arbitraria.",
@@ -1302,6 +1322,12 @@
       "url": "https://www.argentina.gob.ar/economia/rigi",
       "sha256": "87233469449fdb90810571ed3c97d52b12f2ae40ce4a16822ccc6135e0da5497",
       "path": "data/tax-sources/rigi-2026-11-01.html"
+    },
+    {
+      "file": "rigi-2026-12-08.html",
+      "url": "https://www.argentina.gob.ar/economia/rigi",
+      "sha256": "12e83d6da87db797ac1e4baeeedcb09af64858d3857096208728bf4d4a4a242a",
+      "path": "data/tax-sources/rigi-2026-12-08.html"
     }
   ]
 }

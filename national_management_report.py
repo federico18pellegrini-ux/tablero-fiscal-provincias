@@ -46,19 +46,19 @@ def append_management(report, data):
     r.add(f"En la Administración Nacional, al {latest_stage_date} se reconocieron gastos por {money(t['credito_devengado'])} y se pagaron {money(t['credito_pagado'])}. La diferencia es <b>{money(t['devengado_menos_pagado'])}</b>. Son obligaciones reconocidas pendientes de pago; para saber cuáles están vencidas hacen falta sus fechas.")
     r.table([f'Etapa del presupuesto / al {latest_stage_date}', 'Millones corrientes'],
         [[label,num(t[key],0)] for key,label in [('credito_presupuestado','Inicial'),('credito_vigente','Vigente'),('credito_comprometido','Comprometido'),('credito_devengado','Devengado'),('credito_pagado','Pagado')]], [WIDTH-140,140], compact=True)
-    c = closed['total']
-    r.note(f"El gasto devengado de enero-octubre fue {num(abs(c['variacion_real_pct']))}% menor en términos reales que un año antes. Se descuenta la inflación mes a mes. Caja del SPN y ejecución de la Administración Nacional tienen distinto alcance y registro; no se suman.")
+    c = closed['total'];n=closed['nominal_closed']['total']
+    r.note(f"APN enero–noviembre: {money(n['credito_devengado'])} reconocidos y {money(n['credito_pagado'])} pagados, en pesos corrientes. La comparación real hasta octubre muestra una baja de {num(abs(c['variacion_real_pct']))}%. SPN y APN tienen distinto alcance y registro; no se suman.")
     link('resultado_fiscal_comparacion','Hacienda: informe de ingresos y gastos')
     acts = g['updates']['modifications']['acts']
     sequence = '; '.join(f"{x['title']}: {'+' if x['spending_ars_millions']>0 else ''}{num(x['spending_ars_millions'],0)}" for x in acts)
     r.note(f'Cambios del gasto autorizado, en millones corrientes: {sequence}. La suma concilia con el aumento neto de {num(g["updates"]["modifications"]["reconciliation"]["net"],0)} millones, dentro del redondeo. <link href="https://tablero.federicopellegrini.com.ar/nacion/#normas" color="#254b73">Anexos oficiales y detalle por programa</link>.')
 
-    r.section('12 / Deuda nacional', 'Cuándo vence la deuda y en qué moneda', 'Finanzas: stock y pagos a agosto 2026. OPC: perfil al 31/07, informe 10/09. Largo plazo: Finanzas, stock al 31/03.')
+    r.section('12 / Deuda nacional', 'Cuándo vence la deuda y en qué moneda', 'Finanzas: stock y pagos a octubre 2026. OPC: perfil al 31/07, informe 10/09. Largo plazo: Finanzas, stock al 31/03.')
     d = g['debt']['monthly'][-1]
     fx = ratio(d['stock_moneda_extranjera'],d['stock_situacion_normal'])
     cer = ratio(d['stock_ajustable_cer'],d['stock_moneda_local'])
-    r.add(f"La deuda bruta alcanzó <b>USD {num(d['stock_bruto'],0)} millones equivalentes</b> en agosto. Incluye títulos en pesos convertidos a dólares por la fuente. El {num(fx)}% de la deuda en situación de pago normal está en moneda extranjera. Dentro de la deuda en pesos, el {num(cer)}% ajusta por CER, un índice ligado a la inflación.")
-    r.note(f"En agosto se pagaron USD {num(d['capital_pagado'],0)} millones de capital y USD {num(d['intereses_pagados'],0)} millones de intereses. El stock aumentó USD {num(d['variacion_stock'],0)} millones: incluye transacciones, valuación y otros ajustes.")
+    r.add(f"La deuda bruta alcanzó <b>USD {num(d['stock_bruto'],0)} millones equivalentes</b> en octubre. Incluye títulos en pesos convertidos a dólares por la fuente. El {num(fx)}% de la deuda en situación de pago normal está en moneda extranjera. Dentro de la deuda en pesos, el {num(cer)}% ajusta por CER, un índice ligado a la inflación.")
+    r.note(f"En octubre se pagaron USD {num(d['capital_pagado'],0)} millones de capital y USD {num(d['intereses_pagados'],0)} millones de intereses. El stock aumentó USD {num(d['variacion_stock'],0)} millones: incluye transacciones, valuación y otros ajustes.")
     recent = g['updates']['debt']
     r.add('Pagos proyectados al 31 de julio', 'heading')
     r.table(['Mes de 2026','Pesos / miles de millones','Moneda extranjera / USD millones'],

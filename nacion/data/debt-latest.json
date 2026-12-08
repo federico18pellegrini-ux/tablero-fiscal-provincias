@@ -1,0 +1,20 @@
+{
+  "reviewed": "2026-12-08",
+  "cutoff": "2026-10-31",
+  "unit": "USD millones equivalentes",
+  "scope": "Administración Central; stock bruto y pagos efectivos, datos preliminares",
+  "first_period": "2026-09",
+  "source": {
+    "path": "nacion/data/management-sources/boletin_mensual_31_10_2026.xlsx",
+    "url": "https://www.argentina.gob.ar/sites/default/files/boletin_mensual_31_10_2026.xlsx",
+    "sha256": "9c394df7424ad27ff963e9faed8f8b09ad31128cfb5a5ea866eb05bb3bc38aa7",
+    "bytes": 837806,
+    "sheets": [
+      "A.1",
+      "A.3",
+      "A.4",
+      "A.5"
+    ]
+  },
+  "rounding_tolerance_usd_millions": 0.25
+}
