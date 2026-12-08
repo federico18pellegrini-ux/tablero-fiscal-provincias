@@ -10,7 +10,7 @@ def retain_verified_provincial_scope(rows):
  items=observations();keys={(x['province'],x['period']) for x in items}
  result=[r for r in rows if (r['province'],r['period']) not in keys]
  for item in items:
-  source=imp.ROOT/item['source_file'];assert hashlib.sha256(source.read_bytes()).hexdigest()==item['sha256']
+  source=imp.ROOT/Path(item['source_file'].replace('\\','/'));assert hashlib.sha256(source.read_bytes()).hexdigest()==item['sha256']
   for tax in sorted(TAXES & item.keys()):
    result.append(dict(province=item['province'],source=source.name,year=2026,period_type='month',period=item['period'],tax=tax,value_millions=item[tax]/1e6))
  return sorted(result,key=lambda r:(r['province'],r['period'],r['tax']))
