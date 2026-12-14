@@ -124,5 +124,27 @@
       "url": "https://www.ec.gba.gov.ar/areas/finanzas/deuda/archivos/Informe%20de%20Deuda%20PBA%20al%2030-Jun-2026.pdf",
       "sha256": "be453db6b4cee584b04ea93c6082f10b72df0fe3257498a86e8553fa50cadc91"
     }
+  },
+  "latest_report_stock": {
+    "cutoff": "2026-09-30",
+    "reviewed": "2026-12-14",
+    "total_ars_m": 18465134.9,
+    "total_usd_m_equivalent": 12172.1,
+    "ars_per_usd": 1517,
+    "components_ars_m": {
+      "foreign_payable": 14377966.8,
+      "usd_linked_payable_ars": 1760035.8,
+      "ars": 1709898.4,
+      "ars_cer": 617234.0
+    },
+    "quarterly_change_ars_m": 514526.5,
+    "scope": "No incluye intereses devengados e impagos. Stock al 30/09; indicadores y calendario anteriores conservan sus cortes.",
+    "source": {
+      "publisher": "Dirección Provincial de Deuda y Crédito Público, PBA",
+      "url": "https://www.ec.gba.gov.ar/areas/finanzas/deuda/archivos/Informe%20de%20Deuda%20PBA%20al%2030-Sep-2026.pdf",
+      "path": "data/pba_sources/debt-pba-q3-2026.pdf",
+      "sha256": "646885c096a3c3cfd71e7cca719ffe954475a15cdb4f59b31d8c4902ac507631",
+      "page": 5
+    }
   }
 }

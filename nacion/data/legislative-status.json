@@ -1,8 +1,19 @@
 {
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-12-14",
   "event_date": "2026-11-26",
   "stage": "Media sanción de la Cámara de Diputados",
   "figures_vintage": "2026-09-15",
   "source_url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-LE-DIO-MEDIA-SANCION-AL-PRESUPUESTO-2027-Y-CONVIRTIO-EN-LEY-LA-REFORMA-DEL-BANCO-CENTRAL/",
-  "note": "Diputados dio media sanción el 26/11. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar las planillas del texto aprobado. No se presenta como ley vigente."
+  "note": "Diputados dio media sanción el 26/11. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar las planillas del texto aprobado. No se presenta como ley vigente.",
+  "opc_review": {
+    "reviewed": "2026-12-14",
+    "additional_credits_ars_m": 3710000,
+    "identified_financing_ars_m": 50000,
+    "universities_ars_m_rounded": 3660000,
+    "formal_article_totals_unchanged": true,
+    "source_url": "https://opc.gob.ar/presupuesto-de-la-administracion-nacional/proyecto-de-ley-de-presupuesto-2027-media-sancion-de-la-hcdn/",
+    "source_path": "nacion/data/decision-sources/opc-budget-media-20261214.html",
+    "sha256": "8af648e1d665f0500147dc3c79b0ecd234022954c00f05388797875b0eaecee2",
+    "note": "La OPC identifica créditos adicionales por $3,71 billones en artículos de la media sanción; $0,05 billones tienen financiamiento identificado. Los totales formales de los artículos 1 a 4 no cambian. No se suman mecánicamente al total del proyecto ni se distribuyen entre partidas sin conciliación."
+  }
 }

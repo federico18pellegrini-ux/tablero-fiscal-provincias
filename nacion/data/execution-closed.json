@@ -2,7 +2,7 @@
   "nominal_closed": {
     "period": "2026-11",
     "total": {
-      "credito_devengado": 142348168.88209283,
+      "credito_devengado": 142348168.75634897,
       "credito_pagado": 134673802.48463482
     },
     "groups": {
@@ -18,7 +18,7 @@
           "finalidad_id": 1,
           "funcion_id": 2,
           "funcion_desc": "Judicial",
-          "credito_devengado": 3441458.20677716,
+          "credito_devengado": 3441458.08103328,
           "credito_pagado": 3229380.19214423
         },
         {
@@ -215,7 +215,7 @@
         {
           "jurisdiccion_id": 1,
           "jurisdiccion_desc": "Poder Legislativo Nacional",
-          "credito_devengado": 793532.9932185,
+          "credito_devengado": 793532.86747462,
           "credito_pagado": 759827.40323315
         },
         {
@@ -325,7 +325,7 @@
         {
           "inciso_id": 3,
           "inciso_desc": "Servicios no personales",
-          "credito_devengado": 2218604.01151584,
+          "credito_devengado": 2218603.88577196,
           "credito_pagado": 2048007.3597002
         },
         {
@@ -363,7 +363,7 @@
         {
           "ubicacion_geografica_id": 2,
           "ubicacion_geografica_desc": "Ciudad Autónoma de Buenos Aires",
-          "credito_devengado": 28441150.56057017,
+          "credito_devengado": 28441150.43482629,
           "credito_pagado": 26403117.99400981
         },
         {
@@ -722,7 +722,7 @@
           "servicio_desc": "Procuración Penitenciaria de la Nación",
           "programa_id": 26,
           "programa_desc": "Proteccion de los Derechos del Interno Penitenciario",
-          "credito_devengado": 16937.88776715,
+          "credito_devengado": 16937.76202327,
           "credito_pagado": 15871.02627605
         },
         {
@@ -4239,18 +4239,18 @@
     }
   },
   "period": "2026-10",
-  "retrieved": "2026-12-08",
-  "source_cutoff": "2026-12-02",
+  "retrieved": "2026-12-14",
+  "source_cutoff": "2026-12-08",
   "real_base": "2026-08",
   "unit": "ARS millones",
   "latest_stages": {
     "credito_presupuestado": 148069293.52654898,
-    "credito_vigente": 168043841.77597302,
-    "credito_comprometido": 143507438.91071022,
-    "credito_devengado": 142770703.89449182,
-    "credito_pagado": 140883819.31425196,
-    "porcentaje_ejecucion": 84.96039032767771,
-    "devengado_menos_pagado": 1886884.5802398622
+    "credito_vigente": 168043841.775973,
+    "credito_comprometido": 144308114.76432937,
+    "credito_devengado": 143300881.87189725,
+    "credito_pagado": 141231057.20132962,
+    "porcentaje_ejecucion": 85.27589012332763,
+    "devengado_menos_pagado": 2069824.6705676317
   },
   "latest_groups": {
     "funcion": [
@@ -4260,9 +4260,9 @@
         "funcion_desc": "Legislativa",
         "credito_presupuestado": 586592.789555,
         "credito_vigente": 627183.503157,
-        "credito_comprometido": 526346.74809649,
-        "credito_devengado": 519104.25732859,
-        "credito_pagado": 500510.73270419
+        "credito_comprometido": 527828.24099463,
+        "credito_devengado": 519335.64462654,
+        "credito_pagado": 505833.3372915
       },
       {
         "finalidad_id": 1,
@@ -4270,9 +4270,9 @@
         "funcion_desc": "Judicial",
         "credito_presupuestado": 3531275.313519,
         "credito_vigente": 4108129.928789,
-        "credito_comprometido": 3556429.25936608,
-        "credito_devengado": 3442058.13774176,
-        "credito_pagado": 3239523.84220045
+        "credito_comprometido": 3575459.04336438,
+        "credito_devengado": 3481195.02609007,
+        "credito_pagado": 3243728.25396688
       },
       {
         "finalidad_id": 1,
@@ -4280,9 +4280,9 @@
         "funcion_desc": "Dirección Superior Ejecutiva",
         "credito_presupuestado": 382557.988813,
         "credito_vigente": 405632.170288,
-        "credito_comprometido": 313391.14248985,
-        "credito_devengado": 299158.90135205,
-        "credito_pagado": 283840.52464552
+        "credito_comprometido": 315817.16750483,
+        "credito_devengado": 301859.61670945,
+        "credito_pagado": 285543.93277098
       },
       {
         "finalidad_id": 1,
@@ -4290,9 +4290,9 @@
         "funcion_desc": "Relaciones Exteriores",
         "credito_presupuestado": 971435.0517160001,
         "credito_vigente": 1090382.921979,
-        "credito_comprometido": 1010445.71452446,
-        "credito_devengado": 998131.5700243,
-        "credito_pagado": 854088.19151179
+        "credito_comprometido": 1011000.84407628,
+        "credito_devengado": 998450.7665926199,
+        "credito_pagado": 855732.6697763801
       },
       {
         "finalidad_id": 1,
@@ -4300,9 +4300,9 @@
         "funcion_desc": "Relaciones Interiores",
         "credito_presupuestado": 3070026.705175,
         "credito_vigente": 1203659.950689,
-        "credito_comprometido": 776382.85050203,
-        "credito_devengado": 761175.33491759,
-        "credito_pagado": 730046.75130766
+        "credito_comprometido": 780786.71974178,
+        "credito_devengado": 766873.59535978,
+        "credito_pagado": 744257.98190744
       },
       {
         "finalidad_id": 1,
@@ -4310,9 +4310,9 @@
         "funcion_desc": "Administración Fiscal",
         "credito_presupuestado": 139756.152218,
         "credito_vigente": 124147.874781,
-        "credito_comprometido": 98478.40195855,
-        "credito_devengado": 90806.98559654,
-        "credito_pagado": 89688.36273187
+        "credito_comprometido": 99417.78523433,
+        "credito_devengado": 91836.20542521,
+        "credito_pagado": 89732.02960448
       },
       {
         "finalidad_id": 1,
@@ -4320,9 +4320,9 @@
         "funcion_desc": "Control de la Gestión Pública",
         "credito_presupuestado": 128653.88146,
         "credito_vigente": 139504.434568,
-        "credito_comprometido": 117247.55343799,
-        "credito_devengado": 116475.40305585,
-        "credito_pagado": 113609.97116088
+        "credito_comprometido": 117513.53720956,
+        "credito_devengado": 116481.40931108,
+        "credito_pagado": 113643.30319631
       },
       {
         "finalidad_id": 1,
@@ -4330,9 +4330,9 @@
         "funcion_desc": "Información y Estadística Básicas",
         "credito_presupuestado": 48773.670387,
         "credito_vigente": 52523.795817,
-        "credito_comprometido": 43369.76548425,
-        "credito_devengado": 42477.2372089,
-        "credito_pagado": 41816.95197359
+        "credito_comprometido": 44355.81397962,
+        "credito_devengado": 43441.70760152,
+        "credito_pagado": 41980.40059723
       },
       {
         "finalidad_id": 2,
@@ -4340,29 +4340,29 @@
         "funcion_desc": "Defensa",
         "credito_presupuestado": 2770262.028287,
         "credito_vigente": 3123548.503699,
-        "credito_comprometido": 2762110.5651635,
-        "credito_devengado": 2630161.99550928,
-        "credito_pagado": 2555740.94888877
+        "credito_comprometido": 2771891.50032944,
+        "credito_devengado": 2639015.47356165,
+        "credito_pagado": 2561501.91264305
       },
       {
         "finalidad_id": 2,
         "funcion_id": 2,
         "funcion_desc": "Seguridad Interior",
         "credito_presupuestado": 3386272.488386,
-        "credito_vigente": 3856610.08796,
-        "credito_comprometido": 3332614.53471409,
-        "credito_devengado": 3246252.7160746697,
-        "credito_pagado": 3182267.18706607
+        "credito_vigente": 3858230.08796,
+        "credito_comprometido": 3341530.66451847,
+        "credito_devengado": 3263023.0098362,
+        "credito_pagado": 3193980.82796687
       },
       {
         "finalidad_id": 2,
         "funcion_id": 3,
         "funcion_desc": "Sistema Penal",
         "credito_presupuestado": 665758.288789,
-        "credito_vigente": 699363.442903,
-        "credito_comprometido": 612463.22995831,
-        "credito_devengado": 603333.68080308,
-        "credito_pagado": 591867.17993466
+        "credito_vigente": 697743.442903,
+        "credito_comprometido": 614355.9387397,
+        "credito_devengado": 606420.27945609,
+        "credito_pagado": 592482.84243748
       },
       {
         "finalidad_id": 2,
@@ -4370,9 +4370,9 @@
         "funcion_desc": "Inteligencia",
         "credito_presupuestado": 288930.537429,
         "credito_vigente": 400609.276064,
-        "credito_comprometido": 367737.63677775,
-        "credito_devengado": 357504.30686988,
-        "credito_pagado": 315724.8278601
+        "credito_comprometido": 368483.83943115,
+        "credito_devengado": 357508.59894588,
+        "credito_pagado": 315848.97268136
       },
       {
         "finalidad_id": 3,
@@ -4380,9 +4380,9 @@
         "funcion_desc": "Salud",
         "credito_presupuestado": 8822143.593613999,
         "credito_vigente": 9516171.006147,
-        "credito_comprometido": 7984736.12012115,
-        "credito_devengado": 7860454.07067602,
-        "credito_pagado": 7516040.30510127
+        "credito_comprometido": 8312928.56934402,
+        "credito_devengado": 7907997.71650545,
+        "credito_pagado": 7544940.17436745
       },
       {
         "finalidad_id": 3,
@@ -4390,9 +4390,9 @@
         "funcion_desc": "Promoción y Asistencia Social",
         "credito_presupuestado": 3621219.301211,
         "credito_vigente": 3650596.791077,
-        "credito_comprometido": 3126498.74100791,
-        "credito_devengado": 3106623.23616018,
-        "credito_pagado": 3089255.48557566
+        "credito_comprometido": 3204079.7807629798,
+        "credito_devengado": 3183882.36925828,
+        "credito_pagado": 3094459.70365702
       },
       {
         "finalidad_id": 3,
@@ -4400,9 +4400,9 @@
         "funcion_desc": "Seguridad Social",
         "credito_presupuestado": 83443724.704343,
         "credito_vigente": 95580863.92356199,
-        "credito_comprometido": 83112576.372576,
-        "credito_devengado": 83090712.65647882,
-        "credito_pagado": 82718781.57406183
+        "credito_comprometido": 83328247.08908443,
+        "credito_devengado": 83292321.23505123,
+        "credito_pagado": 82929403.35644557
       },
       {
         "finalidad_id": 3,
@@ -4410,9 +4410,9 @@
         "funcion_desc": "Educación y Cultura",
         "credito_presupuestado": 7742688.998707,
         "credito_vigente": 9174285.971881,
-        "credito_comprometido": 7320037.53968839,
-        "credito_devengado": 7280756.2590261,
-        "credito_pagado": 7162749.91708259
+        "credito_comprometido": 7330377.18853412,
+        "credito_devengado": 7292523.98058352,
+        "credito_pagado": 7171617.72572433
       },
       {
         "finalidad_id": 3,
@@ -4420,9 +4420,9 @@
         "funcion_desc": "Ciencia, Tecnología e Innovación",
         "credito_presupuestado": 1575382.497992,
         "credito_vigente": 2127641.546233,
-        "credito_comprometido": 1683089.78333922,
-        "credito_devengado": 1663267.05550396,
-        "credito_pagado": 1566122.5218133
+        "credito_comprometido": 1692739.9709689,
+        "credito_devengado": 1672930.60084533,
+        "credito_pagado": 1575037.43766828
       },
       {
         "finalidad_id": 3,
@@ -4430,9 +4430,9 @@
         "funcion_desc": "Trabajo",
         "credito_presupuestado": 971511.0,
         "credito_vigente": 1106176.992722,
-        "credito_comprometido": 795177.00425592,
-        "credito_devengado": 789967.36420279,
-        "credito_pagado": 751536.10504237
+        "credito_comprometido": 803297.39120536,
+        "credito_devengado": 798087.75115223,
+        "credito_pagado": 751551.19091841
       },
       {
         "finalidad_id": 3,
@@ -4442,7 +4442,7 @@
         "credito_vigente": 36671.543821,
         "credito_comprometido": 28023.4303565,
         "credito_devengado": 27774.62587895,
-        "credito_pagado": 24076.27320421
+        "credito_pagado": 24080.64258671
       },
       {
         "finalidad_id": 3,
@@ -4460,9 +4460,9 @@
         "funcion_desc": "Energía, Combustibles y Minería",
         "credito_presupuestado": 6453084.990948,
         "credito_vigente": 7324794.427737,
-        "credito_comprometido": 6660264.01046424,
-        "credito_devengado": 6656853.24284367,
-        "credito_pagado": 6614850.77349847
+        "credito_comprometido": 6682657.149231849,
+        "credito_devengado": 6679393.32140867,
+        "credito_pagado": 6626298.21151337
       },
       {
         "finalidad_id": 4,
@@ -4470,9 +4470,9 @@
         "funcion_desc": "Comunicaciones",
         "credito_presupuestado": 172505.4,
         "credito_vigente": 193242.655081,
-        "credito_comprometido": 140067.22615982,
-        "credito_devengado": 135573.80365956,
-        "credito_pagado": 131996.84699989
+        "credito_comprometido": 146547.03152101,
+        "credito_devengado": 142053.60902075,
+        "credito_pagado": 139071.92523621
       },
       {
         "finalidad_id": 4,
@@ -4480,9 +4480,9 @@
         "funcion_desc": "Transporte",
         "credito_presupuestado": 3851932.979025,
         "credito_vigente": 3990750.991761,
-        "credito_comprometido": 3075192.04024741,
-        "credito_devengado": 3039706.09902491,
-        "credito_pagado": 2858764.50798222
+        "credito_comprometido": 3079462.53932498,
+        "credito_devengado": 3054711.23449827,
+        "credito_pagado": 2872244.4767212
       },
       {
         "finalidad_id": 4,
@@ -4490,39 +4490,39 @@
         "funcion_desc": "Ecología y Desarrollo Sostenible",
         "credito_presupuestado": 213720.690252,
         "credito_vigente": 209989.370753,
-        "credito_comprometido": 154168.14465048,
-        "credito_devengado": 144745.43190565,
-        "credito_pagado": 132261.07843685
+        "credito_comprometido": 154599.23282658,
+        "credito_devengado": 145796.70760469,
+        "credito_pagado": 133725.43794872
       },
       {
         "finalidad_id": 4,
         "funcion_id": 5,
         "funcion_desc": "Agricultura, Ganadería y Pesca",
         "credito_presupuestado": 375461.174278,
-        "credito_vigente": 420319.018579,
-        "credito_comprometido": 331434.8019575,
-        "credito_devengado": 302360.31822453,
-        "credito_pagado": 295022.9350919
+        "credito_vigente": 420978.018579,
+        "credito_comprometido": 349856.02843957,
+        "credito_devengado": 304424.13965838,
+        "credito_pagado": 296005.3738524
       },
       {
         "finalidad_id": 4,
         "funcion_id": 6,
         "funcion_desc": "Industria",
         "credito_presupuestado": 161239.09212,
-        "credito_vigente": 197823.046191,
-        "credito_comprometido": 141869.79984299,
-        "credito_devengado": 134585.95593525,
-        "credito_pagado": 132540.7925867
+        "credito_vigente": 197432.046191,
+        "credito_comprometido": 142204.64214569,
+        "credito_devengado": 135773.37645032,
+        "credito_pagado": 133750.22419638
       },
       {
         "finalidad_id": 4,
         "funcion_id": 7,
         "funcion_desc": "Comercio, Turismo y Otros Servicios",
         "credito_presupuestado": 83383.857301,
-        "credito_vigente": 96254.777359,
-        "credito_comprometido": 59545.26710229,
-        "credito_devengado": 56619.20771098,
-        "credito_pagado": 55013.73429962
+        "credito_vigente": 95986.777359,
+        "credito_comprometido": 59889.32699267,
+        "credito_devengado": 56672.57945601,
+        "credito_pagado": 55341.57130153
       },
       {
         "finalidad_id": 4,
@@ -4530,9 +4530,9 @@
         "funcion_desc": "Seguros y Finanzas",
         "credito_presupuestado": 146174.822226,
         "credito_vigente": 153895.738015,
-        "credito_comprometido": 93434.74801743,
-        "credito_devengado": 89919.60752024,
-        "credito_pagado": 84664.22126776
+        "credito_comprometido": 94667.28295529,
+        "credito_devengado": 91162.32068974,
+        "credito_pagado": 87844.63186793
       },
       {
         "finalidad_id": 5,
@@ -4540,9 +4540,9 @@
         "funcion_desc": "Servicio de la Deuda Pública (intereses y gastos)",
         "credito_presupuestado": 14119847.24989,
         "credito_vigente": 18222861.299407,
-        "credito_comprometido": 15118113.63773061,
-        "credito_devengado": 15118113.63773061,
-        "credito_pagado": 15091443.3066455
+        "credito_comprometido": 15163904.17479226,
+        "credito_devengado": 15163904.17479226,
+        "credito_pagado": 15091445.18890789
       }
     ],
     "jurisdiccion": [
@@ -4551,9 +4551,9 @@
         "jurisdiccion_desc": "Poder Legislativo Nacional",
         "credito_presupuestado": 674012.927987,
         "credito_vigente": 951151.0774910001,
-        "credito_comprometido": 810255.61733552,
-        "credito_devengado": 801485.46536788,
-        "credito_pagado": 767911.54069873
+        "credito_comprometido": 813982.15793635,
+        "credito_devengado": 803611.74281111,
+        "credito_pagado": 773884.4078064
       },
       {
         "jurisdiccion_id": 5,
@@ -4569,126 +4569,126 @@
         "jurisdiccion_desc": "Ministerio Público",
         "credito_presupuestado": 835392.299994,
         "credito_vigente": 1101774.899958,
-        "credito_comprometido": 952999.89607212,
-        "credito_devengado": 950694.85012462,
-        "credito_pagado": 920738.8519894601
+        "credito_comprometido": 968850.3201898,
+        "credito_devengado": 962367.14514256,
+        "credito_pagado": 920883.56937043
       },
       {
         "jurisdiccion_id": 20,
         "jurisdiccion_desc": "Presidencia de la Nación",
         "credito_presupuestado": 396555.069251,
         "credito_vigente": 592489.67129,
-        "credito_comprometido": 502659.77964936,
-        "credito_devengado": 493128.55175528,
-        "credito_pagado": 432575.32476603
+        "credito_comprometido": 505129.92877289,
+        "credito_devengado": 495926.19784626,
+        "credito_pagado": 433809.60033208
       },
       {
         "jurisdiccion_id": 25,
         "jurisdiccion_desc": "Jefatura de Gabinete de Ministros",
         "credito_presupuestado": 1263912.394278,
         "credito_vigente": 1548247.562867,
-        "credito_comprometido": 1173128.2102845002,
-        "credito_devengado": 1144673.5191069301,
-        "credito_pagado": 1066610.08371858
+        "credito_comprometido": 1175634.64635038,
+        "credito_devengado": 1147226.01811441,
+        "credito_pagado": 1072455.73213247
       },
       {
         "jurisdiccion_id": 30,
         "jurisdiccion_desc": "Ministerio del Interior",
         "credito_presupuestado": 835138.313591,
         "credito_vigente": 658153.5476009999,
-        "credito_comprometido": 522876.35827142,
-        "credito_devengado": 512910.28858682,
-        "credito_pagado": 488838.12126828
+        "credito_comprometido": 527153.59039761,
+        "credito_devengado": 517575.37327945,
+        "credito_pagado": 498106.82412278
       },
       {
         "jurisdiccion_id": 35,
         "jurisdiccion_desc": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
         "credito_presupuestado": 653503.0,
         "credito_vigente": 722552.093297,
-        "credito_comprometido": 643350.30895409,
-        "credito_devengado": 630201.06256003,
-        "credito_pagado": 586480.96773285
+        "credito_comprometido": 643905.43850591,
+        "credito_devengado": 630520.25912835,
+        "credito_pagado": 588131.82797318
       },
       {
         "jurisdiccion_id": 40,
         "jurisdiccion_desc": "Ministerio de Justicia",
         "credito_presupuestado": 218332.225118,
         "credito_vigente": 331423.084865,
-        "credito_comprometido": 269833.06553314,
-        "credito_devengado": 225463.36004922,
-        "credito_pagado": 222313.32563064
+        "credito_comprometido": 272610.85688107,
+        "credito_devengado": 252886.3848469,
+        "credito_pagado": 226227.26563586
       },
       {
         "jurisdiccion_id": 41,
         "jurisdiccion_desc": "Ministerio de Seguridad Nacional",
         "credito_presupuestado": 7575435.2269210005,
         "credito_vigente": 9104014.765326,
-        "credito_comprometido": 7836115.94804942,
-        "credito_devengado": 7726885.2126474,
-        "credito_pagado": 7568604.36630886
+        "credito_comprometido": 7848179.70597295,
+        "credito_devengado": 7748713.45164875,
+        "credito_pagado": 7589795.76287173
       },
       {
         "jurisdiccion_id": 45,
         "jurisdiccion_desc": "Ministerio de Defensa",
         "credito_presupuestado": 5699658.52429,
         "credito_vigente": 6917976.116594,
-        "credito_comprometido": 6081360.16150906,
-        "credito_devengado": 5893112.54865031,
-        "credito_pagado": 5598715.66028091
+        "credito_comprometido": 6101387.78388219,
+        "credito_devengado": 5911744.51339055,
+        "credito_pagado": 5680892.73970958
       },
       {
         "jurisdiccion_id": 50,
         "jurisdiccion_desc": "Ministerio de Economía",
         "credito_presupuestado": 8879050.071452,
         "credito_vigente": 10392297.19713,
-        "credito_comprometido": 8890864.54122991,
-        "credito_devengado": 8794574.8094495,
-        "credito_pagado": 8700389.42947779
+        "credito_comprometido": 8919442.72063024,
+        "credito_devengado": 8819550.52298166,
+        "credito_pagado": 8721126.77558764
       },
       {
         "jurisdiccion_id": 80,
         "jurisdiccion_desc": "Ministerio de Salud",
         "credito_presupuestado": 7402959.021544,
         "credito_vigente": 9476064.806371,
-        "credito_comprometido": 7776360.45341984,
-        "credito_devengado": 7675301.04372107,
-        "credito_pagado": 7487874.1224055
+        "credito_comprometido": 7820374.72237513,
+        "credito_devengado": 7702021.53356188,
+        "credito_pagado": 7521580.97965249
       },
       {
         "jurisdiccion_id": 88,
         "jurisdiccion_desc": "Ministerio de Capital Humano",
         "credito_presupuestado": 84953712.824923,
         "credito_vigente": 99205277.403853,
-        "credito_comprometido": 85837139.30431543,
-        "credito_devengado": 85778958.16794775,
-        "credito_pagado": 85406003.47893532
+        "credito_comprometido": 86425521.69307782,
+        "credito_devengado": 86089930.9888411,
+        "credito_pagado": 85545953.70204164
       },
       {
         "jurisdiccion_id": 89,
         "jurisdiccion_desc": "Ministerio de Desregulación y Transformación del Estado",
         "credito_presupuestado": 25135.0,
         "credito_vigente": 24743.803637,
-        "credito_comprometido": 19599.30669202,
-        "credito_devengado": 19327.80769968,
-        "credito_pagado": 18755.65383681
+        "credito_comprometido": 19599.44953802,
+        "credito_devengado": 19374.74305432,
+        "credito_pagado": 18785.84214275
       },
       {
         "jurisdiccion_id": 90,
         "jurisdiccion_desc": "Servicio de la Deuda Pública",
         "credito_presupuestado": 14118044.18889,
         "credito_vigente": 18221057.194681,
-        "credito_comprometido": 15116309.55870364,
-        "credito_devengado": 15116309.55870364,
-        "credito_pagado": 15089639.22761853
+        "credito_comprometido": 15162100.09576529,
+        "credito_devengado": 15162100.09576529,
+        "credito_pagado": 15089641.10988092
       },
       {
         "jurisdiccion_id": 91,
         "jurisdiccion_desc": "Obligaciones a Cargo del Tesoro",
         "credito_presupuestado": 12403243.438315,
         "credito_vigente": 6138240.246716,
-        "credito_comprometido": 4754047.80674577,
-        "credito_devengado": 4754013.270202571,
-        "credito_pagado": 4444011.1559858
+        "credito_comprometido": 4783703.06010877,
+        "credito_devengado": 4783668.52356557,
+        "credito_pagado": 4465423.0584718
       }
     ],
     "objeto": [
@@ -4697,45 +4697,45 @@
         "inciso_desc": "Gastos en personal",
         "credito_presupuestado": 16346338.254802,
         "credito_vigente": 17834466.688439,
-        "credito_comprometido": 15637990.88200226,
-        "credito_devengado": 15288388.48496994,
-        "credito_pagado": 14978124.62867569
+        "credito_comprometido": 15697286.4741062,
+        "credito_devengado": 15344432.7955856,
+        "credito_pagado": 15029490.46169896
       },
       {
         "inciso_id": 2,
         "inciso_desc": "Bienes de consumo",
         "credito_presupuestado": 1340974.694081,
-        "credito_vigente": 1962878.432766,
-        "credito_comprometido": 1526597.57816768,
-        "credito_devengado": 1407137.79616136,
-        "credito_pagado": 1238969.96159861
+        "credito_vigente": 1962367.8122120001,
+        "credito_comprometido": 1566248.29045744,
+        "credito_devengado": 1432390.76439591,
+        "credito_pagado": 1254155.02590886
       },
       {
         "inciso_id": 3,
         "inciso_desc": "Servicios no personales",
         "credito_presupuestado": 2503908.648994,
-        "credito_vigente": 3341904.586017,
-        "credito_comprometido": 2493557.80636985,
-        "credito_devengado": 2301776.82077914,
-        "credito_pagado": 2076149.09541538
+        "credito_vigente": 3341365.764111,
+        "credito_comprometido": 2517981.9191536102,
+        "credito_devengado": 2357094.19500534,
+        "credito_pagado": 2095844.78686013
       },
       {
         "inciso_id": 4,
         "inciso_desc": "Bienes de uso",
         "credito_presupuestado": 1279131.566314,
-        "credito_vigente": 1362855.090359,
-        "credito_comprometido": 897255.3495299,
-        "credito_devengado": 846640.2379003,
-        "credito_pagado": 743208.84461083
+        "credito_vigente": 1362394.578924,
+        "credito_comprometido": 910128.96468975,
+        "credito_devengado": 860974.65104259,
+        "credito_pagado": 754676.34384765
       },
       {
         "inciso_id": 5,
         "inciso_desc": "Transferencias",
         "credito_presupuestado": 112179466.142229,
-        "credito_vigente": 124777841.057011,
-        "credito_comprometido": 107343666.24040796,
-        "credito_devengado": 107318389.5004485,
-        "credito_pagado": 106370268.21540996
+        "credito_vigente": 124779351.010906,
+        "credito_comprometido": 107962307.52462818,
+        "credito_devengado": 107651827.8745736,
+        "credito_pagado": 106619790.13221015
       },
       {
         "inciso_id": 6,
@@ -4751,9 +4751,9 @@
         "inciso_desc": "Servicio de la deuda y disminución de otros pasivos",
         "credito_presupuestado": 14119847.24989,
         "credito_vigente": 18222861.299407,
-        "credito_comprometido": 15118113.63773061,
-        "credito_devengado": 15118113.63773061,
-        "credito_pagado": 15091443.3066455
+        "credito_comprometido": 15163904.17479226,
+        "credito_devengado": 15163904.17479226,
+        "credito_pagado": 15091445.18890789
       },
       {
         "inciso_id": 8,
@@ -4770,217 +4770,217 @@
         "ubicacion_geografica_id": 2,
         "ubicacion_geografica_desc": "Ciudad Autónoma de Buenos Aires",
         "credito_presupuestado": 28260616.667939,
-        "credito_vigente": 29696038.142256,
-        "credito_comprometido": 29157038.88423748,
-        "credito_devengado": 28625712.52787162,
-        "credito_pagado": 27597870.43231028
+        "credito_vigente": 29693206.235124,
+        "credito_comprometido": 29342098.98305162,
+        "credito_devengado": 28765323.07531142,
+        "credito_pagado": 27703085.13116424
       },
       {
         "ubicacion_geografica_id": 6,
         "ubicacion_geografica_desc": "Provincia de Buenos Aires",
         "credito_presupuestado": 34632377.167825,
-        "credito_vigente": 39110962.102722,
-        "credito_comprometido": 34916786.90557783,
-        "credito_devengado": 34836460.38067626,
-        "credito_pagado": 34625185.56811346
+        "credito_vigente": 39112518.366298996,
+        "credito_comprometido": 35162514.41319756,
+        "credito_devengado": 35001425.79700054,
+        "credito_pagado": 34737974.20795974
       },
       {
         "ubicacion_geografica_id": 10,
         "ubicacion_geografica_desc": "Provincia de Catamarca",
         "credito_presupuestado": 1143034.621388,
-        "credito_vigente": 1304916.953161,
-        "credito_comprometido": 1143749.93256442,
-        "credito_devengado": 1141167.8155851401,
-        "credito_pagado": 1136121.60719739
+        "credito_vigente": 1304979.38716,
+        "credito_comprometido": 1147729.81453581,
+        "credito_devengado": 1142598.93223063,
+        "credito_pagado": 1137066.15618863
       },
       {
         "ubicacion_geografica_id": 14,
         "ubicacion_geografica_desc": "Provincia de Córdoba",
         "credito_presupuestado": 7138283.957828,
-        "credito_vigente": 8350264.371377001,
-        "credito_comprometido": 7213629.92765465,
-        "credito_devengado": 7202995.90602652,
-        "credito_pagado": 7152599.65442058
+        "credito_vigente": 8350327.1053760005,
+        "credito_comprometido": 7253499.61531204,
+        "credito_devengado": 7218681.077880289,
+        "credito_pagado": 7174299.9013453
       },
       {
         "ubicacion_geografica_id": 18,
         "ubicacion_geografica_desc": "Provincia de Corrientes",
         "credito_presupuestado": 2213787.279744,
-        "credito_vigente": 2532509.8769,
-        "credito_comprometido": 2205044.82154787,
-        "credito_devengado": 2203119.7745677102,
-        "credito_pagado": 2182790.12386952
+        "credito_vigente": 2532572.310899,
+        "credito_comprometido": 2215915.85124017,
+        "credito_devengado": 2208989.07531153,
+        "credito_pagado": 2192497.6747357
       },
       {
         "ubicacion_geografica_id": 22,
         "ubicacion_geografica_desc": "Provincia del Chaco",
         "credito_presupuestado": 2198231.488169,
-        "credito_vigente": 2585843.396775,
-        "credito_comprometido": 2182455.85143144,
-        "credito_devengado": 2181705.86263472,
-        "credito_pagado": 2172987.73711091
+        "credito_vigente": 2585905.830774,
+        "credito_comprometido": 2193610.8691126797,
+        "credito_devengado": 2188921.8842324,
+        "credito_pagado": 2174433.02740839
       },
       {
         "ubicacion_geografica_id": 26,
         "ubicacion_geografica_desc": "Provincia del Chubut",
         "credito_presupuestado": 1686226.595297,
-        "credito_vigente": 1915565.445697,
-        "credito_comprometido": 1683172.85896938,
-        "credito_devengado": 1677811.90827244,
-        "credito_pagado": 1661590.17861445
+        "credito_vigente": 1915627.879696,
+        "credito_comprometido": 1695864.47998946,
+        "credito_devengado": 1681354.68142144,
+        "credito_pagado": 1662895.4442413899
       },
       {
         "ubicacion_geografica_id": 30,
         "ubicacion_geografica_desc": "Provincia de Entre Ríos",
         "credito_presupuestado": 2487357.055005,
-        "credito_vigente": 2887479.809015,
-        "credito_comprometido": 2482768.86579001,
-        "credito_devengado": 2481415.31853742,
-        "credito_pagado": 2461598.85474195
+        "credito_vigente": 2887542.243014,
+        "credito_comprometido": 2495590.21842787,
+        "credito_devengado": 2487126.69921366,
+        "credito_pagado": 2467278.53024445
       },
       {
         "ubicacion_geografica_id": 34,
         "ubicacion_geografica_desc": "Provincia de Formosa",
         "credito_presupuestado": 1030002.657468,
-        "credito_vigente": 1177190.091129,
-        "credito_comprometido": 992819.91179336,
-        "credito_devengado": 991831.22870508,
-        "credito_pagado": 977356.77680292
+        "credito_vigente": 1177252.525128,
+        "credito_comprometido": 997304.31425759,
+        "credito_devengado": 994371.98653529,
+        "credito_pagado": 984909.09914769
       },
       {
         "ubicacion_geografica_id": 38,
         "ubicacion_geografica_desc": "Provincia de Jujuy",
         "credito_presupuestado": 1757776.322624,
-        "credito_vigente": 2067790.9930379998,
-        "credito_comprometido": 1766157.3028815,
-        "credito_devengado": 1764848.0799667,
-        "credito_pagado": 1756821.10815001
+        "credito_vigente": 2067853.427037,
+        "credito_comprometido": 1773529.75181112,
+        "credito_devengado": 1768267.64961319,
+        "credito_pagado": 1758347.7842681499
       },
       {
         "ubicacion_geografica_id": 42,
         "ubicacion_geografica_desc": "Provincia de La Pampa",
         "credito_presupuestado": 995982.432467,
-        "credito_vigente": 1106963.908477,
-        "credito_comprometido": 1022255.64768194,
-        "credito_devengado": 1019604.47232213,
-        "credito_pagado": 1012717.99938838
+        "credito_vigente": 1107026.342476,
+        "credito_comprometido": 1027754.60590628,
+        "credito_devengado": 1021537.85711027,
+        "credito_pagado": 1013211.44218235
       },
       {
         "ubicacion_geografica_id": 46,
         "ubicacion_geografica_desc": "Provincia de La Rioja",
         "credito_presupuestado": 901436.320967,
-        "credito_vigente": 1036688.911203,
-        "credito_comprometido": 882124.01330669,
-        "credito_devengado": 881858.42950768,
-        "credito_pagado": 875448.49679265
+        "credito_vigente": 1036751.345202,
+        "credito_comprometido": 886677.18723784,
+        "credito_devengado": 884227.04108984,
+        "credito_pagado": 878487.64356595
       },
       {
         "ubicacion_geografica_id": 50,
         "ubicacion_geografica_desc": "Provincia de Mendoza",
         "credito_presupuestado": 4636208.187793,
-        "credito_vigente": 5426779.044732,
-        "credito_comprometido": 4632391.1836470505,
-        "credito_devengado": 4628988.57257343,
-        "credito_pagado": 4598853.03065193
+        "credito_vigente": 5426853.478731,
+        "credito_comprometido": 4657423.57012556,
+        "credito_devengado": 4641370.3953134,
+        "credito_pagado": 4610238.79661343
       },
       {
         "ubicacion_geografica_id": 54,
         "ubicacion_geografica_desc": "Provincia de Misiones",
         "credito_presupuestado": 2390853.770377,
-        "credito_vigente": 2813076.532875,
-        "credito_comprometido": 2357742.60611268,
-        "credito_devengado": 2356083.6376986,
-        "credito_pagado": 2334184.85105252
+        "credito_vigente": 2813138.966874,
+        "credito_comprometido": 2373049.48927514,
+        "credito_devengado": 2366832.44807885,
+        "credito_pagado": 2344138.39988102
       },
       {
         "ubicacion_geografica_id": 58,
         "ubicacion_geografica_desc": "Provincia del Neuquén",
         "credito_presupuestado": 1547186.715039,
-        "credito_vigente": 1749455.9325630001,
-        "credito_comprometido": 1526448.59092914,
-        "credito_devengado": 1521399.64039242,
-        "credito_pagado": 1507790.88380529
+        "credito_vigente": 1748887.454203,
+        "credito_comprometido": 1535710.09566779,
+        "credito_devengado": 1524605.01226551,
+        "credito_pagado": 1509189.8917057
       },
       {
         "ubicacion_geografica_id": 62,
         "ubicacion_geografica_desc": "Provincia de Río Negro",
         "credito_presupuestado": 2605392.434239,
-        "credito_vigente": 3067877.775736,
-        "credito_comprometido": 2584874.56132207,
-        "credito_devengado": 2579335.90460711,
-        "credito_pagado": 2568762.16713053
+        "credito_vigente": 3067940.209735,
+        "credito_comprometido": 2601095.63624101,
+        "credito_devengado": 2583284.55059296,
+        "credito_pagado": 2571019.68409132
       },
       {
         "ubicacion_geografica_id": 66,
         "ubicacion_geografica_desc": "Provincia de Salta",
         "credito_presupuestado": 3112396.488674,
-        "credito_vigente": 3655962.294503,
-        "credito_comprometido": 3078890.06238895,
-        "credito_devengado": 3076288.52283557,
-        "credito_pagado": 3057171.50264651
+        "credito_vigente": 3655688.686966,
+        "credito_comprometido": 3092965.85217642,
+        "credito_devengado": 3083865.50312408,
+        "credito_pagado": 3061411.51058503
       },
       {
         "ubicacion_geografica_id": 70,
         "ubicacion_geografica_desc": "Provincia de San Juan",
         "credito_presupuestado": 1970435.7498020001,
-        "credito_vigente": 2284411.352567,
-        "credito_comprometido": 1900480.38161869,
-        "credito_devengado": 1899638.5965887299,
-        "credito_pagado": 1894528.54450187
+        "credito_vigente": 2284473.786566,
+        "credito_comprometido": 1909498.7050799401,
+        "credito_devengado": 1903901.70885122,
+        "credito_pagado": 1895793.28674149
       },
       {
         "ubicacion_geografica_id": 74,
         "ubicacion_geografica_desc": "Provincia de San Luis",
         "credito_presupuestado": 1191032.485532,
-        "credito_vigente": 1388858.652117,
-        "credito_comprometido": 1157958.77742952,
-        "credito_devengado": 1157557.03853363,
-        "credito_pagado": 1147302.30986453
+        "credito_vigente": 1388921.0861159998,
+        "credito_comprometido": 1163439.99091133,
+        "credito_devengado": 1159914.80836938,
+        "credito_pagado": 1148735.07292479
       },
       {
         "ubicacion_geografica_id": 78,
         "ubicacion_geografica_desc": "Provincia de Santa Cruz",
         "credito_presupuestado": 1315257.655191,
-        "credito_vigente": 1215004.044059,
-        "credito_comprometido": 886297.14453569,
-        "credito_devengado": 880900.71225147,
-        "credito_pagado": 871916.02389827
+        "credito_vigente": 1215066.478058,
+        "credito_comprometido": 892008.92044,
+        "credito_devengado": 882475.33815994,
+        "credito_pagado": 876917.54556109
       },
       {
         "ubicacion_geografica_id": 82,
         "ubicacion_geografica_desc": "Provincia de Santa Fe",
         "credito_presupuestado": 6393129.730235,
-        "credito_vigente": 7475995.366644,
-        "credito_comprometido": 6292297.25699066,
-        "credito_devengado": 6288312.76344885,
-        "credito_pagado": 6243787.598415
+        "credito_vigente": 7476057.800643,
+        "credito_comprometido": 6330967.80310245,
+        "credito_devengado": 6303665.9276633,
+        "credito_pagado": 6250419.76982822
       },
       {
         "ubicacion_geografica_id": 86,
         "ubicacion_geografica_desc": "Provincia de Santiago del Estero",
         "credito_presupuestado": 2174041.203282,
-        "credito_vigente": 2573636.5413720002,
-        "credito_comprometido": 2197143.46611639,
-        "credito_devengado": 2196018.41771121,
-        "credito_pagado": 2180884.1395029402
+        "credito_vigente": 2573686.359371,
+        "credito_comprometido": 2206421.80907021,
+        "credito_devengado": 2201098.28243185,
+        "credito_pagado": 2189835.02709654
       },
       {
         "ubicacion_geografica_id": 90,
         "ubicacion_geografica_desc": "Provincia de Tucumán",
         "credito_presupuestado": 3898140.795783,
-        "credito_vigente": 4511430.016109,
-        "credito_comprometido": 3842439.34692147,
-        "credito_devengado": 3840746.34733768,
-        "credito_pagado": 3810362.08242338
+        "credito_vigente": 4512459.404003,
+        "credito_comprometido": 3865686.09267253,
+        "credito_devengado": 3854487.04914888,
+        "credito_pagado": 3821467.75560721
       },
       {
         "ubicacion_geografica_id": 94,
         "ubicacion_geografica_desc": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
         "credito_presupuestado": 471173.13518,
-        "credito_vigente": 579208.325843,
-        "credito_comprometido": 451403.82074316,
-        "credito_devengado": 449949.89461576,
-        "credito_pagado": 445476.68634683
+        "credito_vigente": 579042.317382,
+        "credito_comprometido": 455579.64323039,
+        "credito_devengado": 450680.648581,
+        "credito_pagado": 448042.39489787
       },
       {
         "ubicacion_geografica_id": 95,
@@ -4995,37 +4995,37 @@
         "ubicacion_geografica_id": 96,
         "ubicacion_geografica_desc": "Interprovincial",
         "credito_presupuestado": 4441950.803344,
-        "credito_vigente": 4120887.269394,
-        "credito_comprometido": 805854.99986743,
-        "credito_devengado": 785562.9277611,
-        "credito_pagado": 768416.74688388
+        "credito_vigente": 4120727.692211,
+        "credito_comprometido": 807344.78958242,
+        "credito_devengado": 787281.99568451,
+        "credito_pagado": 770483.30937229
       },
       {
         "ubicacion_geografica_id": 97,
         "ubicacion_geografica_desc": "Nacional",
         "credito_presupuestado": 16196069.084819,
         "credito_vigente": 18683394.497966,
-        "credito_comprometido": 12482589.80596661,
-        "credito_devengado": 12454692.696475599,
-        "credito_pagado": 12389070.85870489
+        "credito_comprometido": 12503998.5466009,
+        "credito_devengado": 12490148.86193751,
+        "credito_pagado": 12394517.49860473
       },
       {
         "ubicacion_geografica_id": 98,
         "ubicacion_geografica_desc": "Binacional",
         "credito_presupuestado": 76303.392523,
         "credito_vigente": 160391.550049,
-        "credito_comprometido": 112468.40823979,
-        "credito_devengado": 112468.40823979,
-        "credito_pagado": 112468.40823979
+        "credito_comprometido": 123701.5322005,
+        "credito_devengado": 123701.5322005,
+        "credito_pagado": 112462.5285215
       },
       {
         "ubicacion_geografica_id": 99,
         "ubicacion_geografica_desc": "No Clasificado",
         "credito_presupuestado": 11204609.328015,
-        "credito_vigente": 14565177.978694,
-        "credito_comprometido": 13550109.20160675,
-        "credito_devengado": 13534183.73590983,
-        "credito_pagado": 13339732.22835013
+        "credito_vigente": 14565468.409914,
+        "credito_comprometido": 13597087.81103516,
+        "credito_devengado": 13580697.67970627,
+        "credito_pagado": 13341875.97252425
       }
     ],
     "programa": [
@@ -5039,7 +5039,7 @@
         "credito_vigente": 107325.754568,
         "credito_comprometido": 91728.14207268,
         "credito_devengado": 91204.41668993,
-        "credito_pagado": 88630.59345307
+        "credito_pagado": 88640.98703791
       },
       {
         "jurisdiccion_id": 1,
@@ -5049,9 +5049,9 @@
         "programa_desc": "Formacion y Sancion de Leyes Nacionales",
         "credito_presupuestado": 184475.0,
         "credito_vigente": 267518.014991,
-        "credito_comprometido": 226327.87838559,
-        "credito_devengado": 225483.69994512,
-        "credito_pagado": 219496.01823664
+        "credito_comprometido": 226423.2041411,
+        "credito_devengado": 225580.38792305,
+        "credito_pagado": 219496.39063664
       },
       {
         "jurisdiccion_id": 1,
@@ -5157,9 +5157,9 @@
         "programa_desc": "Formacion y Sancion Legislativa",
         "credito_presupuestado": 218102.608873,
         "credito_vigente": 296183.516054,
-        "credito_comprometido": 244633.18808187,
+        "credito_comprometido": 245968.41605637,
         "credito_devengado": 241843.33195407,
-        "credito_pagado": 230855.62466496
+        "credito_pagado": 235279.07818136
       },
       {
         "jurisdiccion_id": 1,
@@ -5243,7 +5243,7 @@
         "credito_vigente": 18741.064278,
         "credito_comprometido": 15500.16060273,
         "credito_devengado": 15500.16060273,
-        "credito_pagado": 15095.95031833
+        "credito_pagado": 15451.16060273
       },
       {
         "jurisdiccion_id": 1,
@@ -5253,9 +5253,9 @@
         "programa_desc": "Asistencia Social Integral al Personal del Congreso de la Nacion",
         "credito_presupuestado": 63620.0,
         "credito_vigente": 130032.25313,
-        "credito_comprometido": 117591.53724432,
-        "credito_devengado": 117581.66531774,
-        "credito_pagado": 107657.31471506
+        "credito_comprometido": 119434.74236432,
+        "credito_devengado": 119434.71288033,
+        "credito_pagado": 108293.84409074
       },
       {
         "jurisdiccion_id": 1,
@@ -5265,9 +5265,9 @@
         "programa_desc": "Defensa de los Derechos de los Ciudadanos",
         "credito_presupuestado": 14916.895001,
         "credito_vigente": 17076.895001,
-        "credito_comprometido": 16837.77067461,
-        "credito_devengado": 14238.44719536,
-        "credito_pagado": 13733.62831924
+        "credito_comprometido": 16848.64297632,
+        "credito_devengado": 14278.88149707,
+        "credito_pagado": 14188.68217423
       },
       {
         "jurisdiccion_id": 1,
@@ -5277,9 +5277,9 @@
         "programa_desc": "Proteccion de los Derechos del Interno Penitenciario",
         "credito_presupuestado": 19263.0,
         "credito_vigente": 20863.006636,
-        "credito_comprometido": 17862.59021997,
-        "credito_devengado": 16979.84988341,
-        "credito_pagado": 15906.77739692
+        "credito_comprometido": 18264.43280266,
+        "credito_devengado": 17021.6924661,
+        "credito_pagado": 15910.11695676
       },
       {
         "jurisdiccion_id": 1,
@@ -5290,8 +5290,8 @@
         "credito_presupuestado": 4230.321403,
         "credito_vigente": 4020.396548,
         "credito_comprometido": 2956.70927615,
-        "credito_devengado": 2022.88605908,
-        "credito_pagado": 2014.19342348
+        "credito_devengado": 2078.48249562,
+        "credito_pagado": 2077.41710562
       },
       {
         "jurisdiccion_id": 1,
@@ -5301,9 +5301,9 @@
         "programa_desc": "Apoyo al Congreso Nacional en Materia Fiscal",
         "credito_presupuestado": 1352.0,
         "credito_vigente": 1742.45,
-        "credito_comprometido": 1520.80911787,
-        "credito_devengado": 1478.47793924,
-        "credito_pagado": 1467.76173974
+        "credito_comprometido": 1545.28925774,
+        "credito_devengado": 1505.87654069,
+        "credito_pagado": 1492.24187961
       },
       {
         "jurisdiccion_id": 1,
@@ -5313,9 +5313,9 @@
         "programa_desc": "Defensa de los Derechos de las Niñas, Niños y Adolescentes",
         "credito_presupuestado": 9194.0,
         "credito_vigente": 11507.412151,
-        "credito_comprometido": 9453.3213002,
-        "credito_devengado": 9453.3213002,
-        "credito_pagado": 9150.88661489
+        "credito_comprometido": 9464.41997491,
+        "credito_devengado": 9464.2113002,
+        "credito_pagado": 9151.68471741
       },
       {
         "jurisdiccion_id": 1,
@@ -5325,9 +5325,9 @@
         "programa_desc": "Sistema Nacional de Prevencion de la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes",
         "credito_presupuestado": 5465.0,
         "credito_vigente": 8402.754134,
-        "credito_comprometido": 7231.91065747,
-        "credito_devengado": 7198.93233279,
-        "credito_pagado": 6949.16938691
+        "credito_comprometido": 7236.39870931,
+        "credito_devengado": 7199.31231311,
+        "credito_pagado": 6949.1819939
       },
       {
         "jurisdiccion_id": 5,
@@ -5493,9 +5493,9 @@
         "programa_desc": "Ejercicio de la Accion Publica y Defensa de la Legalidad",
         "credito_presupuestado": 539546.299994,
         "credito_vigente": 712251.887915,
-        "credito_comprometido": 618322.2438446,
-        "credito_devengado": 616548.2288506,
-        "credito_pagado": 596380.88090136
+        "credito_comprometido": 618442.67471464,
+        "credito_devengado": 616612.92364929,
+        "credito_pagado": 596493.79036809
       },
       {
         "jurisdiccion_id": 10,
@@ -5505,9 +5505,9 @@
         "programa_desc": "Representacion, Defensa y Curatela Publica Oficial",
         "credito_presupuestado": 295846.0,
         "credito_vigente": 389523.012043,
-        "credito_comprometido": 334677.65222752,
-        "credito_devengado": 334146.62127402,
-        "credito_pagado": 324357.9710881
+        "credito_comprometido": 350407.64547516,
+        "credito_devengado": 345754.22149327,
+        "credito_pagado": 324389.77900234
       },
       {
         "jurisdiccion_id": 20,
@@ -5517,9 +5517,9 @@
         "programa_desc": "Control Interno del Poder Ejecutivo Nacional",
         "credito_presupuestado": 25213.0,
         "credito_vigente": 31643.68,
-        "credito_comprometido": 25002.41136531,
-        "credito_devengado": 24753.98636592,
-        "credito_pagado": 24587.12770781
+        "credito_comprometido": 25268.39513688,
+        "credito_devengado": 24759.99262115,
+        "credito_pagado": 24610.0661584
       },
       {
         "jurisdiccion_id": 20,
@@ -5529,9 +5529,9 @@
         "programa_desc": "Regulacion y Fiscalizacion de las Actividades Nucleares",
         "credito_presupuestado": 25816.742001,
         "credito_vigente": 27184.831625,
-        "credito_comprometido": 18899.75099799,
-        "credito_devengado": 18480.23428917,
-        "credito_pagado": 17119.27169831
+        "credito_comprometido": 18939.34023957,
+        "credito_devengado": 18539.48960388,
+        "credito_pagado": 17162.06823271
       },
       {
         "jurisdiccion_id": 20,
@@ -5541,9 +5541,9 @@
         "programa_desc": "Acciones Artisticas del Teatro Nacional Cervantes",
         "credito_presupuestado": 12395.0,
         "credito_vigente": 18105.75,
-        "credito_comprometido": 13200.90962909,
-        "credito_devengado": 13037.48060485,
-        "credito_pagado": 12621.05593622
+        "credito_comprometido": 13375.71329677,
+        "credito_devengado": 13212.28427253,
+        "credito_pagado": 12966.17398837
       },
       {
         "jurisdiccion_id": 20,
@@ -5553,9 +5553,9 @@
         "programa_desc": "Fomento, Produccion y Difusion del Teatro",
         "credito_presupuestado": 6339.58,
         "credito_vigente": 9463.083786,
-        "credito_comprometido": 6029.70811648,
-        "credito_devengado": 6020.13346427,
-        "credito_pagado": 5849.06069266
+        "credito_comprometido": 6043.57044922,
+        "credito_devengado": 6037.41933671,
+        "credito_pagado": 5991.94417927
       },
       {
         "jurisdiccion_id": 20,
@@ -5565,9 +5565,9 @@
         "programa_desc": "Conduccion del Poder Ejecutivo Nacional",
         "credito_presupuestado": 82125.31263,
         "credito_vigente": 80060.543457,
-        "credito_comprometido": 66010.55341365,
-        "credito_devengado": 63444.49730002,
-        "credito_pagado": 60527.83660082
+        "credito_comprometido": 66419.62075169,
+        "credito_devengado": 63879.68191756,
+        "credito_pagado": 60756.12490635
       },
       {
         "jurisdiccion_id": 20,
@@ -5589,9 +5589,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 19934.485252,
         "credito_vigente": 33457.377861,
-        "credito_comprometido": 28817.00187652,
-        "credito_devengado": 28412.54921203,
-        "credito_pagado": 27592.72457598
+        "credito_comprometido": 28905.07666191,
+        "credito_devengado": 28500.62399742,
+        "credito_pagado": 27609.06723178
       },
       {
         "jurisdiccion_id": 20,
@@ -5601,9 +5601,9 @@
         "programa_desc": "Promocion y Desarrollo Artistico Cultural y de las Economias Creativas",
         "credito_presupuestado": 9491.03435,
         "credito_vigente": 11297.113387,
-        "credito_comprometido": 9364.19741212,
-        "credito_devengado": 9341.27213836,
-        "credito_pagado": 9048.29939747
+        "credito_comprometido": 9453.50271212,
+        "credito_devengado": 9428.32097039,
+        "credito_pagado": 9095.11947907
       },
       {
         "jurisdiccion_id": 20,
@@ -5613,9 +5613,9 @@
         "programa_desc": "Gestion de Organismos Estables",
         "credito_presupuestado": 28287.842932,
         "credito_vigente": 35678.37927,
-        "credito_comprometido": 28504.88580136,
-        "credito_devengado": 26826.42342366,
-        "credito_pagado": 25723.88164309
+        "credito_comprometido": 28600.44215694,
+        "credito_devengado": 26921.97977924,
+        "credito_pagado": 25732.31227147
       },
       {
         "jurisdiccion_id": 20,
@@ -5625,9 +5625,9 @@
         "programa_desc": "Gestion de Museos Nacionales",
         "credito_presupuestado": 32584.33103,
         "credito_vigente": 63562.305532,
-        "credito_comprometido": 54421.7267697,
-        "credito_devengado": 52405.6068305,
-        "credito_pagado": 49298.79820819
+        "credito_comprometido": 54987.22303349,
+        "credito_devengado": 52971.10309429,
+        "credito_pagado": 49423.0237487
       },
       {
         "jurisdiccion_id": 20,
@@ -5637,9 +5637,9 @@
         "programa_desc": "Difusion y Fortalecimiento del Patrimonio Cultural",
         "credito_presupuestado": 4417.697346,
         "credito_vigente": 8434.747276,
-        "credito_comprometido": 8141.98397659,
-        "credito_devengado": 8133.64007659,
-        "credito_pagado": 7917.98598607
+        "credito_comprometido": 8143.77437757,
+        "credito_devengado": 8135.43047757,
+        "credito_pagado": 7919.77638705
       },
       {
         "jurisdiccion_id": 20,
@@ -5649,9 +5649,9 @@
         "programa_desc": "Gestion de Espacios Culturales y Proyectos Especiales",
         "credito_presupuestado": 28286.578833,
         "credito_vigente": 55238.467142,
-        "credito_comprometido": 46428.56286675,
-        "credito_devengado": 45579.29636013,
-        "credito_pagado": 37415.88671619
+        "credito_comprometido": 47080.07861905,
+        "credito_devengado": 46680.91211243,
+        "credito_pagado": 37605.19667053
       },
       {
         "jurisdiccion_id": 20,
@@ -5661,9 +5661,9 @@
         "programa_desc": "Fomento y Apoyo Economico a Bibliotecas Populares",
         "credito_presupuestado": 6528.450257,
         "credito_vigente": 13864.390249,
-        "credito_comprometido": 7166.53342428,
-        "credito_devengado": 6994.92868107,
-        "credito_pagado": 6932.77545875
+        "credito_comprometido": 7229.02478293,
+        "credito_devengado": 7057.42003972,
+        "credito_pagado": 6933.84230844
       },
       {
         "jurisdiccion_id": 20,
@@ -5673,9 +5673,9 @@
         "programa_desc": "Asistencia Legal y Tecnica",
         "credito_presupuestado": 13471.599315,
         "credito_vigente": 16165.307328,
-        "credito_comprometido": 14078.99395805,
-        "credito_devengado": 13138.93567031,
-        "credito_pagado": 12699.29334939
+        "credito_comprometido": 14087.72407551,
+        "credito_devengado": 13238.0898472,
+        "credito_pagado": 12756.9084876
       },
       {
         "jurisdiccion_id": 20,
@@ -5685,9 +5685,9 @@
         "programa_desc": "Financiamiento para el Fomento de las Artes",
         "credito_presupuestado": 4528.0,
         "credito_vigente": 5260.847633,
-        "credito_comprometido": 4145.45805469,
-        "credito_devengado": 4112.46535162,
-        "credito_pagado": 4043.9771743
+        "credito_comprometido": 4149.34049246,
+        "credito_devengado": 4116.34778939,
+        "credito_pagado": 4050.62666156
       },
       {
         "jurisdiccion_id": 25,
@@ -5697,9 +5697,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 25206.30268,
         "credito_vigente": 30040.8889,
-        "credito_comprometido": 23472.39706228,
-        "credito_devengado": 23368.30717874,
-        "credito_pagado": 23254.94806279
+        "credito_comprometido": 23508.16088989,
+        "credito_devengado": 23404.07100635,
+        "credito_pagado": 23297.94876378
       },
       {
         "jurisdiccion_id": 25,
@@ -5709,9 +5709,9 @@
         "programa_desc": "Formacion de Recursos Humanos",
         "credito_presupuestado": 567035.613846,
         "credito_vigente": 657498.565992,
-        "credito_comprometido": 573618.93016152,
-        "credito_devengado": 573577.40438831,
-        "credito_pagado": 573130.26728526
+        "credito_comprometido": 574129.5335951201,
+        "credito_devengado": 574088.00782191,
+        "credito_pagado": 573640.8707188601
       },
       {
         "jurisdiccion_id": 25,
@@ -5721,9 +5721,9 @@
         "programa_desc": "Promocion, Investigacion, Financiamiento, Innovacion y Divulgacion en Ciencia y Tecnica",
         "credito_presupuestado": 43758.867867,
         "credito_vigente": 52205.595677,
-        "credito_comprometido": 45147.04707945,
-        "credito_devengado": 44741.17415651,
-        "credito_pagado": 41854.49530183
+        "credito_comprometido": 45260.79239794,
+        "credito_devengado": 45056.124319,
+        "credito_pagado": 43389.99222614
       },
       {
         "jurisdiccion_id": 25,
@@ -5733,9 +5733,9 @@
         "programa_desc": "Desarrollo de Politicas de Vinculacion Tecnologica y Social",
         "credito_presupuestado": 2199.648203,
         "credito_vigente": 2899.648203,
-        "credito_comprometido": 2857.40427798,
-        "credito_devengado": 2857.37877706,
-        "credito_pagado": 2857.37877706
+        "credito_comprometido": 2859.70014776,
+        "credito_devengado": 2859.67464684,
+        "credito_pagado": 2859.67464684
       },
       {
         "jurisdiccion_id": 25,
@@ -5757,7 +5757,7 @@
         "programa_desc": "Generacion de Ciclos de Informacion Espacial Completos",
         "credito_presupuestado": 26947.634933,
         "credito_vigente": 174014.594435,
-        "credito_comprometido": 77432.18289262,
+        "credito_comprometido": 77554.29490372,
         "credito_devengado": 76612.11760063,
         "credito_pagado": 53936.3979443
       },
@@ -5781,9 +5781,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 16725.182136,
         "credito_vigente": 20286.902183,
-        "credito_comprometido": 17348.6875895,
-        "credito_devengado": 16324.12359758,
-        "credito_pagado": 16302.60003633
+        "credito_comprometido": 17458.92742621,
+        "credito_devengado": 16972.52033901,
+        "credito_pagado": 16963.81822941
       },
       {
         "jurisdiccion_id": 25,
@@ -5793,9 +5793,9 @@
         "programa_desc": "Conservacion y Administracion de Areas Naturales Protegidas",
         "credito_presupuestado": 71022.568344,
         "credito_vigente": 68473.527459,
-        "credito_comprometido": 60030.55390898,
-        "credito_devengado": 53920.78687793,
-        "credito_pagado": 53519.44092619
+        "credito_comprometido": 60234.4796515,
+        "credito_devengado": 54059.39605246,
+        "credito_pagado": 54021.53867553
       },
       {
         "jurisdiccion_id": 25,
@@ -5805,9 +5805,9 @@
         "programa_desc": "Formacion y Capacitacion",
         "credito_presupuestado": 3917.619864,
         "credito_vigente": 3671.375135,
-        "credito_comprometido": 3563.29122171,
-        "credito_devengado": 3089.75013303,
-        "credito_pagado": 3086.91791188
+        "credito_comprometido": 3566.84100411,
+        "credito_devengado": 3099.99491543,
+        "credito_pagado": 3095.33991543
       },
       {
         "jurisdiccion_id": 25,
@@ -5817,9 +5817,9 @@
         "programa_desc": "Infraestructura en Areas Naturales Protegidas",
         "credito_presupuestado": 4274.31442,
         "credito_vigente": 2814.947776,
-        "credito_comprometido": 2636.49533663,
-        "credito_devengado": 2515.50925064,
-        "credito_pagado": 2515.50925064
+        "credito_comprometido": 2637.17679893,
+        "credito_devengado": 2516.19071294,
+        "credito_pagado": 2516.19071294
       },
       {
         "jurisdiccion_id": 25,
@@ -5829,7 +5829,7 @@
         "programa_desc": "Sistema de Areas Marinas Protegidas",
         "credito_presupuestado": 846.749806,
         "credito_vigente": 780.77456,
-        "credito_comprometido": 773.17146435,
+        "credito_comprometido": 774.86426435,
         "credito_devengado": 711.15980937,
         "credito_pagado": 711.15980937
       },
@@ -5841,9 +5841,9 @@
         "programa_desc": "Planificacion, Formulacion y Ejecucion de Politicas de Conservacion en Areas Naturales Protegidas",
         "credito_presupuestado": 8492.706668,
         "credito_vigente": 8001.5313,
-        "credito_comprometido": 7812.77664081,
-        "credito_devengado": 6907.88528193,
-        "credito_pagado": 6906.46342302
+        "credito_comprometido": 7922.46449257,
+        "credito_devengado": 7039.9014459,
+        "credito_pagado": 7039.9014459
       },
       {
         "jurisdiccion_id": 25,
@@ -5865,9 +5865,9 @@
         "programa_desc": "Promocion del Turismo Receptivo Internacional",
         "credito_presupuestado": 13851.0,
         "credito_vigente": 13778.4,
-        "credito_comprometido": 11489.3299005,
+        "credito_comprometido": 11788.5669405,
         "credito_devengado": 9801.92483048,
-        "credito_pagado": 9271.66220245
+        "credito_pagado": 9583.65099933
       },
       {
         "jurisdiccion_id": 25,
@@ -5877,8 +5877,8 @@
         "programa_desc": "Acciones del Banco Nacional de Datos Geneticos",
         "credito_presupuestado": 2469.666946,
         "credito_vigente": 3656.115692,
-        "credito_comprometido": 3225.45953982,
-        "credito_devengado": 3150.41778941,
+        "credito_comprometido": 3226.77389251,
+        "credito_devengado": 3161.57269018,
         "credito_pagado": 2967.76207056
       },
       {
@@ -5890,8 +5890,8 @@
         "credito_presupuestado": 0.0,
         "credito_vigente": 1080.0,
         "credito_comprometido": 371.0938931,
-        "credito_devengado": 274.53467564,
-        "credito_pagado": 274.53467564
+        "credito_devengado": 314.79371814,
+        "credito_pagado": 311.28889314
       },
       {
         "jurisdiccion_id": 25,
@@ -5901,9 +5901,9 @@
         "programa_desc": "Promocion  y  Financiamiento  de  Actividades  de  Ciencia, Tecnologia e Innovacion",
         "credito_presupuestado": 29289.0,
         "credito_vigente": 29843.152635,
-        "credito_comprometido": 13329.85499792,
-        "credito_devengado": 12671.63494901,
-        "credito_pagado": 12536.13480818
+        "credito_comprometido": 13304.09017706,
+        "credito_devengado": 12889.51265759,
+        "credito_pagado": 12754.23251676
       },
       {
         "jurisdiccion_id": 25,
@@ -5913,9 +5913,9 @@
         "programa_desc": "Administracion de Bienes del Estado",
         "credito_presupuestado": 16017.62032,
         "credito_vigente": 22870.36883,
-        "credito_comprometido": 19330.39421466,
-        "credito_devengado": 19025.25798149,
-        "credito_pagado": 18155.13995715
+        "credito_comprometido": 19390.57233648,
+        "credito_devengado": 19175.85610331,
+        "credito_pagado": 18157.19371945
       },
       {
         "jurisdiccion_id": 25,
@@ -5925,9 +5925,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 31713.071915,
         "credito_vigente": 34133.22644,
-        "credito_comprometido": 29563.87271041,
-        "credito_devengado": 27907.26492204,
-        "credito_pagado": 25903.84750027
+        "credito_comprometido": 29565.29790538,
+        "credito_devengado": 27908.69011701,
+        "credito_pagado": 26204.25688867
       },
       {
         "jurisdiccion_id": 25,
@@ -5937,9 +5937,9 @@
         "programa_desc": "Control y Fiscalizacion de Servicios de Tecnologias de la Informacion y las Comunicaciones",
         "credito_presupuestado": 15349.119184,
         "credito_vigente": 13317.669912,
-        "credito_comprometido": 11553.22371449,
-        "credito_devengado": 11071.66362238,
-        "credito_pagado": 10985.32500983
+        "credito_comprometido": 11553.47330471,
+        "credito_devengado": 11071.9132126,
+        "credito_pagado": 11068.93972846
       },
       {
         "jurisdiccion_id": 25,
@@ -5949,9 +5949,9 @@
         "programa_desc": "Atencion de Usuarios",
         "credito_presupuestado": 4876.644786,
         "credito_vigente": 5558.493624,
-        "credito_comprometido": 4828.57773707,
-        "credito_devengado": 4612.46047368,
-        "credito_pagado": 4588.55279117
+        "credito_comprometido": 4836.30248207,
+        "credito_devengado": 4620.18521868,
+        "credito_pagado": 4620.18521868
       },
       {
         "jurisdiccion_id": 25,
@@ -5963,7 +5963,7 @@
         "credito_vigente": 8225.728012,
         "credito_comprometido": 7465.65814595,
         "credito_devengado": 7107.64299345,
-        "credito_pagado": 7068.33667286
+        "credito_pagado": 7107.64299345
       },
       {
         "jurisdiccion_id": 25,
@@ -5975,7 +5975,7 @@
         "credito_vigente": 1693.444468,
         "credito_comprometido": 1683.9775076,
         "credito_devengado": 1629.41539657,
-        "credito_pagado": 1623.04762782
+        "credito_pagado": 1629.41539657
       },
       {
         "jurisdiccion_id": 25,
@@ -5985,9 +5985,9 @@
         "programa_desc": "Control y Fiscalizacion de los Servicios de Comunicacion Audiovisual",
         "credito_presupuestado": 8503.372784,
         "credito_vigente": 9384.372784,
-        "credito_comprometido": 9021.92730273,
-        "credito_devengado": 7309.69081686,
-        "credito_pagado": 7267.57155538
+        "credito_comprometido": 9022.28156073,
+        "credito_devengado": 7310.04507486,
+        "credito_pagado": 7310.04507486
       },
       {
         "jurisdiccion_id": 25,
@@ -5997,9 +5997,9 @@
         "programa_desc": "Enseñanza, Capacitacion y Habilitacion",
         "credito_presupuestado": 3873.806296,
         "credito_vigente": 4237.042666,
-        "credito_comprometido": 3038.80249329,
-        "credito_devengado": 3024.70934316,
-        "credito_pagado": 3012.03656229
+        "credito_comprometido": 3039.15675129,
+        "credito_devengado": 3025.06360116,
+        "credito_pagado": 3025.06360116
       },
       {
         "jurisdiccion_id": 25,
@@ -6011,7 +6011,7 @@
         "credito_vigente": 9100.962094,
         "credito_comprometido": 2168.86173895,
         "credito_devengado": 2168.63128209,
-        "credito_pagado": 2156.591228
+        "credito_pagado": 2168.63128209
       },
       {
         "jurisdiccion_id": 25,
@@ -6021,9 +6021,9 @@
         "programa_desc": "Acceso a la Informacion Publica y Proteccion de Datos Personales",
         "credito_presupuestado": 2478.0,
         "credito_vigente": 2946.898966,
-        "credito_comprometido": 2426.998324,
-        "credito_devengado": 2381.07107417,
-        "credito_pagado": 2321.05772985
+        "credito_comprometido": 2458.5852759,
+        "credito_devengado": 2415.16350569,
+        "credito_pagado": 2322.17505385
       },
       {
         "jurisdiccion_id": 25,
@@ -6033,9 +6033,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 50681.246718,
         "credito_vigente": 69063.853606,
-        "credito_comprometido": 50264.74547865,
-        "credito_devengado": 44695.87838288,
-        "credito_pagado": 36366.89937582
+        "credito_comprometido": 50294.79457102,
+        "credito_devengado": 44725.92747525,
+        "credito_pagado": 37205.27572061
       },
       {
         "jurisdiccion_id": 25,
@@ -6045,9 +6045,9 @@
         "programa_desc": "Gestion y Organizacion del Sistema de Contrataciones de la Administracion Publica Nacional",
         "credito_presupuestado": 2348.99405,
         "credito_vigente": 2644.99405,
-        "credito_comprometido": 2036.99473383,
-        "credito_devengado": 1918.45764078,
-        "credito_pagado": 1873.75851084
+        "credito_comprometido": 2037.24077967,
+        "credito_devengado": 1918.70368662,
+        "credito_pagado": 1918.70368662
       },
       {
         "jurisdiccion_id": 25,
@@ -6059,7 +6059,7 @@
         "credito_vigente": 9416.712137,
         "credito_comprometido": 8302.4918537,
         "credito_devengado": 8168.24909481,
-        "credito_pagado": 7770.69555966
+        "credito_pagado": 7864.06356981
       },
       {
         "jurisdiccion_id": 25,
@@ -6069,9 +6069,9 @@
         "programa_desc": "Actividades Comunes a los Programas de Turismo y Ambiente",
         "credito_presupuestado": 11182.251343,
         "credito_vigente": 10309.067343,
-        "credito_comprometido": 6109.84000218,
-        "credito_devengado": 5745.36212516,
-        "credito_pagado": 5743.30594516
+        "credito_comprometido": 6111.24340576,
+        "credito_devengado": 5757.09341874,
+        "credito_pagado": 5755.45751874
       },
       {
         "jurisdiccion_id": 25,
@@ -6083,7 +6083,7 @@
         "credito_vigente": 3467.893802,
         "credito_comprometido": 2080.13990618,
         "credito_devengado": 2050.0061142,
-        "credito_pagado": 2047.9499342
+        "credito_pagado": 2050.0061142
       },
       {
         "jurisdiccion_id": 25,
@@ -6093,9 +6093,9 @@
         "programa_desc": "Actividades Comunes a los programas de Ambiente",
         "credito_presupuestado": 12771.073737,
         "credito_vigente": 8388.895322,
-        "credito_comprometido": 4576.42773523,
-        "credito_devengado": 4135.89552471,
-        "credito_pagado": 4045.86762947
+        "credito_comprometido": 4577.73843564,
+        "credito_devengado": 4137.20622512,
+        "credito_pagado": 4048.72046488
       },
       {
         "jurisdiccion_id": 25,
@@ -6129,8 +6129,8 @@
         "programa_desc": "Desarrollo y Promocion Turistica",
         "credito_presupuestado": 7403.195602,
         "credito_vigente": 7060.170602,
-        "credito_comprometido": 3183.86421018,
-        "credito_devengado": 2867.45624015,
+        "credito_comprometido": 3223.86421018,
+        "credito_devengado": 2907.45624015,
         "credito_pagado": 2867.45624015
       },
       {
@@ -6143,7 +6143,7 @@
         "credito_vigente": 22813.478594,
         "credito_comprometido": 7074.63860864,
         "credito_devengado": 7035.89812126,
-        "credito_pagado": 5785.73990198
+        "credito_pagado": 5810.39555636
       },
       {
         "jurisdiccion_id": 25,
@@ -6155,7 +6155,7 @@
         "credito_vigente": 1982.496759,
         "credito_comprometido": 1139.71314918,
         "credito_devengado": 1110.61100555,
-        "credito_pagado": 1099.63408862
+        "credito_pagado": 1110.61100555
       },
       {
         "jurisdiccion_id": 25,
@@ -6178,8 +6178,8 @@
         "credito_presupuestado": 11799.378474,
         "credito_vigente": 13523.4085,
         "credito_comprometido": 4236.15519277,
-        "credito_devengado": 4083.93873997,
-        "credito_pagado": 3998.55338244
+        "credito_devengado": 4203.95541397,
+        "credito_pagado": 4118.57005644
       },
       {
         "jurisdiccion_id": 25,
@@ -6189,7 +6189,7 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 31510.045505,
         "credito_vigente": 34790.581815,
-        "credito_comprometido": 29138.30343174,
+        "credito_comprometido": 29259.34160874,
         "credito_devengado": 28582.62261234,
         "credito_pagado": 27373.77969733
       },
@@ -6213,8 +6213,8 @@
         "programa_desc": "Innovacion Administrativa",
         "credito_presupuestado": 22665.360187,
         "credito_vigente": 27622.105323,
-        "credito_comprometido": 14593.40334302,
-        "credito_devengado": 13866.42080865,
+        "credito_comprometido": 14610.70214757,
+        "credito_devengado": 13868.32380324,
         "credito_pagado": 12137.28261145
       },
       {
@@ -6225,8 +6225,8 @@
         "programa_desc": "Fortalecimiento de las Tecnologias de la Informacion y  las Comunicaciones",
         "credito_presupuestado": 49065.952177,
         "credito_vigente": 76875.633508,
-        "credito_comprometido": 56039.05606622,
-        "credito_devengado": 54862.80632658,
+        "credito_comprometido": 56087.43312422,
+        "credito_devengado": 54863.91666378,
         "credito_pagado": 23291.5741792
       },
       {
@@ -6237,8 +6237,8 @@
         "programa_desc": "Formulacion y Ejecucion de Politica en Ciencia y Tecnica",
         "credito_presupuestado": 31989.097616,
         "credito_vigente": 19900.449416,
-        "credito_comprometido": 15759.44891863,
-        "credito_devengado": 15394.37382569,
+        "credito_comprometido": 16411.09171475,
+        "credito_devengado": 15482.85382569,
         "credito_pagado": 13842.68324679
       },
       {
@@ -6261,9 +6261,9 @@
         "programa_desc": "Acciones de Comunicacion y Difusion de Actos de Gobierno",
         "credito_presupuestado": 30715.719755,
         "credito_vigente": 14544.890376,
-        "credito_comprometido": 8879.33761292,
+        "credito_comprometido": 8883.44997292,
         "credito_devengado": 8369.71698258,
-        "credito_pagado": 8092.24554594
+        "credito_pagado": 8292.3571894
       },
       {
         "jurisdiccion_id": 30,
@@ -6273,9 +6273,9 @@
         "programa_desc": "Identificacion, Registro y Clasificacion del Potencial Humano Nacional",
         "credito_presupuestado": 179075.0706,
         "credito_vigente": 299970.687753,
-        "credito_comprometido": 227219.12605011,
-        "credito_devengado": 218547.11622581,
-        "credito_pagado": 210800.55686352
+        "credito_comprometido": 231145.22149618,
+        "credito_devengado": 222472.9911872,
+        "credito_pagado": 218803.90835067
       },
       {
         "jurisdiccion_id": 30,
@@ -6285,9 +6285,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 20230.122913,
         "credito_vigente": 33008.752491,
-        "credito_comprometido": 26868.2478861,
-        "credito_devengado": 25950.12588951,
-        "credito_pagado": 24471.83011325
+        "credito_comprometido": 26938.3366881,
+        "credito_devengado": 26408.28774263,
+        "credito_pagado": 24967.81719542
       },
       {
         "jurisdiccion_id": 30,
@@ -6299,7 +6299,7 @@
         "credito_vigente": 432.500701,
         "credito_comprometido": 406.79535898,
         "credito_devengado": 397.94350408,
-        "credito_pagado": 395.83967802
+        "credito_pagado": 397.94350408
       },
       {
         "jurisdiccion_id": 30,
@@ -6311,7 +6311,7 @@
         "credito_vigente": 5076.989963,
         "credito_comprometido": 3447.16453961,
         "credito_devengado": 3382.5116904,
-        "credito_pagado": 3294.44253546
+        "credito_pagado": 3381.69723096
       },
       {
         "jurisdiccion_id": 30,
@@ -6323,7 +6323,7 @@
         "credito_vigente": 1616.278906,
         "credito_comprometido": 1404.34412281,
         "credito_devengado": 1390.6365983,
-        "credito_pagado": 1347.10357966
+        "credito_pagado": 1389.0944633
       },
       {
         "jurisdiccion_id": 30,
@@ -6333,9 +6333,9 @@
         "programa_desc": "Relaciones con las Provincias y Desarrollo Regional",
         "credito_presupuestado": 578451.3546849999,
         "credito_vigente": 257759.999543,
-        "credito_comprometido": 219777.1234506,
-        "credito_devengado": 219765.5574381,
-        "credito_pagado": 206364.66221596
+        "credito_comprometido": 219805.82033525,
+        "credito_devengado": 219794.25432275,
+        "credito_pagado": 206431.4719048
       },
       {
         "jurisdiccion_id": 30,
@@ -6345,9 +6345,9 @@
         "programa_desc": "Iniciativas Complementarias de Interior",
         "credito_presupuestado": 7576.411698,
         "credito_vigente": 14820.416473,
-        "credito_comprometido": 10492.75746246,
-        "credito_devengado": 10422.51521787,
-        "credito_pagado": 10213.33044946
+        "credito_comprometido": 10743.90845593,
+        "credito_devengado": 10673.66621134,
+        "credito_pagado": 10489.34272883
       },
       {
         "jurisdiccion_id": 30,
@@ -6357,9 +6357,9 @@
         "programa_desc": "Deporte Comunitario, Infraestructura Deportiva y Predios Deportivos Nacionales",
         "credito_presupuestado": 22288.90645,
         "credito_vigente": 22833.820429,
-        "credito_comprometido": 16658.78657631,
-        "credito_devengado": 16458.78657631,
-        "credito_pagado": 15675.58082117
+        "credito_comprometido": 16659.98657631,
+        "credito_devengado": 16459.98657631,
+        "credito_pagado": 15808.77746628
       },
       {
         "jurisdiccion_id": 30,
@@ -6371,7 +6371,7 @@
         "credito_vigente": 17413.089497,
         "credito_comprometido": 12052.98138918,
         "credito_devengado": 12046.06401118,
-        "credito_pagado": 11896.96696492
+        "credito_pagado": 11916.27436118
       },
       {
         "jurisdiccion_id": 30,
@@ -6395,7 +6395,7 @@
         "credito_vigente": 5180.511845,
         "credito_comprometido": 4538.55458349,
         "credito_devengado": 4538.55458349,
-        "credito_pagado": 4367.33119509
+        "credito_pagado": 4510.02006549
       },
       {
         "jurisdiccion_id": 35,
@@ -6405,9 +6405,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 87854.331617,
         "credito_vigente": 82617.956944,
-        "credito_comprometido": 70542.72954284,
-        "credito_devengado": 65884.22094659,
-        "credito_pagado": 63154.17435557
+        "credito_comprometido": 70860.99672366,
+        "credito_devengado": 66203.41751491,
+        "credito_pagado": 63686.82022045
       },
       {
         "jurisdiccion_id": 35,
@@ -6417,9 +6417,9 @@
         "programa_desc": "Actividades Comunes a los Programas 16, 19  y 23",
         "credito_presupuestado": 349221.336741,
         "credito_vigente": 392862.593717,
-        "credito_comprometido": 340250.7968476,
+        "credito_comprometido": 340487.6592186,
         "credito_devengado": 334787.94297581,
-        "credito_pagado": 331181.79260118
+        "credito_pagado": 331205.49522228
       },
       {
         "jurisdiccion_id": 35,
@@ -6479,7 +6479,7 @@
         "credito_vigente": 9453.065409,
         "credito_comprometido": 6783.64199443,
         "credito_devengado": 5948.54010053,
-        "credito_pagado": 5769.18378586
+        "credito_pagado": 5775.5657616
       },
       {
         "jurisdiccion_id": 35,
@@ -6515,7 +6515,7 @@
         "credito_vigente": 153134.139855,
         "credito_comprometido": 151193.07166551,
         "credito_devengado": 151193.07166551,
-        "credito_pagado": 116178.4278356
+        "credito_pagado": 117266.55761421
       },
       {
         "jurisdiccion_id": 40,
@@ -6525,9 +6525,9 @@
         "programa_desc": "Promocion Internacional de los Derechos Humanos",
         "credito_presupuestado": 1477.0,
         "credito_vigente": 3702.326988,
-        "credito_comprometido": 3326.5674842,
-        "credito_devengado": 2841.87348111,
-        "credito_pagado": 2841.87348111
+        "credito_comprometido": 3328.2737657,
+        "credito_devengado": 2923.79353342,
+        "credito_pagado": 2923.79353342
       },
       {
         "jurisdiccion_id": 40,
@@ -6536,10 +6536,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 54607.194148,
-        "credito_vigente": 49404.905946,
-        "credito_comprometido": 41021.90827277,
-        "credito_devengado": 37946.19191315,
-        "credito_pagado": 37946.19191315
+        "credito_vigente": 49274.905946,
+        "credito_comprometido": 41070.18019475,
+        "credito_devengado": 37983.87450813,
+        "credito_pagado": 37983.87450813
       },
       {
         "jurisdiccion_id": 40,
@@ -6548,10 +6548,10 @@
         "programa_id": 2,
         "programa_desc": "Actividades Comunes a los Programas de la Secretaria de Justicia",
         "credito_presupuestado": 2812.751508,
-        "credito_vigente": 2850.059829,
+        "credito_vigente": 2980.059829,
         "credito_comprometido": 2713.03814415,
-        "credito_devengado": 2258.53928315,
-        "credito_pagado": 2258.53928315
+        "credito_devengado": 2665.35665019,
+        "credito_pagado": 2665.35665019
       },
       {
         "jurisdiccion_id": 40,
@@ -6561,9 +6561,9 @@
         "programa_desc": "Actividades Comunes a los Programas 26 y 43",
         "credito_presupuestado": 500.0,
         "credito_vigente": 9382.394734,
-        "credito_comprometido": 8308.3021836,
-        "credito_devengado": 8224.88185585,
-        "credito_pagado": 8224.88185585
+        "credito_comprometido": 8308.35890819,
+        "credito_devengado": 8252.60235019,
+        "credito_pagado": 8252.60235019
       },
       {
         "jurisdiccion_id": 40,
@@ -6573,9 +6573,9 @@
         "programa_desc": "Regulacion y Control Registral",
         "credito_presupuestado": 42229.325456,
         "credito_vigente": 138158.092733,
-        "credito_comprometido": 115431.29018138,
-        "credito_devengado": 80753.43869733,
-        "credito_pagado": 77630.62619973
+        "credito_comprometido": 116534.76718538,
+        "credito_devengado": 104827.41247369,
+        "credito_pagado": 78925.06553809
       },
       {
         "jurisdiccion_id": 40,
@@ -6597,9 +6597,9 @@
         "programa_desc": "Promocion y Defensa de los Derechos Humanos",
         "credito_presupuestado": 27142.009514,
         "credito_vigente": 25739.126092,
-        "credito_comprometido": 19958.52920407,
-        "credito_devengado": 18920.61640729,
-        "credito_pagado": 18920.61640729
+        "credito_comprometido": 20053.90511449,
+        "credito_devengado": 20019.70416677,
+        "credito_pagado": 20019.70416677
       },
       {
         "jurisdiccion_id": 40,
@@ -6609,9 +6609,9 @@
         "programa_desc": "Controles Anticorrupcion",
         "credito_presupuestado": 3016.484434,
         "credito_vigente": 3144.217598,
-        "credito_comprometido": 3006.19271073,
-        "credito_devengado": 2911.06999799,
-        "credito_pagado": 2911.06999799
+        "credito_comprometido": 3006.46676073,
+        "credito_devengado": 2911.34404799,
+        "credito_pagado": 2911.34404799
       },
       {
         "jurisdiccion_id": 40,
@@ -6621,9 +6621,9 @@
         "programa_desc": "Afianzamiento de la Justicia",
         "credito_presupuestado": 52298.402815,
         "credito_vigente": 53878.761495,
-        "credito_comprometido": 44420.53078114,
-        "credito_devengado": 43337.6512993,
-        "credito_pagado": 43337.6512993
+        "credito_comprometido": 44424.47900014,
+        "credito_devengado": 43337.8983943,
+        "credito_pagado": 43337.8983943
       },
       {
         "jurisdiccion_id": 40,
@@ -6633,9 +6633,9 @@
         "programa_desc": "Politica Criminal",
         "credito_presupuestado": 8404.127819,
         "credito_vigente": 7749.489658,
-        "credito_comprometido": 6041.79962282,
-        "credito_devengado": 6026.40326317,
-        "credito_pagado": 6026.40326317
+        "credito_comprometido": 6044.14682282,
+        "credito_devengado": 6028.75046317,
+        "credito_pagado": 6028.75046317
       },
       {
         "jurisdiccion_id": 40,
@@ -6657,9 +6657,9 @@
         "programa_desc": "Defensa y Representacion Juridica del Estado",
         "credito_presupuestado": 8785.0,
         "credito_vigente": 16988.356283,
-        "credito_comprometido": 9860.42232896,
-        "credito_devengado": 9444.00315497,
-        "credito_pagado": 9416.78123399
+        "credito_comprometido": 11361.15466356,
+        "credito_devengado": 10179.52543041,
+        "credito_pagado": 9422.75315497
       },
       {
         "jurisdiccion_id": 40,
@@ -6669,9 +6669,9 @@
         "programa_desc": "Prevencion del Lavado de Activos",
         "credito_presupuestado": 14505.0,
         "credito_vigente": 17814.394067,
-        "credito_comprometido": 14486.82498803,
-        "credito_devengado": 11541.03106462,
-        "credito_pagado": 11541.03106462
+        "credito_comprometido": 14508.42668987,
+        "credito_devengado": 12498.46319735,
+        "credito_pagado": 12498.46319735
       },
       {
         "jurisdiccion_id": 41,
@@ -6681,9 +6681,9 @@
         "programa_desc": "Control de Ingresos y Egresos, Admision y Permanencia de Personas dentro del Territorio Nacional",
         "credito_presupuestado": 181140.2222,
         "credito_vigente": 217220.132613,
-        "credito_comprometido": 182786.88237851,
-        "credito_devengado": 177329.66724577,
-        "credito_pagado": 169055.26570706
+        "credito_comprometido": 182914.71949207,
+        "credito_devengado": 178364.04299533,
+        "credito_pagado": 174397.15167663
       },
       {
         "jurisdiccion_id": 41,
@@ -6694,8 +6694,8 @@
         "credito_presupuestado": 13041.64172,
         "credito_vigente": 15936.006378,
         "credito_comprometido": 12653.4864807,
-        "credito_devengado": 12513.18358361,
-        "credito_pagado": 12292.11073675
+        "credito_devengado": 12513.98049261,
+        "credito_pagado": 12344.66419675
       },
       {
         "jurisdiccion_id": 41,
@@ -6705,9 +6705,9 @@
         "programa_desc": "Administracion de Beneficios Previsionales Policia Federal, Policia de Seguridad Aeroportuaria y otros",
         "credito_presupuestado": 1598643.035632,
         "credito_vigente": 1927238.100789,
-        "credito_comprometido": 1655381.71493219,
-        "credito_devengado": 1655381.71493219,
-        "credito_pagado": 1619431.9538275502
+        "credito_comprometido": 1655708.34118653,
+        "credito_devengado": 1655708.34118653,
+        "credito_pagado": 1620549.45536776
       },
       {
         "jurisdiccion_id": 41,
@@ -6717,9 +6717,9 @@
         "programa_desc": "Administracion de Beneficios Previsionales Gendarmeria Nacional",
         "credito_presupuestado": 564932.017903,
         "credito_vigente": 695829.199871,
-        "credito_comprometido": 594969.895291,
-        "credito_devengado": 594969.895291,
-        "credito_pagado": 576798.95411669
+        "credito_comprometido": 595040.39584129,
+        "credito_devengado": 595040.39584129,
+        "credito_pagado": 577208.75489556
       },
       {
         "jurisdiccion_id": 41,
@@ -6729,9 +6729,9 @@
         "programa_desc": "Administracion de Beneficios Previsionales Prefectura Naval Argentina",
         "credito_presupuestado": 445938.828169,
         "credito_vigente": 528735.867264,
-        "credito_comprometido": 443580.12053073,
-        "credito_devengado": 443580.12053073,
-        "credito_pagado": 431375.18584081
+        "credito_comprometido": 443706.38622339,
+        "credito_devengado": 443706.38622339,
+        "credito_pagado": 431605.41229124
       },
       {
         "jurisdiccion_id": 41,
@@ -6741,9 +6741,9 @@
         "programa_desc": "Administracion de Beneficios Previsionales Servicio Penitenciario Federal",
         "credito_presupuestado": 420540.567014,
         "credito_vigente": 538443.954675,
-        "credito_comprometido": 457705.06034726,
-        "credito_devengado": 457705.06034726,
-        "credito_pagado": 446585.42743284
+        "credito_comprometido": 457714.20671263,
+        "credito_devengado": 457714.20671263,
+        "credito_pagado": 447147.9063746301
       },
       {
         "jurisdiccion_id": 41,
@@ -6753,8 +6753,8 @@
         "programa_desc": "Administracion de Beneficios Previsionales Parques Nacionales",
         "credito_presupuestado": 7414.096925,
         "credito_vigente": 9009.046521,
-        "credito_comprometido": 7596.18945524,
-        "credito_devengado": 7596.18945524,
+        "credito_comprometido": 7597.99703543,
+        "credito_devengado": 7597.99703543,
         "credito_pagado": 7482.09227672
       },
       {
@@ -6764,10 +6764,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 166996.225565,
-        "credito_vigente": 197826.568465,
-        "credito_comprometido": 174855.78732716,
-        "credito_devengado": 171313.57806375,
-        "credito_pagado": 169880.96420101
+        "credito_vigente": 198526.568465,
+        "credito_comprometido": 174855.34994262,
+        "credito_devengado": 171337.66867721,
+        "credito_pagado": 170507.19145679
       },
       {
         "jurisdiccion_id": 41,
@@ -6778,7 +6778,7 @@
         "credito_presupuestado": 60928.29561,
         "credito_vigente": 74399.29561,
         "credito_comprometido": 64582.59725644,
-        "credito_devengado": 63025.30190084,
+        "credito_devengado": 63058.63520084,
         "credito_pagado": 62984.76860084
       },
       {
@@ -6800,10 +6800,10 @@
         "programa_id": 28,
         "programa_desc": "Seguridad Federal",
         "credito_presupuestado": 644965.105428,
-        "credito_vigente": 735839.82506,
-        "credito_comprometido": 665494.99524776,
-        "credito_devengado": 635375.25768256,
-        "credito_pagado": 633591.08734437
+        "credito_vigente": 737339.82506,
+        "credito_comprometido": 666335.9200640001,
+        "credito_devengado": 637664.84004501,
+        "credito_pagado": 634319.82380168
       },
       {
         "jurisdiccion_id": 41,
@@ -6814,7 +6814,7 @@
         "credito_presupuestado": 49198.379441,
         "credito_vigente": 52566.779315,
         "credito_comprometido": 48021.17536823,
-        "credito_devengado": 45886.22573669,
+        "credito_devengado": 45891.47573669,
         "credito_pagado": 45548.32868299
       },
       {
@@ -6824,9 +6824,9 @@
         "programa_id": 31,
         "programa_desc": "Servicios de Informatica y Comunicaciones",
         "credito_presupuestado": 36481.900121,
-        "credito_vigente": 41794.61906,
+        "credito_vigente": 42194.61906,
         "credito_comprometido": 38022.20374946,
-        "credito_devengado": 36609.65185596,
+        "credito_devengado": 36609.70867528,
         "credito_pagado": 36609.65185596
       },
       {
@@ -6837,9 +6837,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 86849.476078,
         "credito_vigente": 131334.946887,
-        "credito_comprometido": 107086.3522099,
-        "credito_devengado": 107067.7390979,
-        "credito_pagado": 105595.28241171
+        "credito_comprometido": 107760.65485046,
+        "credito_devengado": 107742.04173746,
+        "credito_pagado": 105854.57813509
       },
       {
         "jurisdiccion_id": 41,
@@ -6849,9 +6849,9 @@
         "programa_desc": "Seguridad y Rehabilitacion del Interno",
         "credito_presupuestado": 428956.675625,
         "credito_vigente": 477418.616137,
-        "credito_comprometido": 422429.91231859,
-        "credito_devengado": 414403.44883452,
-        "credito_pagado": 410651.10769003
+        "credito_comprometido": 423411.90127892,
+        "credito_devengado": 416751.52003847,
+        "credito_pagado": 410817.29219583
       },
       {
         "jurisdiccion_id": 41,
@@ -6861,7 +6861,7 @@
         "programa_desc": "Formacion y Capacitacion",
         "credito_presupuestado": 22587.886643,
         "credito_vigente": 19657.458425,
-        "credito_comprometido": 16299.50785091,
+        "credito_comprometido": 16457.78186552,
         "credito_devengado": 16193.60312211,
         "credito_pagado": 16073.63526874
       },
@@ -6873,9 +6873,9 @@
         "programa_desc": "Cooperacion Tecnica y Financiera para la Laborterapia de Internos",
         "credito_presupuestado": 29299.258704,
         "credito_vigente": 23134.734777,
-        "credito_comprometido": 17854.37852225,
-        "credito_devengado": 16874.62351786,
-        "credito_pagado": 16585.3092269
+        "credito_comprometido": 18035.70770225,
+        "credito_devengado": 16890.76032686,
+        "credito_pagado": 16775.49150054
       },
       {
         "jurisdiccion_id": 41,
@@ -6884,10 +6884,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 69412.164727,
-        "credito_vigente": 88141.327784,
-        "credito_comprometido": 71676.89076173,
-        "credito_devengado": 67290.71253186,
-        "credito_pagado": 64764.58427179
+        "credito_vigente": 86620.288784,
+        "credito_comprometido": 71956.1972414,
+        "credito_devengado": 67960.84146229,
+        "credito_pagado": 64767.66854179
       },
       {
         "jurisdiccion_id": 41,
@@ -6908,10 +6908,10 @@
         "programa_id": 47,
         "programa_desc": "Politicas de Lucha contra el Narcotrafico y la Criminalidad Organizada",
         "credito_presupuestado": 4276.002278,
-        "credito_vigente": 5361.27385,
+        "credito_vigente": 5371.27385,
         "credito_comprometido": 4459.31499309,
         "credito_devengado": 4405.26696609,
-        "credito_pagado": 4268.82802464
+        "credito_pagado": 4271.39824964
       },
       {
         "jurisdiccion_id": 41,
@@ -6920,9 +6920,9 @@
         "programa_id": 49,
         "programa_desc": "Coordinacion Institucional del Ministerio de Seguridad y Fuerzas Policiales y de Seguridad",
         "credito_presupuestado": 106963.28121,
-        "credito_vigente": 74433.566216,
-        "credito_comprometido": 68036.47645849,
-        "credito_devengado": 56204.40895055,
+        "credito_vigente": 73964.605216,
+        "credito_comprometido": 68038.68095449,
+        "credito_devengado": 58543.09719055,
         "credito_pagado": 45623.8895874
       },
       {
@@ -6933,9 +6933,9 @@
         "programa_desc": "Acciones ante Desastres y Emergencias de Origen Socio-Natural",
         "credito_presupuestado": 151675.234905,
         "credito_vigente": 295721.948735,
-        "credito_comprometido": 191662.66563901,
-        "credito_devengado": 183582.03216448,
-        "credito_pagado": 157993.71252047
+        "credito_comprometido": 197297.36443464,
+        "credito_devengado": 192884.51438059,
+        "credito_pagado": 157999.16139747
       },
       {
         "jurisdiccion_id": 41,
@@ -6946,7 +6946,7 @@
         "credito_presupuestado": 3705.12141,
         "credito_vigente": 4271.773254,
         "credito_comprometido": 3777.24206927,
-        "credito_devengado": 3714.74503517,
+        "credito_devengado": 3716.80121517,
         "credito_pagado": 3622.2736862
       },
       {
@@ -6956,9 +6956,9 @@
         "programa_id": 53,
         "programa_desc": "Asuntos Penitenciarios",
         "credito_presupuestado": 48805.381872,
-        "credito_vigente": 39359.64737,
-        "credito_comprometido": 37273.37008056,
-        "credito_devengado": 37168.65252579,
+        "credito_vigente": 37739.64737,
+        "credito_comprometido": 37328.45808106,
+        "credito_devengado": 37216.74052629,
         "credito_pagado": 37124.17189646
       },
       {
@@ -6993,8 +6993,8 @@
         "programa_desc": "Control, Fiscalizacion y Trazabilidad de Armas y Materiales Regulados",
         "credito_presupuestado": 7484.485023,
         "credito_vigente": 9150.458137,
-        "credito_comprometido": 6324.43631244,
-        "credito_devengado": 6268.75211358,
+        "credito_comprometido": 6327.94543804,
+        "credito_devengado": 6272.26123918,
         "credito_pagado": 6109.52713386
       },
       {
@@ -7004,10 +7004,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 248911.794438,
-        "credito_vigente": 312572.794527,
-        "credito_comprometido": 265983.94101021,
+        "credito_vigente": 312636.81255,
+        "credito_comprometido": 265986.37820318,
         "credito_devengado": 265366.05175535,
-        "credito_pagado": 264865.2338138
+        "credito_pagado": 265231.76825949
       },
       {
         "jurisdiccion_id": 41,
@@ -7017,9 +7017,9 @@
         "programa_desc": "Formacion y Capacitacion de la Gendarmeria Nacional Argentina",
         "credito_presupuestado": 126730.51757,
         "credito_vigente": 148913.749207,
-        "credito_comprometido": 130224.03944815,
+        "credito_comprometido": 130286.83806563,
         "credito_devengado": 130141.29733067,
-        "credito_pagado": 129399.42031417
+        "credito_pagado": 130080.2039845
       },
       {
         "jurisdiccion_id": 41,
@@ -7029,9 +7029,9 @@
         "programa_desc": "Asistencia Sanitaria de la Gendarmeria Nacional Argentina",
         "credito_presupuestado": 88063.77299,
         "credito_vigente": 105801.286505,
-        "credito_comprometido": 90846.49693326,
+        "credito_comprometido": 90847.46324512,
         "credito_devengado": 89949.35543749,
-        "credito_pagado": 89738.83695475
+        "credito_pagado": 89910.53156341
       },
       {
         "jurisdiccion_id": 41,
@@ -7041,9 +7041,9 @@
         "programa_desc": "Misiones Humanitarias y de Paz para Organismos Internacionales",
         "credito_presupuestado": 9785.567221,
         "credito_vigente": 14473.731425,
-        "credito_comprometido": 10033.57296805,
-        "credito_devengado": 9789.14492044,
-        "credito_pagado": 9770.41227559
+        "credito_comprometido": 10062.99168805,
+        "credito_devengado": 9818.56364044,
+        "credito_pagado": 9776.60458444
       },
       {
         "jurisdiccion_id": 41,
@@ -7052,10 +7052,10 @@
         "programa_id": 48,
         "programa_desc": "Seguridad en Fronteras",
         "credito_presupuestado": 414165.082607,
-        "credito_vigente": 490250.46656,
-        "credito_comprometido": 428710.6972794899,
-        "credito_devengado": 428330.2672218,
-        "credito_pagado": 427049.92229889
+        "credito_vigente": 491311.844543,
+        "credito_comprometido": 428727.15026831,
+        "credito_devengado": 428335.96605094,
+        "credito_pagado": 428213.03773854
       },
       {
         "jurisdiccion_id": 41,
@@ -7064,10 +7064,10 @@
         "programa_id": 49,
         "programa_desc": "Operaciones Complementarias de Seguridad Interior",
         "credito_presupuestado": 465428.298395,
-        "credito_vigente": 532835.406413,
-        "credito_comprometido": 466089.77747051,
+        "credito_vigente": 533210.010407,
+        "credito_comprometido": 466210.76033024,
         "credito_devengado": 465221.42901393,
-        "credito_pagado": 462499.6828825
+        "credito_pagado": 464445.47650332
       },
       {
         "jurisdiccion_id": 41,
@@ -7077,9 +7077,9 @@
         "programa_desc": "Servicio de Investigacion de Delitos Complejos y Operaciones Antidrogas",
         "credito_presupuestado": 79494.328774,
         "credito_vigente": 98283.082089,
-        "credito_comprometido": 85933.02635444,
+        "credito_comprometido": 85939.0205059,
         "credito_devengado": 85882.66096729,
-        "credito_pagado": 85586.48699793
+        "credito_pagado": 85835.29614459
       },
       {
         "jurisdiccion_id": 41,
@@ -7088,10 +7088,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 141057.859215,
-        "credito_vigente": 168303.714032,
-        "credito_comprometido": 151617.67128428,
-        "credito_devengado": 149675.77048174,
-        "credito_pagado": 148996.15410122
+        "credito_vigente": 168130.285326,
+        "credito_comprometido": 151617.99128428,
+        "credito_devengado": 149676.09048174,
+        "credito_pagado": 149669.46262348
       },
       {
         "jurisdiccion_id": 41,
@@ -7100,10 +7100,10 @@
         "programa_id": 31,
         "programa_desc": "Policia de Seguridad de la Navegacion",
         "credito_presupuestado": 496861.632885,
-        "credito_vigente": 601617.44177,
-        "credito_comprometido": 536991.95877954,
-        "credito_devengado": 517798.73905863,
-        "credito_pagado": 507777.35099429
+        "credito_vigente": 601816.062872,
+        "credito_comprometido": 538643.14709257,
+        "credito_devengado": 519514.32604844,
+        "credito_pagado": 510024.16953084
       },
       {
         "jurisdiccion_id": 41,
@@ -7115,7 +7115,7 @@
         "credito_vigente": 27846.492534,
         "credito_comprometido": 24045.06438088,
         "credito_devengado": 23104.84716614,
-        "credito_pagado": 23068.26594308
+        "credito_pagado": 23103.98680989
       },
       {
         "jurisdiccion_id": 41,
@@ -7127,7 +7127,7 @@
         "credito_vigente": 62532.037713,
         "credito_comprometido": 59301.06640837,
         "credito_devengado": 57127.06261073,
-        "credito_pagado": 56454.0888794
+        "credito_pagado": 56563.61961954
       },
       {
         "jurisdiccion_id": 41,
@@ -7136,10 +7136,10 @@
         "programa_id": 39,
         "programa_desc": "Control y Servicio Tecnico de Seguridad de la Navegacion",
         "credito_presupuestado": 7504.565311,
-        "credito_vigente": 8386.342692,
+        "credito_vigente": 8376.692292,
         "credito_comprometido": 6956.74680141,
         "credito_devengado": 6953.81697492,
-        "credito_pagado": 6899.14219926
+        "credito_pagado": 6951.49565192
       },
       {
         "jurisdiccion_id": 41,
@@ -7148,7 +7148,7 @@
         "programa_id": 40,
         "programa_desc": "Operaciones de Seguridad Interior",
         "credito_presupuestado": 10012.970054,
-        "credito_vigente": 9246.137253,
+        "credito_vigente": 8880.595257,
         "credito_comprometido": 7808.99052256,
         "credito_devengado": 7808.99052256,
         "credito_pagado": 7808.99052256
@@ -7160,10 +7160,10 @@
         "programa_id": 41,
         "programa_desc": "Servicio de Informatica y Comunicaciones para la Navegacion",
         "credito_presupuestado": 9070.314599,
-        "credito_vigente": 12526.928442,
+        "credito_vigente": 12376.928442,
         "credito_comprometido": 11703.85236318,
         "credito_devengado": 10048.38874903,
-        "credito_pagado": 9874.62725398
+        "credito_pagado": 9959.9418451
       },
       {
         "jurisdiccion_id": 41,
@@ -7173,9 +7173,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 26133.019589,
         "credito_vigente": 28630.690841,
-        "credito_comprometido": 22672.84631963,
-        "credito_devengado": 22643.07632315,
-        "credito_pagado": 21869.95667425
+        "credito_comprometido": 22691.492343,
+        "credito_devengado": 22672.81102652,
+        "credito_pagado": 22251.54903265
       },
       {
         "jurisdiccion_id": 41,
@@ -7185,9 +7185,9 @@
         "programa_desc": "Seguridad Aeroportuaria",
         "credito_presupuestado": 162180.439778,
         "credito_vigente": 212895.674458,
-        "credito_comprometido": 187681.29124168,
-        "credito_devengado": 187390.03718524,
-        "credito_pagado": 182460.34111858
+        "credito_comprometido": 187993.97712008,
+        "credito_devengado": 187743.72721708,
+        "credito_pagado": 185762.22733289
       },
       {
         "jurisdiccion_id": 41,
@@ -7197,9 +7197,9 @@
         "programa_desc": "Formacion y Capacitacion en Seguridad Aeroportuaria",
         "credito_presupuestado": 8328.822736,
         "credito_vigente": 8429.552481,
-        "credito_comprometido": 4196.44706577,
-        "credito_devengado": 4039.69530741,
-        "credito_pagado": 3964.14348856
+        "credito_comprometido": 4564.94125117,
+        "credito_devengado": 4408.18949281,
+        "credito_pagado": 3989.91479974
       },
       {
         "jurisdiccion_id": 45,
@@ -7209,9 +7209,9 @@
         "programa_desc": "Conduccion y Planificacion para la Defensa",
         "credito_presupuestado": 33499.850246,
         "credito_vigente": 30865.077784,
-        "credito_comprometido": 29326.89632107,
-        "credito_devengado": 25036.24418649,
-        "credito_pagado": 23893.19483949
+        "credito_comprometido": 29371.32689815,
+        "credito_devengado": 25020.52376357,
+        "credito_pagado": 24334.21377166
       },
       {
         "jurisdiccion_id": 45,
@@ -7233,9 +7233,9 @@
         "programa_desc": "Servicios  de Hidrografia",
         "credito_presupuestado": 12465.119624,
         "credito_vigente": 8997.393665,
-        "credito_comprometido": 8386.9883127,
-        "credito_devengado": 5472.14880807,
-        "credito_pagado": 4697.00155071
+        "credito_comprometido": 8461.38560283,
+        "credito_devengado": 5551.14124181,
+        "credito_pagado": 4796.30572699
       },
       {
         "jurisdiccion_id": 45,
@@ -7258,8 +7258,8 @@
         "credito_presupuestado": 8923.037276,
         "credito_vigente": 7229.279983,
         "credito_comprometido": 5955.86897135,
-        "credito_devengado": 5867.588709,
-        "credito_pagado": 5456.29793963
+        "credito_devengado": 5868.595891,
+        "credito_pagado": 5602.35038301
       },
       {
         "jurisdiccion_id": 45,
@@ -7269,8 +7269,8 @@
         "programa_desc": "Planeamiento Militar Conjunto",
         "credito_presupuestado": 8072.99713,
         "credito_vigente": 9705.879879,
-        "credito_comprometido": 8048.19340888,
-        "credito_devengado": 7347.35724323,
+        "credito_comprometido": 8176.70703797,
+        "credito_devengado": 7496.35830432,
         "credito_pagado": 7008.31158936
       },
       {
@@ -7317,8 +7317,8 @@
         "programa_desc": "Sosten Logistico Antartico",
         "credito_presupuestado": 26338.211951,
         "credito_vigente": 14678.76848,
-        "credito_comprometido": 14139.79383384,
-        "credito_devengado": 13914.55344914,
+        "credito_comprometido": 14196.41604584,
+        "credito_devengado": 13989.32032983,
         "credito_pagado": 13819.53292014
       },
       {
@@ -7329,8 +7329,8 @@
         "programa_desc": "Planeamiento y Conduccion de Operaciones y de Adiestramiento Militar Conjunto",
         "credito_presupuestado": 14326.902645,
         "credito_vigente": 2755.171687,
-        "credito_comprometido": 2504.56425779,
-        "credito_devengado": 1981.40137752,
+        "credito_comprometido": 2507.82127297,
+        "credito_devengado": 1984.6583927,
         "credito_pagado": 1315.51740459
       },
       {
@@ -7341,9 +7341,9 @@
         "programa_desc": "Desarrollo Tecnologico para la Defensa",
         "credito_presupuestado": 12860.208409,
         "credito_vigente": 14257.400466,
-        "credito_comprometido": 13324.59653575,
-        "credito_devengado": 11606.96236833,
-        "credito_pagado": 11146.76425583
+        "credito_comprometido": 13331.63903172,
+        "credito_devengado": 11677.05105208,
+        "credito_pagado": 11190.91110547
       },
       {
         "jurisdiccion_id": 45,
@@ -7352,10 +7352,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 213361.117783,
-        "credito_vigente": 529239.986276,
-        "credito_comprometido": 371464.71854831,
-        "credito_devengado": 337565.65231868,
-        "credito_pagado": 334143.71770067
+        "credito_vigente": 528936.80664,
+        "credito_comprometido": 372573.05646806,
+        "credito_devengado": 338050.70609951,
+        "credito_pagado": 334797.44006169
       },
       {
         "jurisdiccion_id": 45,
@@ -7364,10 +7364,10 @@
         "programa_id": 16,
         "programa_desc": "Alistamiento Operacional del Ejercito",
         "credito_presupuestado": 1117839.36693,
-        "credito_vigente": 1117269.24215,
-        "credito_comprometido": 1093733.51351674,
-        "credito_devengado": 1044620.86386523,
-        "credito_pagado": 1029927.41086148
+        "credito_vigente": 1117572.421786,
+        "credito_comprometido": 1094674.90840776,
+        "credito_devengado": 1046234.09743171,
+        "credito_pagado": 1031037.63888158
       },
       {
         "jurisdiccion_id": 45,
@@ -7377,9 +7377,9 @@
         "programa_desc": "Formacion y Capacitacion",
         "credito_presupuestado": 241166.998995,
         "credito_vigente": 240560.305392,
-        "credito_comprometido": 228744.72192139,
-        "credito_devengado": 212813.45830817,
-        "credito_pagado": 208769.14563579
+        "credito_comprometido": 229116.89268252,
+        "credito_devengado": 214932.83352169,
+        "credito_pagado": 209209.52129028
       },
       {
         "jurisdiccion_id": 45,
@@ -7389,9 +7389,9 @@
         "programa_desc": "Asistencia Sanitaria",
         "credito_presupuestado": 152851.175299,
         "credito_vigente": 155907.820968,
-        "credito_comprometido": 141601.16182407,
-        "credito_devengado": 131735.87069314,
-        "credito_pagado": 129200.28621659
+        "credito_comprometido": 142169.48051445,
+        "credito_devengado": 132376.29148959,
+        "credito_pagado": 129780.81047744
       },
       {
         "jurisdiccion_id": 45,
@@ -7401,9 +7401,9 @@
         "programa_desc": "Remonta y Veterinaria",
         "credito_presupuestado": 27552.78835,
         "credito_vigente": 26009.08867,
-        "credito_comprometido": 24464.91041645,
-        "credito_devengado": 22039.45421616,
-        "credito_pagado": 21415.19549857
+        "credito_comprometido": 24302.63785548,
+        "credito_devengado": 22139.93401882,
+        "credito_pagado": 21547.37003669
       },
       {
         "jurisdiccion_id": 45,
@@ -7413,7 +7413,7 @@
         "programa_desc": "Sastreria Militar",
         "credito_presupuestado": 5655.289163,
         "credito_vigente": 5740.569623,
-        "credito_comprometido": 5606.99626626,
+        "credito_comprometido": 5631.95876626,
         "credito_devengado": 5254.73529766,
         "credito_pagado": 5235.41350466
       },
@@ -7437,8 +7437,8 @@
         "programa_desc": "Logistica de la Defensa",
         "credito_presupuestado": 16841.852092,
         "credito_vigente": 50334.562552,
-        "credito_comprometido": 34180.84041889,
-        "credito_devengado": 31409.22624239,
+        "credito_comprometido": 41286.46547841,
+        "credito_devengado": 37463.71012788,
         "credito_pagado": 17914.12900667
       },
       {
@@ -7449,9 +7449,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 207781.923056,
         "credito_vigente": 257831.315909,
-        "credito_comprometido": 213585.58995932,
-        "credito_devengado": 208068.34339682,
-        "credito_pagado": 202605.31344715
+        "credito_comprometido": 213985.72496317,
+        "credito_devengado": 208547.92010249,
+        "credito_pagado": 204139.28435824
       },
       {
         "jurisdiccion_id": 45,
@@ -7461,9 +7461,9 @@
         "programa_desc": "Alistamiento Operacional de la Armada",
         "credito_presupuestado": 489364.811273,
         "credito_vigente": 547477.289213,
-        "credito_comprometido": 505702.08110606,
-        "credito_devengado": 474869.10933279,
-        "credito_pagado": 464135.90670886
+        "credito_comprometido": 505845.90157992,
+        "credito_devengado": 477338.96705804,
+        "credito_pagado": 464874.17875607
       },
       {
         "jurisdiccion_id": 45,
@@ -7473,9 +7473,9 @@
         "programa_desc": "Sanidad Naval",
         "credito_presupuestado": 68538.535418,
         "credito_vigente": 113127.658585,
-        "credito_comprometido": 97115.8657265,
-        "credito_devengado": 93002.20390293,
-        "credito_pagado": 91702.73974484
+        "credito_comprometido": 97199.88302937,
+        "credito_devengado": 93483.64440976,
+        "credito_pagado": 91786.75704771
       },
       {
         "jurisdiccion_id": 45,
@@ -7485,9 +7485,9 @@
         "programa_desc": "Formacion y Capacitacion",
         "credito_presupuestado": 117970.249993,
         "credito_vigente": 138978.780061,
-        "credito_comprometido": 123333.40455063,
-        "credito_devengado": 113704.49467406,
-        "credito_pagado": 110868.4496743
+        "credito_comprometido": 123403.01389165,
+        "credito_devengado": 114091.20047326,
+        "credito_pagado": 110995.12510899
       },
       {
         "jurisdiccion_id": 45,
@@ -7497,9 +7497,9 @@
         "programa_desc": "Transportes Navales",
         "credito_presupuestado": 4265.081331,
         "credito_vigente": 4117.114202,
-        "credito_comprometido": 3187.60012114,
-        "credito_devengado": 3062.23358074,
-        "credito_pagado": 2972.51512798
+        "credito_comprometido": 3208.55684051,
+        "credito_devengado": 3087.59376711,
+        "credito_pagado": 2993.47184735
       },
       {
         "jurisdiccion_id": 45,
@@ -7509,9 +7509,9 @@
         "programa_desc": "Sostenimiento Operacional",
         "credito_presupuestado": 294.856914,
         "credito_vigente": 4294.856914,
-        "credito_comprometido": 3221.74217264,
-        "credito_devengado": 2683.56535003,
-        "credito_pagado": 1379.69094063
+        "credito_comprometido": 3222.30157264,
+        "credito_devengado": 2834.50436503,
+        "credito_pagado": 1380.25034063
       },
       {
         "jurisdiccion_id": 45,
@@ -7521,9 +7521,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 135082.777336,
         "credito_vigente": 159130.117424,
-        "credito_comprometido": 137548.09352349,
-        "credito_devengado": 136539.61814905,
-        "credito_pagado": 134735.2311162
+        "credito_comprometido": 139150.7175357,
+        "credito_devengado": 136666.77747926,
+        "credito_pagado": 134888.2604214
       },
       {
         "jurisdiccion_id": 45,
@@ -7533,9 +7533,9 @@
         "programa_desc": "Alistamiento Operacional de la Fuerza Aerea",
         "credito_presupuestado": 383479.053418,
         "credito_vigente": 447255.136048,
-        "credito_comprometido": 383804.15462036,
-        "credito_devengado": 376313.41228172,
-        "credito_pagado": 352582.15766473
+        "credito_comprometido": 388509.76987628,
+        "credito_devengado": 378523.52326371,
+        "credito_pagado": 353216.46540161
       },
       {
         "jurisdiccion_id": 45,
@@ -7545,9 +7545,9 @@
         "programa_desc": "Transporte Aereo de Fomento",
         "credito_presupuestado": 8953.364467,
         "credito_vigente": 8226.548727,
-        "credito_comprometido": 6810.64282181,
-        "credito_devengado": 6377.0356229,
-        "credito_pagado": 6026.85915537
+        "credito_comprometido": 6933.95510752,
+        "credito_devengado": 6444.75912953,
+        "credito_pagado": 6048.06212143
       },
       {
         "jurisdiccion_id": 45,
@@ -7557,9 +7557,9 @@
         "programa_desc": "Control de Transito Aereo",
         "credito_presupuestado": 7707.503726,
         "credito_vigente": 9574.311765,
-        "credito_comprometido": 8478.16267165,
-        "credito_devengado": 8478.02543365,
-        "credito_pagado": 8392.62684268
+        "credito_comprometido": 8603.91138132,
+        "credito_devengado": 8478.16267165,
+        "credito_pagado": 8408.53254268
       },
       {
         "jurisdiccion_id": 45,
@@ -7569,9 +7569,9 @@
         "programa_desc": "Asistencia Sanitaria de la Fuerza Aerea",
         "credito_presupuestado": 71271.08857,
         "credito_vigente": 81458.410122,
-        "credito_comprometido": 74351.20638202,
-        "credito_devengado": 72842.7288161,
-        "credito_pagado": 71441.99944037
+        "credito_comprometido": 75186.71498523,
+        "credito_devengado": 72936.30095574,
+        "credito_pagado": 71530.15492108
       },
       {
         "jurisdiccion_id": 45,
@@ -7581,9 +7581,9 @@
         "programa_desc": "Capacitacion y Formacion de la Fuerza Aerea",
         "credito_presupuestado": 114738.378214,
         "credito_vigente": 143786.203409,
-        "credito_comprometido": 119613.30816931,
-        "credito_devengado": 119387.34862134,
-        "credito_pagado": 117832.70002313
+        "credito_comprometido": 120530.14311267,
+        "credito_devengado": 119431.76667775,
+        "credito_pagado": 117980.5485397
       },
       {
         "jurisdiccion_id": 45,
@@ -7593,9 +7593,9 @@
         "programa_desc": "Servicio Meteorologico Nacional",
         "credito_presupuestado": 5870.602828,
         "credito_vigente": 7024.119286,
-        "credito_comprometido": 6294.88030963,
+        "credito_comprometido": 6338.90076104,
         "credito_devengado": 6294.88030963,
-        "credito_pagado": 6207.42439859
+        "credito_pagado": 6213.53477659
       },
       {
         "jurisdiccion_id": 45,
@@ -7605,9 +7605,9 @@
         "programa_desc": "Sostenimiento Operacional",
         "credito_presupuestado": 2836.662656,
         "credito_vigente": 6467.393036,
-        "credito_comprometido": 3456.90500924,
-        "credito_devengado": 3368.90681464,
-        "credito_pagado": 3144.99990109
+        "credito_comprometido": 4007.907335,
+        "credito_devengado": 3933.77615237,
+        "credito_pagado": 3242.36706455
       },
       {
         "jurisdiccion_id": 45,
@@ -7617,9 +7617,9 @@
         "programa_desc": "Elaboracion y Actualizacion de Informacion Geoespacial y Cartografia Basica Nacional",
         "credito_presupuestado": 7986.8,
         "credito_vigente": 9686.516791,
-        "credito_comprometido": 8964.10148263,
-        "credito_devengado": 7789.02054326,
-        "credito_pagado": 7665.04119845
+        "credito_comprometido": 9014.91764978,
+        "credito_devengado": 7839.95753013,
+        "credito_pagado": 7683.41845373
       },
       {
         "jurisdiccion_id": 45,
@@ -7629,9 +7629,9 @@
         "programa_desc": "Servicios de Meteorologia Nacional",
         "credito_presupuestado": 29140.072259,
         "credito_vigente": 33681.717771,
-        "credito_comprometido": 25809.46232046,
-        "credito_devengado": 25454.53258729,
-        "credito_pagado": 24963.58560929
+        "credito_comprometido": 25889.96490628,
+        "credito_devengado": 25559.51162111,
+        "credito_pagado": 25072.41998061
       },
       {
         "jurisdiccion_id": 45,
@@ -7641,9 +7641,9 @@
         "programa_desc": "Prestaciones de Prevision Social",
         "credito_presupuestado": 2111260.819753,
         "credito_vigente": 2565508.304692,
-        "credito_comprometido": 2212582.71390474,
-        "credito_devengado": 2212582.71390474,
-        "credito_pagado": 2127369.45571568
+        "credito_comprometido": 2212582.4522164,
+        "credito_devengado": 2212582.4522164,
+        "credito_pagado": 2202103.39721959
       },
       {
         "jurisdiccion_id": 50,
@@ -7653,7 +7653,7 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 76737.935642,
         "credito_vigente": 129666.308298,
-        "credito_comprometido": 91524.16236362,
+        "credito_comprometido": 92192.7772271,
         "credito_devengado": 90109.08306038,
         "credito_pagado": 85156.42717768
       },
@@ -7689,7 +7689,7 @@
         "programa_desc": "Acciones para la Seguridad Nuclear y Proteccion Ambiental",
         "credito_presupuestado": 7353.670211,
         "credito_vigente": 4470.241448,
-        "credito_comprometido": 3649.8442759,
+        "credito_comprometido": 3657.4109999,
         "credito_devengado": 3608.85394389,
         "credito_pagado": 3576.30311346
       },
@@ -7701,7 +7701,7 @@
         "programa_desc": "Investigacion y Aplicaciones no Nucleares",
         "credito_presupuestado": 13862.967584,
         "credito_vigente": 9707.72805,
-        "credito_comprometido": 8119.19765672,
+        "credito_comprometido": 8239.08465572,
         "credito_devengado": 7907.67397668,
         "credito_pagado": 7306.37864122
       },
@@ -7713,7 +7713,7 @@
         "programa_desc": "Suministros y Tecnologia del Ciclo de Combustible Nuclear",
         "credito_presupuestado": 18460.880199,
         "credito_vigente": 21250.694806,
-        "credito_comprometido": 18841.67258252,
+        "credito_comprometido": 18849.98858252,
         "credito_devengado": 18737.57819295,
         "credito_pagado": 18593.84833587
       },
@@ -7725,7 +7725,7 @@
         "programa_desc": "Coordinacion del Plan Nacional de Medicina",
         "credito_presupuestado": 1491.205147,
         "credito_vigente": 546.034147,
-        "credito_comprometido": 143.50320394,
+        "credito_comprometido": 146.30688394,
         "credito_devengado": 127.42234394,
         "credito_pagado": 106.74050384
       },
@@ -7737,9 +7737,9 @@
         "programa_desc": "Acciones de Seguridad Vial",
         "credito_presupuestado": 19301.508903,
         "credito_vigente": 22962.039823,
-        "credito_comprometido": 20171.61647975,
-        "credito_devengado": 19726.92941273,
-        "credito_pagado": 19641.58609134
+        "credito_comprometido": 20179.71081827,
+        "credito_devengado": 19751.51575085,
+        "credito_pagado": 19726.91621265
       },
       {
         "jurisdiccion_id": 50,
@@ -7749,9 +7749,9 @@
         "programa_desc": "Actividades Comunes del INDEC",
         "credito_presupuestado": 23454.536625,
         "credito_vigente": 27691.536625,
-        "credito_comprometido": 22099.78143646,
-        "credito_devengado": 21592.07215003,
-        "credito_pagado": 21067.96278894
+        "credito_comprometido": 23043.37723595,
+        "credito_devengado": 22542.46798837,
+        "credito_pagado": 21124.74210545
       },
       {
         "jurisdiccion_id": 50,
@@ -7761,9 +7761,9 @@
         "programa_desc": "Servicio Estadistico",
         "credito_presupuestado": 19392.963375,
         "credito_vigente": 21252.963375,
-        "credito_comprometido": 18135.3401097,
-        "credito_devengado": 17750.52112078,
-        "credito_pagado": 17726.70047802
+        "credito_comprometido": 18177.79280558,
+        "credito_devengado": 17764.59567506,
+        "credito_pagado": 17731.30829869
       },
       {
         "jurisdiccion_id": 50,
@@ -7773,9 +7773,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 122848.680555,
         "credito_vigente": 141547.469061,
-        "credito_comprometido": 109124.25919368,
-        "credito_devengado": 106280.851521,
-        "credito_pagado": 105513.7114433
+        "credito_comprometido": 110955.81696391,
+        "credito_devengado": 108131.54185603,
+        "credito_pagado": 105560.47362259
       },
       {
         "jurisdiccion_id": 50,
@@ -7785,9 +7785,9 @@
         "programa_desc": "Actividades Comunes a los Programas de las Secretarias de Energia y de Mineria",
         "credito_presupuestado": 132.966003,
         "credito_vigente": 326.776362,
-        "credito_comprometido": 242.17184543,
-        "credito_devengado": 239.08757543,
-        "credito_pagado": 238.89878906
+        "credito_comprometido": 245.03825153,
+        "credito_devengado": 241.95398153,
+        "credito_pagado": 239.08757543
       },
       {
         "jurisdiccion_id": 50,
@@ -7797,8 +7797,8 @@
         "programa_desc": "Actividades Comunes de los Programas de la Secretaria de Energia",
         "credito_presupuestado": 2737.832824,
         "credito_vigente": 2124.588475,
-        "credito_comprometido": 1574.26401047,
-        "credito_devengado": 1548.57717092,
+        "credito_comprometido": 1609.2138774,
+        "credito_devengado": 1585.06917285,
         "credito_pagado": 1545.50317092
       },
       {
@@ -7809,9 +7809,9 @@
         "programa_desc": "Formulacion y Ejecucion de Politicas Economicas",
         "credito_presupuestado": 4868.151432,
         "credito_vigente": 4907.000772,
-        "credito_comprometido": 4405.39555935,
-        "credito_devengado": 4392.79940067,
-        "credito_pagado": 4379.46331667
+        "credito_comprometido": 4522.38587766,
+        "credito_devengado": 4509.78971898,
+        "credito_pagado": 4392.79940067
       },
       {
         "jurisdiccion_id": 50,
@@ -7821,8 +7821,8 @@
         "programa_desc": "Finanzas, Bancos y Seguros",
         "credito_presupuestado": 6301.299735,
         "credito_vigente": 7207.540693,
-        "credito_comprometido": 5720.38534469,
-        "credito_devengado": 5670.39446832,
+        "credito_comprometido": 5878.40754209,
+        "credito_devengado": 5828.41666572,
         "credito_pagado": 5670.39446832
       },
       {
@@ -7833,8 +7833,8 @@
         "programa_desc": "Formulacion y Ejecucion de la Politica Geologico - Minera",
         "credito_presupuestado": 5605.301645,
         "credito_vigente": 5820.144064,
-        "credito_comprometido": 3723.98082613,
-        "credito_devengado": 3604.59132108,
+        "credito_comprometido": 3813.27066836,
+        "credito_devengado": 3693.88116331,
         "credito_pagado": 3604.59132108
       },
       {
@@ -7845,9 +7845,9 @@
         "programa_desc": "Administracion Financiera",
         "credito_presupuestado": 994159.499122,
         "credito_vigente": 252403.49818,
-        "credito_comprometido": 67868.24614994,
-        "credito_devengado": 60653.44647592,
-        "credito_pagado": 60521.1629019
+        "credito_comprometido": 68440.61147735,
+        "credito_devengado": 61233.60431747,
+        "credito_pagado": 60559.13180326
       },
       {
         "jurisdiccion_id": 50,
@@ -7857,8 +7857,8 @@
         "programa_desc": "Formulacion y Ejecucion de las Politicas de Asuntos Nucleares",
         "credito_presupuestado": 0.0,
         "credito_vigente": 505.369681,
-        "credito_comprometido": 286.30061531,
-        "credito_devengado": 282.44527781,
+        "credito_comprometido": 294.38781216,
+        "credito_devengado": 290.53247466,
         "credito_pagado": 282.44527781
       },
       {
@@ -7869,8 +7869,8 @@
         "programa_desc": "Formulacion y Ejecucion de Politica de Hidrocarburos",
         "credito_presupuestado": 1154999.115632,
         "credito_vigente": 376842.050379,
-        "credito_comprometido": 275856.76110812,
-        "credito_devengado": 275786.57648809,
+        "credito_comprometido": 275937.35279205,
+        "credito_devengado": 275867.16817202,
         "credito_pagado": 275786.57648809
       },
       {
@@ -7881,9 +7881,9 @@
         "programa_desc": "Formulacion y Ejecucion de la Politica de Energia Electrica",
         "credito_presupuestado": 2708128.3316140003,
         "credito_vigente": 5367680.827417,
-        "credito_comprometido": 5212986.84688832,
-        "credito_devengado": 5212412.76784738,
-        "credito_pagado": 5212409.0338245
+        "credito_comprometido": 5213061.256528259,
+        "credito_devengado": 5212487.177487319,
+        "credito_pagado": 5212421.59515538
       },
       {
         "jurisdiccion_id": 50,
@@ -7893,8 +7893,8 @@
         "programa_desc": "Acciones para el Uso Racional y Eficiente de la Energia",
         "credito_presupuestado": 32195.730363,
         "credito_vigente": 57067.751337,
-        "credito_comprometido": 30610.79944286,
-        "credito_devengado": 30532.82274998,
+        "credito_comprometido": 30684.0558861,
+        "credito_devengado": 30606.07919322,
         "credito_pagado": 30532.82274998
       },
       {
@@ -7905,9 +7905,9 @@
         "programa_desc": "Asistencia Financiera a Empresas Publicas",
         "credito_presupuestado": 200000.0,
         "credito_vigente": 13215.003096,
-        "credito_comprometido": 13214.93636038,
-        "credito_devengado": 13214.93636038,
-        "credito_pagado": 13214.93636038
+        "credito_comprometido": 13214.97190298,
+        "credito_devengado": 13214.97190298,
+        "credito_pagado": 13214.97190298
       },
       {
         "jurisdiccion_id": 50,
@@ -7916,10 +7916,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 61303.58962,
-        "credito_vigente": 73786.445235,
-        "credito_comprometido": 49066.18999317,
-        "credito_devengado": 45988.86960935,
-        "credito_pagado": 44707.13161333
+        "credito_vigente": 73083.445235,
+        "credito_comprometido": 49263.34826328,
+        "credito_devengado": 46235.27703958,
+        "credito_pagado": 44727.236855
       },
       {
         "jurisdiccion_id": 50,
@@ -7929,9 +7929,9 @@
         "programa_desc": "Actividades Comunes a los Programas de Agricultura, Ganaderia y Pesca",
         "credito_presupuestado": 4715.789456,
         "credito_vigente": 5600.798988,
-        "credito_comprometido": 4829.4688289,
-        "credito_devengado": 4809.80660765,
-        "credito_pagado": 4809.80660765
+        "credito_comprometido": 4829.52648974,
+        "credito_devengado": 4809.86426849,
+        "credito_pagado": 4809.86426849
       },
       {
         "jurisdiccion_id": 50,
@@ -7965,9 +7965,9 @@
         "programa_desc": "Analisis y Regulacion de la Competencia Comercial Internacional",
         "credito_presupuestado": 1293.720445,
         "credito_vigente": 1468.737728,
-        "credito_comprometido": 1355.23691773,
-        "credito_devengado": 1355.23691773,
-        "credito_pagado": 1355.23691773
+        "credito_comprometido": 1355.94173773,
+        "credito_devengado": 1355.94173773,
+        "credito_pagado": 1355.94173773
       },
       {
         "jurisdiccion_id": 50,
@@ -7976,10 +7976,10 @@
         "programa_id": 36,
         "programa_desc": "Politicas para el Aumento de la Produccion y Productividad en las Cadenas Agroindustriales en Forma Sostenible",
         "credito_presupuestado": 105720.351576,
-        "credito_vigente": 104008.980502,
-        "credito_comprometido": 61968.69327259,
-        "credito_devengado": 59511.44028088,
-        "credito_pagado": 59462.70640723
+        "credito_vigente": 104667.980502,
+        "credito_comprometido": 72068.17438354,
+        "credito_devengado": 61150.40585569,
+        "credito_pagado": 59483.09881785
       },
       {
         "jurisdiccion_id": 50,
@@ -7988,10 +7988,10 @@
         "programa_id": 58,
         "programa_desc": "Gestion de la Produccion Industrial y del Comercio",
         "credito_presupuestado": 39719.762171,
-        "credito_vigente": 56538.036748,
-        "credito_comprometido": 32372.91912722,
-        "credito_devengado": 31388.37282677,
-        "credito_pagado": 30317.79078565
+        "credito_vigente": 56270.036748,
+        "credito_comprometido": 32375.63375402,
+        "credito_devengado": 31782.44798522,
+        "credito_pagado": 30318.7264171
       },
       {
         "jurisdiccion_id": 50,
@@ -8025,9 +8025,9 @@
         "programa_desc": "Promocion de la Competitividad Pyme, el Desarrollo de los Emprendedores y la Economia del Conocimiento",
         "credito_presupuestado": 9155.159859,
         "credito_vigente": 10971.453435,
-        "credito_comprometido": 6719.65049202,
-        "credito_devengado": 6492.96344016,
-        "credito_pagado": 6492.87324017
+        "credito_comprometido": 6738.34112883,
+        "credito_devengado": 6497.10503697,
+        "credito_pagado": 6493.37757698
       },
       {
         "jurisdiccion_id": 50,
@@ -8037,9 +8037,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 39158.936122,
         "credito_vigente": 37269.930685,
-        "credito_comprometido": 24718.22293197,
-        "credito_devengado": 23767.43671416,
-        "credito_pagado": 22364.6265275
+        "credito_comprometido": 24838.1093885,
+        "credito_devengado": 23976.52757612,
+        "credito_pagado": 22509.02568681
       },
       {
         "jurisdiccion_id": 50,
@@ -8061,9 +8061,9 @@
         "programa_desc": "Actividades Comunes a los Programas de la Secretaria de Obras Publicas",
         "credito_presupuestado": 7931.489123,
         "credito_vigente": 6574.489123,
-        "credito_comprometido": 5100.78676769,
-        "credito_devengado": 4920.12616339,
-        "credito_pagado": 4822.20914132
+        "credito_comprometido": 5102.68149809,
+        "credito_devengado": 4926.64729879,
+        "credito_pagado": 4826.83554632
       },
       {
         "jurisdiccion_id": 50,
@@ -8207,7 +8207,7 @@
         "credito_vigente": 7269.461098,
         "credito_comprometido": 6305.3793006,
         "credito_devengado": 6257.83219428,
-        "credito_pagado": 6094.20821074
+        "credito_pagado": 6098.57759324
       },
       {
         "jurisdiccion_id": 50,
@@ -8229,9 +8229,9 @@
         "programa_desc": "Control y Fiscalizacion de la Oferta Publica",
         "credito_presupuestado": 20167.953544,
         "credito_vigente": 24331.94819,
-        "credito_comprometido": 20447.95188047,
-        "credito_devengado": 19482.0374924,
-        "credito_pagado": 19104.89203118
+        "credito_comprometido": 20479.93444933,
+        "credito_devengado": 19524.1982929,
+        "credito_pagado": 19182.38871101
       },
       {
         "jurisdiccion_id": 50,
@@ -8243,7 +8243,7 @@
         "credito_vigente": 38589.789825,
         "credito_comprometido": 36544.2642378,
         "credito_devengado": 33995.03812868,
-        "credito_pagado": 32643.38116342
+        "credito_pagado": 33150.36069876
       },
       {
         "jurisdiccion_id": 50,
@@ -8253,9 +8253,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 47883.315824,
         "credito_vigente": 44806.671179,
-        "credito_comprometido": 44037.93324305,
-        "credito_devengado": 35451.71266579,
-        "credito_pagado": 35345.47956683
+        "credito_comprometido": 44134.43921888,
+        "credito_devengado": 37639.86281528,
+        "credito_pagado": 37328.4185033
       },
       {
         "jurisdiccion_id": 50,
@@ -8264,10 +8264,10 @@
         "programa_id": 16,
         "programa_desc": "Mantenimiento en Rutas Nacionales",
         "credito_presupuestado": 283555.299496,
-        "credito_vigente": 265000.791861,
-        "credito_comprometido": 252010.50069818,
-        "credito_devengado": 230546.38688846,
-        "credito_pagado": 228668.31483791
+        "credito_vigente": 264759.733401,
+        "credito_comprometido": 244449.8899371,
+        "credito_devengado": 231861.57588484,
+        "credito_pagado": 230043.7746045
       },
       {
         "jurisdiccion_id": 50,
@@ -8300,10 +8300,10 @@
         "programa_id": 62,
         "programa_desc": "Construcciones Viales",
         "credito_presupuestado": 238623.309544,
-        "credito_vigente": 229627.566588,
-        "credito_comprometido": 210326.53210498,
-        "credito_devengado": 210005.4483543,
-        "credito_pagado": 209961.6231953
+        "credito_vigente": 229868.625048,
+        "credito_comprometido": 218430.29055766,
+        "credito_devengado": 218182.95244798,
+        "credito_pagado": 218065.38164798
       },
       {
         "jurisdiccion_id": 50,
@@ -8325,9 +8325,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 16159.342154,
         "credito_vigente": 34561.190258,
-        "credito_comprometido": 26185.08796424,
-        "credito_devengado": 25876.1683098,
-        "credito_pagado": 25538.96661958
+        "credito_comprometido": 26213.62255561,
+        "credito_devengado": 25941.13089751,
+        "credito_pagado": 25582.07653913
       },
       {
         "jurisdiccion_id": 50,
@@ -8337,9 +8337,9 @@
         "programa_desc": "Investigacion Fundamental e Innovaciones Tecnologicas - IFIT",
         "credito_presupuestado": 35628.893796,
         "credito_vigente": 54129.861203,
-        "credito_comprometido": 42521.24806167,
-        "credito_devengado": 42390.44152652,
-        "credito_pagado": 42382.04905911
+        "credito_comprometido": 42565.45173788,
+        "credito_devengado": 42488.21534075,
+        "credito_pagado": 42483.86335431
       },
       {
         "jurisdiccion_id": 50,
@@ -8349,9 +8349,9 @@
         "programa_desc": "Investigacion Aplicada, Innovacion, Transferencias de Tecnologias, Extension y Apoyo al Desarrollo Rural - AITTE",
         "credito_presupuestado": 181541.764045,
         "credito_vigente": 237699.121723,
-        "credito_comprometido": 216055.70959033,
-        "credito_devengado": 214440.19786222,
-        "credito_pagado": 214337.82421281
+        "credito_comprometido": 216570.46935912,
+        "credito_devengado": 216024.51969757,
+        "credito_pagado": 214663.20049813
       },
       {
         "jurisdiccion_id": 50,
@@ -8361,9 +8361,9 @@
         "programa_desc": "Investigacion y Desarrollo Pesquero",
         "credito_presupuestado": 23249.477063,
         "credito_vigente": 28175.648184,
-        "credito_comprometido": 21524.11216452,
-        "credito_devengado": 20056.39417673,
-        "credito_pagado": 20030.09952265
+        "credito_comprometido": 21642.33815338,
+        "credito_devengado": 20086.42258754,
+        "credito_pagado": 20058.46442205
       },
       {
         "jurisdiccion_id": 50,
@@ -8373,9 +8373,9 @@
         "programa_desc": "Metrologia, Desarrollo e Innovacion en Procesos Industriales",
         "credito_presupuestado": 82512.319363,
         "credito_vigente": 95079.409173,
-        "credito_comprometido": 78776.0385246,
-        "credito_devengado": 78144.6818229,
-        "credito_pagado": 70659.97312063
+        "credito_comprometido": 78961.57697591,
+        "credito_devengado": 78728.72440682,
+        "credito_pagado": 75252.5266838
       },
       {
         "jurisdiccion_id": 50,
@@ -8384,10 +8384,10 @@
         "programa_id": 16,
         "programa_desc": "Control de Genuinidad de la Produccion Vitivinicola",
         "credito_presupuestado": 16770.0,
-        "credito_vigente": 19283.42,
-        "credito_comprometido": 16799.42170982,
-        "credito_devengado": 15520.83720461,
-        "credito_pagado": 15518.30899961
+        "credito_vigente": 19295.42,
+        "credito_comprometido": 16865.28740077,
+        "credito_devengado": 15587.87351156,
+        "credito_pagado": 15534.72859175
       },
       {
         "jurisdiccion_id": 50,
@@ -8398,7 +8398,7 @@
         "credito_presupuestado": 3678.0,
         "credito_vigente": 4690.646578,
         "credito_comprometido": 3828.53598806,
-        "credito_devengado": 3808.67849763,
+        "credito_devengado": 3808.87569763,
         "credito_pagado": 3692.62123132
       },
       {
@@ -8409,9 +8409,9 @@
         "programa_desc": "Promocion del Comercio y Produccion de Semillas",
         "credito_presupuestado": 21230.0,
         "credito_vigente": 20767.78,
-        "credito_comprometido": 9275.06478169,
-        "credito_devengado": 8142.31261071,
-        "credito_pagado": 8056.61335529
+        "credito_comprometido": 9278.97263287,
+        "credito_devengado": 8365.23130355,
+        "credito_pagado": 8061.70696525
       },
       {
         "jurisdiccion_id": 50,
@@ -8421,9 +8421,9 @@
         "programa_desc": "Resolucion de Cuestiones Dudosas y Litigiosas",
         "credito_presupuestado": 14099.926571,
         "credito_vigente": 18729.953189,
-        "credito_comprometido": 15943.60689978,
-        "credito_devengado": 15870.97059926,
-        "credito_pagado": 15870.80659926
+        "credito_comprometido": 15955.82426998,
+        "credito_devengado": 15874.61480821,
+        "credito_pagado": 15874.45080821
       },
       {
         "jurisdiccion_id": 50,
@@ -8432,10 +8432,10 @@
         "programa_id": 18,
         "programa_desc": "Proteccion de los Derechos de la Propiedad Industrial",
         "credito_presupuestado": 13793.0,
-        "credito_vigente": 20286.80323,
-        "credito_comprometido": 18017.30282351,
-        "credito_devengado": 15834.68868057,
-        "credito_pagado": 15082.88173303
+        "credito_vigente": 20586.80323,
+        "credito_comprometido": 18070.43052834,
+        "credito_devengado": 16311.38433465,
+        "credito_pagado": 16255.28417209
       },
       {
         "jurisdiccion_id": 50,
@@ -8445,9 +8445,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 87428.331421,
         "credito_vigente": 110092.34994,
-        "credito_comprometido": 101219.87823284,
-        "credito_devengado": 89492.1641278,
-        "credito_pagado": 86940.11770406
+        "credito_comprometido": 104079.38285238,
+        "credito_devengado": 89658.09993154,
+        "credito_pagado": 87528.72986764
       },
       {
         "jurisdiccion_id": 50,
@@ -8457,9 +8457,9 @@
         "programa_desc": "Acciones para la Sanidad Animal",
         "credito_presupuestado": 35770.781357,
         "credito_vigente": 43759.893307,
-        "credito_comprometido": 40707.85014944,
-        "credito_devengado": 37675.65647062,
-        "credito_pagado": 36194.54054431
+        "credito_comprometido": 42438.2729009,
+        "credito_devengado": 37679.39910823,
+        "credito_pagado": 36286.01040464
       },
       {
         "jurisdiccion_id": 50,
@@ -8469,9 +8469,9 @@
         "programa_desc": "Acciones para la Proteccion Vegetal",
         "credito_presupuestado": 30657.091669,
         "credito_vigente": 37320.950723,
-        "credito_comprometido": 34712.44483802,
-        "credito_devengado": 31815.10158099,
-        "credito_pagado": 30614.5895298
+        "credito_comprometido": 36073.10160589,
+        "credito_devengado": 31816.65324719,
+        "credito_pagado": 30802.23983839
       },
       {
         "jurisdiccion_id": 50,
@@ -8481,9 +8481,9 @@
         "programa_desc": "Acciones para la Inocuidad y Calidad Agroalimentaria",
         "credito_presupuestado": 51513.925005,
         "credito_vigente": 62834.857452,
-        "credito_comprometido": 58773.12851307,
-        "credito_devengado": 52433.28119272,
-        "credito_pagado": 50490.30024448
+        "credito_comprometido": 61022.09824444,
+        "credito_devengado": 52433.90217972,
+        "credito_pagado": 50551.09809166
       },
       {
         "jurisdiccion_id": 50,
@@ -8493,9 +8493,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 6910.395182,
         "credito_vigente": 7676.793032,
-        "credito_comprometido": 6454.16927189,
-        "credito_devengado": 6384.37860461,
-        "credito_pagado": 6372.40744739
+        "credito_comprometido": 6462.44612991,
+        "credito_devengado": 6401.8289308,
+        "credito_pagado": 6373.52535139
       },
       {
         "jurisdiccion_id": 50,
@@ -8505,9 +8505,9 @@
         "programa_desc": "Desarrollo y Aplicacion de la Tecnologia Minera",
         "credito_presupuestado": 2675.442708,
         "credito_vigente": 2699.791472,
-        "credito_comprometido": 2111.24881077,
-        "credito_devengado": 2011.75600839,
-        "credito_pagado": 2011.75600839
+        "credito_comprometido": 2111.80907254,
+        "credito_devengado": 2020.17027016,
+        "credito_pagado": 2020.17027016
       },
       {
         "jurisdiccion_id": 50,
@@ -8529,9 +8529,9 @@
         "programa_desc": "Prevencion Sismica",
         "credito_presupuestado": 1965.486487,
         "credito_vigente": 2162.489235,
-        "credito_comprometido": 1715.66894012,
-        "credito_devengado": 1706.61796472,
-        "credito_pagado": 1698.32196472
+        "credito_comprometido": 1716.82213592,
+        "credito_devengado": 1707.77116052,
+        "credito_pagado": 1699.47516052
       },
       {
         "jurisdiccion_id": 50,
@@ -8541,9 +8541,9 @@
         "programa_desc": "Control de Seguridad de Presas",
         "credito_presupuestado": 3031.0,
         "credito_vigente": 3489.54315,
-        "credito_comprometido": 3191.14540752,
-        "credito_devengado": 2825.86415686,
-        "credito_pagado": 2825.86415686
+        "credito_comprometido": 3197.07981399,
+        "credito_devengado": 2831.79856333,
+        "credito_pagado": 2831.55656333
       },
       {
         "jurisdiccion_id": 50,
@@ -8552,10 +8552,10 @@
         "programa_id": 1,
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 19483.732021,
-        "credito_vigente": 24136.656689,
+        "credito_vigente": 24102.040689,
         "credito_comprometido": 20128.20969407,
-        "credito_devengado": 19963.36344691,
-        "credito_pagado": 18836.80010131
+        "credito_devengado": 19965.61401824,
+        "credito_pagado": 18837.84155648
       },
       {
         "jurisdiccion_id": 50,
@@ -8564,10 +8564,10 @@
         "programa_id": 37,
         "programa_desc": "Fiscalizacion, Regulacion y Control del Servicio de Transporte Terrestre",
         "credito_presupuestado": 27192.050072,
-        "credito_vigente": 31854.756652,
-        "credito_comprometido": 27434.0888687,
-        "credito_devengado": 27052.26838669,
-        "credito_pagado": 26847.86935267
+        "credito_vigente": 31889.372652,
+        "credito_comprometido": 27442.52772265,
+        "credito_devengado": 27298.65602817,
+        "credito_pagado": 26856.30820662
       },
       {
         "jurisdiccion_id": 50,
@@ -8577,9 +8577,9 @@
         "programa_desc": "Control del Sistema Nacional de Aeropuertos",
         "credito_presupuestado": 10579.12405,
         "credito_vigente": 10365.193244,
-        "credito_comprometido": 9422.35060552,
-        "credito_devengado": 8125.84613882,
-        "credito_pagado": 8125.51896946
+        "credito_comprometido": 9423.41757103,
+        "credito_devengado": 8130.04055033,
+        "credito_pagado": 8128.97358482
       },
       {
         "jurisdiccion_id": 50,
@@ -8589,9 +8589,9 @@
         "programa_desc": "Regulacion, Fiscalizacion  y Administracion de la Aviacion Civil",
         "credito_presupuestado": 73967.0,
         "credito_vigente": 85298.081742,
-        "credito_comprometido": 64362.27486632,
-        "credito_devengado": 63032.88538545,
-        "credito_pagado": 63013.17740522
+        "credito_comprometido": 65243.07787716,
+        "credito_devengado": 63557.86489629,
+        "credito_pagado": 63042.26016218
       },
       {
         "jurisdiccion_id": 50,
@@ -8601,9 +8601,9 @@
         "programa_desc": "Investigacion de Accidentes y Promocion de la Seguridad",
         "credito_presupuestado": 11625.0,
         "credito_vigente": 11363.34,
-        "credito_comprometido": 9001.29893073,
-        "credito_devengado": 8880.62641151,
-        "credito_pagado": 8880.62641151
+        "credito_comprometido": 9032.32929231,
+        "credito_devengado": 8882.30854305,
+        "credito_pagado": 8880.65742494
       },
       {
         "jurisdiccion_id": 50,
@@ -8613,9 +8613,9 @@
         "programa_desc": "Regulacion, Control y Desarrollo de la Actividad e Infraestructura Portuaria y de Vias Navegables",
         "credito_presupuestado": 15843.000011,
         "credito_vigente": 18543.000011,
-        "credito_comprometido": 12165.43915228,
-        "credito_devengado": 11522.15915028,
-        "credito_pagado": 10795.83215028
+        "credito_comprometido": 14617.79003664,
+        "credito_devengado": 13974.51003464,
+        "credito_pagado": 11125.39515028
       },
       {
         "jurisdiccion_id": 50,
@@ -8636,10 +8636,10 @@
         "programa_id": 17,
         "programa_desc": "Regulacion del Transporte y Distribucion de Gas",
         "credito_presupuestado": 59856.0,
-        "credito_vigente": 67580.813564,
-        "credito_comprometido": 59889.31612692,
-        "credito_devengado": 58519.5434661,
-        "credito_pagado": 58496.76073868
+        "credito_vigente": 69561.075138,
+        "credito_comprometido": 59895.96788074,
+        "credito_devengado": 58528.20807638,
+        "credito_pagado": 58507.53422396
       },
       {
         "jurisdiccion_id": 50,
@@ -8648,10 +8648,10 @@
         "programa_id": 18,
         "programa_desc": "Regulacion y Contralor del Mercado Electrico",
         "credito_presupuestado": 20517.0,
-        "credito_vigente": 31349.13296,
+        "credito_vigente": 29368.871386,
         "credito_comprometido": 22445.39991102,
-        "credito_devengado": 22100.85446418,
-        "credito_pagado": 21489.12724651
+        "credito_devengado": 22216.71919698,
+        "credito_pagado": 22110.10291364
       },
       {
         "jurisdiccion_id": 80,
@@ -8662,8 +8662,8 @@
         "credito_presupuestado": 6409.742658,
         "credito_vigente": 7886.730074,
         "credito_comprometido": 7358.71999651,
-        "credito_devengado": 7142.26009556,
-        "credito_pagado": 7115.9159856
+        "credito_devengado": 7138.40475806,
+        "credito_pagado": 7138.40475806
       },
       {
         "jurisdiccion_id": 80,
@@ -8675,7 +8675,7 @@
         "credito_vigente": 2938.719798,
         "credito_comprometido": 2627.41444682,
         "credito_devengado": 2576.63884682,
-        "credito_pagado": 2481.9272156
+        "credito_pagado": 2576.63884682
       },
       {
         "jurisdiccion_id": 80,
@@ -8685,9 +8685,9 @@
         "programa_desc": "Atencion y Acompañamiento a Personas con Consumos Problematicos",
         "credito_presupuestado": 57751.945329,
         "credito_vigente": 78181.782756,
-        "credito_comprometido": 69819.16624798,
-        "credito_devengado": 69683.96054003,
-        "credito_pagado": 65029.24610336
+        "credito_comprometido": 71316.26411698,
+        "credito_devengado": 71181.05840903,
+        "credito_pagado": 69683.96054003
       },
       {
         "jurisdiccion_id": 80,
@@ -8697,9 +8697,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 97166.895509,
         "credito_vigente": 112607.327368,
-        "credito_comprometido": 91318.36020763,
-        "credito_devengado": 90869.24659087,
-        "credito_pagado": 87598.75555639
+        "credito_comprometido": 91403.68714619,
+        "credito_devengado": 90970.93301815,
+        "credito_pagado": 88785.32553774
       },
       {
         "jurisdiccion_id": 80,
@@ -8711,7 +8711,7 @@
         "credito_vigente": 13175.965996,
         "credito_comprometido": 11491.12166392,
         "credito_devengado": 11286.46747968,
-        "credito_pagado": 10955.77234146
+        "credito_pagado": 11286.46747968
       },
       {
         "jurisdiccion_id": 80,
@@ -8721,9 +8721,9 @@
         "programa_desc": "Actividades Comunes de la Unidad Gabinete de Asesores",
         "credito_presupuestado": 3755.426905,
         "credito_vigente": 5345.856262,
-        "credito_comprometido": 4634.82547121,
-        "credito_devengado": 4522.67310184,
-        "credito_pagado": 4372.73268032
+        "credito_comprometido": 4635.24816952,
+        "credito_devengado": 4523.6006136,
+        "credito_pagado": 4522.74571605
       },
       {
         "jurisdiccion_id": 80,
@@ -8733,9 +8733,9 @@
         "programa_desc": "Actividades Comunes a  las Politicas de Discapacidad",
         "credito_presupuestado": 20934.912238,
         "credito_vigente": 28382.054474,
-        "credito_comprometido": 19958.06203557,
-        "credito_devengado": 19248.84051234,
-        "credito_pagado": 19140.60540529
+        "credito_comprometido": 19963.31376863,
+        "credito_devengado": 19254.47399343,
+        "credito_pagado": 19242.28420935
       },
       {
         "jurisdiccion_id": 80,
@@ -8757,9 +8757,9 @@
         "programa_desc": "Abordaje de Curso de Vida",
         "credito_presupuestado": 28749.22253,
         "credito_vigente": 28393.117,
-        "credito_comprometido": 21197.33872082,
-        "credito_devengado": 15550.5701128,
-        "credito_pagado": 12912.61208722
+        "credito_comprometido": 21676.25132538,
+        "credito_devengado": 15551.25193836,
+        "credito_pagado": 13047.55252486
       },
       {
         "jurisdiccion_id": 80,
@@ -8770,8 +8770,8 @@
         "credito_presupuestado": 20029.833528,
         "credito_vigente": 43272.768008,
         "credito_comprometido": 33835.53605609,
-        "credito_devengado": 33825.43168045,
-        "credito_pagado": 32932.71306573
+        "credito_devengado": 33833.04807829,
+        "credito_pagado": 33833.04807829
       },
       {
         "jurisdiccion_id": 80,
@@ -8781,9 +8781,9 @@
         "programa_desc": "Prevencion y Control de Enfermedades Transmisible e Inmunoprevenibles",
         "credito_presupuestado": 304462.311436,
         "credito_vigente": 469214.633536,
-        "credito_comprometido": 385374.4243210601,
-        "credito_devengado": 368542.01743764,
-        "credito_pagado": 304563.54538844
+        "credito_comprometido": 401974.45932106,
+        "credito_devengado": 368545.97513136,
+        "credito_pagado": 304609.88089412
       },
       {
         "jurisdiccion_id": 80,
@@ -8793,9 +8793,9 @@
         "programa_desc": "Planificacion, Control, Regulacion, Estudios, Investigaciones y Fiscalizacion de la Politica de Salud",
         "credito_presupuestado": 7249.929882,
         "credito_vigente": 9701.446194,
-        "credito_comprometido": 8189.5416216,
-        "credito_devengado": 8183.50780395,
-        "credito_pagado": 7868.39168316
+        "credito_comprometido": 8191.34787392,
+        "credito_devengado": 8186.83147455,
+        "credito_pagado": 8181.31308357
       },
       {
         "jurisdiccion_id": 80,
@@ -8806,8 +8806,8 @@
         "credito_presupuestado": 62087.201568,
         "credito_vigente": 83043.909702,
         "credito_comprometido": 59330.64469675,
-        "credito_devengado": 57165.83930653,
-        "credito_pagado": 41830.93224906
+        "credito_devengado": 57166.05415077,
+        "credito_pagado": 41869.57031577
       },
       {
         "jurisdiccion_id": 80,
@@ -8818,8 +8818,8 @@
         "credito_presupuestado": 2531.535427,
         "credito_vigente": 2816.827745,
         "credito_comprometido": 2233.17227215,
-        "credito_devengado": 2220.5409735,
-        "credito_pagado": 2152.66897527
+        "credito_devengado": 2220.8711753,
+        "credito_pagado": 2220.8711753
       },
       {
         "jurisdiccion_id": 80,
@@ -8830,8 +8830,8 @@
         "credito_presupuestado": 28037.065831,
         "credito_vigente": 17642.254136,
         "credito_comprometido": 9754.88708028,
-        "credito_devengado": 6513.40472516,
-        "credito_pagado": 4449.02218015
+        "credito_devengado": 6513.69845586,
+        "credito_pagado": 4509.51738586
       },
       {
         "jurisdiccion_id": 80,
@@ -8841,9 +8841,9 @@
         "programa_desc": "Cobertura de Emergencias Sanitarias",
         "credito_presupuestado": 4125.9507,
         "credito_vigente": 5380.581676,
-        "credito_comprometido": 4343.49835078,
-        "credito_devengado": 4319.97787292,
-        "credito_pagado": 4175.95616298
+        "credito_comprometido": 4351.68275231,
+        "credito_devengado": 4328.71052322,
+        "credito_pagado": 4304.44612169
       },
       {
         "jurisdiccion_id": 80,
@@ -8853,9 +8853,9 @@
         "programa_desc": "Acceso a Medicamentos, Insumos y Tecnologia Medica",
         "credito_presupuestado": 181633.752193,
         "credito_vigente": 214861.74818,
-        "credito_comprometido": 163958.53147767,
-        "credito_devengado": 140448.14213129,
-        "credito_pagado": 134918.41133353
+        "credito_comprometido": 167420.70760901,
+        "credito_devengado": 144918.88563163,
+        "credito_pagado": 138619.4786621
       },
       {
         "jurisdiccion_id": 80,
@@ -8877,9 +8877,9 @@
         "programa_desc": "Prevencion y Control de Enfermedades Endemicas",
         "credito_presupuestado": 12071.858517,
         "credito_vigente": 11442.007684,
-        "credito_comprometido": 8850.92611765,
-        "credito_devengado": 8417.30857453,
-        "credito_pagado": 7807.63801407
+        "credito_comprometido": 8854.35302317,
+        "credito_devengado": 8421.51575317,
+        "credito_pagado": 7984.72847569
       },
       {
         "jurisdiccion_id": 80,
@@ -8890,8 +8890,8 @@
         "credito_presupuestado": 145.948234,
         "credito_vigente": 1698.630152,
         "credito_comprometido": 771.16807908,
-        "credito_devengado": 758.84200413,
-        "credito_pagado": 712.23854185
+        "credito_devengado": 759.29363958,
+        "credito_pagado": 759.29363958
       },
       {
         "jurisdiccion_id": 80,
@@ -8902,8 +8902,8 @@
         "credito_presupuestado": 490.62411,
         "credito_vigente": 1646.65484,
         "credito_comprometido": 1299.81660667,
-        "credito_devengado": 1291.83243569,
-        "credito_pagado": 1225.84630914
+        "credito_devengado": 1292.10593167,
+        "credito_pagado": 1292.10593167
       },
       {
         "jurisdiccion_id": 80,
@@ -8914,8 +8914,8 @@
         "credito_presupuestado": 56399.47705,
         "credito_vigente": 65312.660126,
         "credito_comprometido": 37629.03885453,
-        "credito_devengado": 37479.8772735,
-        "credito_pagado": 33312.94245084
+        "credito_devengado": 37480.23882173,
+        "credito_pagado": 34330.74388179
       },
       {
         "jurisdiccion_id": 80,
@@ -8926,8 +8926,8 @@
         "credito_presupuestado": 3782.075466,
         "credito_vigente": 4590.83127,
         "credito_comprometido": 2816.5126759,
-        "credito_devengado": 2814.90740311,
-        "credito_pagado": 2747.91750573
+        "credito_devengado": 2815.22653531,
+        "credito_pagado": 2815.22653531
       },
       {
         "jurisdiccion_id": 80,
@@ -8937,9 +8937,9 @@
         "programa_desc": "Cobertura Sanitaria Compensatoria",
         "credito_presupuestado": 107167.434668,
         "credito_vigente": 285503.275869,
-        "credito_comprometido": 209682.70432116,
-        "credito_devengado": 203419.76519519,
-        "credito_pagado": 191839.2176995
+        "credito_comprometido": 216101.53362154,
+        "credito_devengado": 206644.07436082,
+        "credito_pagado": 193017.38120147
       },
       {
         "jurisdiccion_id": 80,
@@ -8949,9 +8949,9 @@
         "programa_desc": "Investigacion, Prevencion, Deteccion Temprana y Tratamiento del Cancer",
         "credito_presupuestado": 15061.028446,
         "credito_vigente": 16693.856736,
-        "credito_comprometido": 9325.48280334,
-        "credito_devengado": 9281.94172042,
-        "credito_pagado": 9217.44240047
+        "credito_comprometido": 9328.92735433,
+        "credito_devengado": 9285.7246392,
+        "credito_pagado": 9282.28008821
       },
       {
         "jurisdiccion_id": 80,
@@ -8961,9 +8961,9 @@
         "programa_desc": "Acciones de Integracion de Personas con Discapacidad",
         "credito_presupuestado": 3130.400467,
         "credito_vigente": 2590.341695,
-        "credito_comprometido": 1084.26914155,
-        "credito_devengado": 1083.6818734,
-        "credito_pagado": 1052.27543522
+        "credito_comprometido": 1101.86154155,
+        "credito_devengado": 1101.86154155,
+        "credito_pagado": 1072.6238035
       },
       {
         "jurisdiccion_id": 80,
@@ -8986,8 +8986,8 @@
         "credito_presupuestado": 4038947.928931,
         "credito_vigente": 5152341.612969,
         "credito_comprometido": 4509990.1937027,
-        "credito_devengado": 4503778.98047366,
-        "credito_pagado": 4503589.76610166
+        "credito_devengado": 4503779.76295816,
+        "credito_pagado": 4503779.76295816
       },
       {
         "jurisdiccion_id": 80,
@@ -8997,9 +8997,9 @@
         "programa_desc": "Atencion Medica a los Beneficiarios de Pensiones no Contributivas",
         "credito_presupuestado": 1141482.830022,
         "credito_vigente": 1208345.4738049998,
-        "credito_comprometido": 771703.21262913,
-        "credito_devengado": 763348.03734291,
-        "credito_pagado": 718706.7460762
+        "credito_comprometido": 779700.94120593,
+        "credito_devengado": 770863.6873793299,
+        "credito_pagado": 731346.19084595
       },
       {
         "jurisdiccion_id": 80,
@@ -9010,8 +9010,8 @@
         "credito_presupuestado": 6251.360797,
         "credito_vigente": 5047.399769,
         "credito_comprometido": 4230.02859442,
-        "credito_devengado": 4216.70628853,
-        "credito_pagado": 4035.30837552
+        "credito_devengado": 4217.5561913,
+        "credito_pagado": 4217.5561913
       },
       {
         "jurisdiccion_id": 80,
@@ -9033,9 +9033,9 @@
         "programa_desc": "Control y Fiscalizacion de Medicamentos, Alimentos, Productos Medicos, Cosmeticos y Productos de Uso Domestico",
         "credito_presupuestado": 48504.0,
         "credito_vigente": 68096.464698,
-        "credito_comprometido": 51188.83619076,
-        "credito_devengado": 46452.37727276,
-        "credito_pagado": 45268.11659213
+        "credito_comprometido": 51399.3939472,
+        "credito_devengado": 46702.14923761,
+        "credito_pagado": 46556.84014296
       },
       {
         "jurisdiccion_id": 80,
@@ -9045,9 +9045,9 @@
         "programa_desc": "Regulacion de la Ablacion e Implantes",
         "credito_presupuestado": 45823.0,
         "credito_vigente": 56138.162804,
-        "credito_comprometido": 47166.75831553,
-        "credito_devengado": 43138.62872014,
-        "credito_pagado": 41795.4863539
+        "credito_comprometido": 53873.88318336,
+        "credito_devengado": 49985.81982927,
+        "credito_pagado": 41804.90059939
       },
       {
         "jurisdiccion_id": 80,
@@ -9057,9 +9057,9 @@
         "programa_desc": "Prevencion, Control e Investigacion de Patologias en Salud",
         "credito_presupuestado": 51953.0,
         "credito_vigente": 64058.802968,
-        "credito_comprometido": 54299.32951043,
-        "credito_devengado": 50625.42734951,
-        "credito_pagado": 49137.05444606
+        "credito_comprometido": 54319.23381827,
+        "credito_devengado": 50773.06227219,
+        "credito_pagado": 50456.74545326
       },
       {
         "jurisdiccion_id": 80,
@@ -9081,9 +9081,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 35846.674697,
         "credito_vigente": 48304.943346,
-        "credito_comprometido": 42837.99171873,
-        "credito_devengado": 37960.30738899,
-        "credito_pagado": 37235.29555237
+        "credito_comprometido": 42868.32979878,
+        "credito_devengado": 38008.95657731,
+        "credito_pagado": 37283.97586066
       },
       {
         "jurisdiccion_id": 80,
@@ -9105,9 +9105,9 @@
         "programa_desc": "Asistencia Financiera a Agentes del Seguro de Salud",
         "credito_presupuestado": 82545.601863,
         "credito_vigente": 80240.9708,
-        "credito_comprometido": 57256.12693749,
-        "credito_devengado": 55919.09458189,
-        "credito_pagado": 55607.7066319
+        "credito_comprometido": 57278.77807549,
+        "credito_devengado": 56327.61531989,
+        "credito_pagado": 56016.2273699
       },
       {
         "jurisdiccion_id": 80,
@@ -9129,8 +9129,8 @@
         "programa_desc": "Asistencia para la Salud Mental y Consumos Problematicos",
         "credito_presupuestado": 19391.42124,
         "credito_vigente": 19695.463737,
-        "credito_comprometido": 15814.62361877,
-        "credito_devengado": 15371.7028343,
+        "credito_comprometido": 15847.04372975,
+        "credito_devengado": 15730.16235157,
         "credito_pagado": 15361.9816599
       },
       {
@@ -9142,8 +9142,8 @@
         "credito_presupuestado": 47380.33408,
         "credito_vigente": 48204.936669,
         "credito_comprometido": 34156.0997188,
-        "credito_devengado": 32939.5874573,
-        "credito_pagado": 32424.32645691
+        "credito_devengado": 32947.2981323,
+        "credito_pagado": 32939.5874573
       },
       {
         "jurisdiccion_id": 80,
@@ -9153,9 +9153,9 @@
         "programa_desc": "Atencion Sanitaria para la Comunidad",
         "credito_presupuestado": 216174.733089,
         "credito_vigente": 273435.889501,
-        "credito_comprometido": 244960.77294285,
-        "credito_devengado": 241266.72239053,
-        "credito_pagado": 237244.87089293
+        "credito_comprometido": 245223.38033065,
+        "credito_devengado": 242691.10931914,
+        "credito_pagado": 239340.8634778
       },
       {
         "jurisdiccion_id": 80,
@@ -9165,9 +9165,9 @@
         "programa_desc": "Asistencia Especializada en Problematicas de Salud Mental y Discapacidad Intelectual",
         "credito_presupuestado": 38680.62778,
         "credito_vigente": 45356.004384,
-        "credito_comprometido": 34756.83033255,
-        "credito_devengado": 33389.01393602,
-        "credito_pagado": 33066.13368046
+        "credito_comprometido": 34756.86730095,
+        "credito_devengado": 33599.56379891,
+        "credito_pagado": 33355.74045801
       },
       {
         "jurisdiccion_id": 80,
@@ -9177,9 +9177,9 @@
         "programa_desc": "Atencion a Personas con Discapacidades Psicofisicas",
         "credito_presupuestado": 15954.849851,
         "credito_vigente": 19306.876133,
-        "credito_comprometido": 14959.04436009,
-        "credito_devengado": 14887.81050273,
-        "credito_pagado": 14873.11799763
+        "credito_comprometido": 15107.43733567,
+        "credito_devengado": 15038.87380331,
+        "credito_pagado": 15021.23347384
       },
       {
         "jurisdiccion_id": 88,
@@ -9189,8 +9189,8 @@
         "programa_desc": "Investigacion de la Flora, Fauna y Gea",
         "credito_presupuestado": 10016.0,
         "credito_vigente": 12149.88,
-        "credito_comprometido": 10174.94498989,
-        "credito_devengado": 10142.04797636,
+        "credito_comprometido": 10209.71841889,
+        "credito_devengado": 10143.1927312,
         "credito_pagado": 10140.95132089
       },
       {
@@ -9201,9 +9201,9 @@
         "programa_desc": "Asistencia a la Actividad Cooperativa y Mutual",
         "credito_presupuestado": 18871.041046,
         "credito_vigente": 20358.14824,
-        "credito_comprometido": 16359.61557266,
-        "credito_devengado": 15758.49102971,
-        "credito_pagado": 14323.15191241
+        "credito_comprometido": 16724.77117053,
+        "credito_devengado": 16134.66383996,
+        "credito_pagado": 14417.51824437
       },
       {
         "jurisdiccion_id": 88,
@@ -9225,9 +9225,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 116232.648748,
         "credito_vigente": 136048.588979,
-        "credito_comprometido": 123599.23012104,
-        "credito_devengado": 105903.53577554,
-        "credito_pagado": 102185.36371054
+        "credito_comprometido": 123666.78299807,
+        "credito_devengado": 105968.09785257,
+        "credito_pagado": 102239.32564823
       },
       {
         "jurisdiccion_id": 88,
@@ -9237,8 +9237,8 @@
         "programa_desc": "Politicas Alimentarias",
         "credito_presupuestado": 2293777.940529,
         "credito_vigente": 3037171.914013,
-        "credito_comprometido": 2670230.26684323,
-        "credito_devengado": 2670230.26684323,
+        "credito_comprometido": 2745297.89574823,
+        "credito_devengado": 2745297.89574823,
         "credito_pagado": 2668459.80542824
       },
       {
@@ -9285,9 +9285,9 @@
         "programa_desc": "Promocion y Asistencia a Espacios de Primera Infancia",
         "credito_presupuestado": 15351.268887,
         "credito_vigente": 18101.268887,
-        "credito_comprometido": 3503.70842807,
-        "credito_devengado": 3503.70842807,
-        "credito_pagado": 3306.75990977
+        "credito_comprometido": 3738.03509295,
+        "credito_devengado": 3738.03509295,
+        "credito_pagado": 3374.03800125
       },
       {
         "jurisdiccion_id": 88,
@@ -9297,7 +9297,7 @@
         "programa_desc": "Acciones de Abordaje Integral Comunitaria",
         "credito_presupuestado": 3581.64376,
         "credito_vigente": 7456.967869,
-        "credito_comprometido": 5440.7169234,
+        "credito_comprometido": 5767.3819234,
         "credito_devengado": 4656.5005414,
         "credito_pagado": 4294.1735414
       },
@@ -9321,9 +9321,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 38839.921815,
         "credito_vigente": 41576.122949,
-        "credito_comprometido": 25241.22001149,
-        "credito_devengado": 24806.49347445,
-        "credito_pagado": 24186.62354025
+        "credito_comprometido": 25310.79902955,
+        "credito_devengado": 24876.07249251,
+        "credito_pagado": 24257.46590736
       },
       {
         "jurisdiccion_id": 88,
@@ -9333,9 +9333,9 @@
         "programa_desc": "Desarrollo de la Educacion Superior",
         "credito_presupuestado": 4872016.183121,
         "credito_vigente": 6209152.043614,
-        "credito_comprometido": 5305286.4768192,
-        "credito_devengado": 5305262.77214807,
-        "credito_pagado": 5261308.7224413
+        "credito_comprometido": 5311844.2539872,
+        "credito_devengado": 5311820.54931607,
+        "credito_pagado": 5267514.09795043
       },
       {
         "jurisdiccion_id": 88,
@@ -9357,9 +9357,9 @@
         "programa_desc": "Cooperacion e Integracion Educativa Internacional",
         "credito_presupuestado": 1590.652033,
         "credito_vigente": 1941.830236,
-        "credito_comprometido": 1253.50235473,
-        "credito_devengado": 1249.24092168,
-        "credito_pagado": 1205.27401267
+        "credito_comprometido": 1253.52349652,
+        "credito_devengado": 1249.26206347,
+        "credito_pagado": 1205.29515446
       },
       {
         "jurisdiccion_id": 88,
@@ -9395,7 +9395,7 @@
         "credito_vigente": 19320.281624,
         "credito_comprometido": 13555.37065365,
         "credito_devengado": 13538.69709003,
-        "credito_pagado": 10902.97462422
+        "credito_pagado": 10905.60762183
       },
       {
         "jurisdiccion_id": 88,
@@ -9405,8 +9405,8 @@
         "programa_desc": "Plan Nacional de Alfabetizacion",
         "credito_presupuestado": 580851.7611509999,
         "credito_vigente": 601576.246925,
-        "credito_comprometido": 467075.57499488,
-        "credito_devengado": 466316.03253419,
+        "credito_comprometido": 467091.68599488,
+        "credito_devengado": 466332.14353419,
         "credito_pagado": 458581.19070092
       },
       {
@@ -9431,7 +9431,7 @@
         "credito_vigente": 323313.625813,
         "credito_comprometido": 248888.28073274,
         "credito_devengado": 248888.28073274,
-        "credito_pagado": 248691.05969266
+        "credito_pagado": 248701.86717266
       },
       {
         "jurisdiccion_id": 88,
@@ -9455,7 +9455,7 @@
         "credito_vigente": 610.48301,
         "credito_comprometido": 478.09756433,
         "credito_devengado": 477.67247433,
-        "credito_pagado": 465.40163647
+        "credito_pagado": 477.67247433
       },
       {
         "jurisdiccion_id": 88,
@@ -9467,7 +9467,7 @@
         "credito_vigente": 7122.283673,
         "credito_comprometido": 5445.57268659,
         "credito_devengado": 5354.11808802,
-        "credito_pagado": 5143.22441225
+        "credito_pagado": 5320.38288802
       },
       {
         "jurisdiccion_id": 88,
@@ -9477,9 +9477,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 50810.304503,
         "credito_vigente": 211232.416526,
-        "credito_comprometido": 191723.76041152,
-        "credito_devengado": 190343.68042027,
-        "credito_pagado": 158527.95605124
+        "credito_comprometido": 191741.72077791,
+        "credito_devengado": 190361.64078666,
+        "credito_pagado": 158531.47961776
       },
       {
         "jurisdiccion_id": 88,
@@ -9489,8 +9489,8 @@
         "programa_desc": "Acciones de Empleo",
         "credito_presupuestado": 789925.992601,
         "credito_vigente": 725931.525511,
-        "credito_comprometido": 486108.00102048,
-        "credito_devengado": 485986.56839706,
+        "credito_comprometido": 493052.67682712,
+        "credito_devengado": 492931.2442037,
         "credito_pagado": 485872.00892303
       },
       {
@@ -9537,8 +9537,8 @@
         "programa_desc": "Acciones de Capacitacion Laboral",
         "credito_presupuestado": 42527.67942,
         "credito_vigente": 41961.63688,
-        "credito_comprometido": 9794.45119851,
-        "credito_devengado": 9657.27703818,
+        "credito_comprometido": 10909.52676715,
+        "credito_devengado": 10772.35260682,
         "credito_pagado": 9528.99157417
       },
       {
@@ -9549,9 +9549,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 10255.28,
         "credito_vigente": 18613.82,
-        "credito_comprometido": 13941.61039911,
-        "credito_devengado": 13700.8197523,
-        "credito_pagado": 13242.57533722
+        "credito_comprometido": 13946.56212611,
+        "credito_devengado": 13705.7714793,
+        "credito_pagado": 13249.4258209
       },
       {
         "jurisdiccion_id": 88,
@@ -9561,9 +9561,9 @@
         "programa_desc": "Apoyo al Desarrollo Integral de la Educacion, el Empleo  y la Proteccion Social",
         "credito_presupuestado": 9972.72,
         "credito_vigente": 52596.160452,
-        "credito_comprometido": 12030.60745932,
-        "credito_devengado": 11971.83669447,
-        "credito_pagado": 11853.34893744
+        "credito_comprometido": 12030.67617361,
+        "credito_devengado": 11971.90540876,
+        "credito_pagado": 11853.41765173
       },
       {
         "jurisdiccion_id": 88,
@@ -9574,8 +9574,8 @@
         "credito_presupuestado": 5621.0,
         "credito_vigente": 6423.276577,
         "credito_comprometido": 5945.71582014,
-        "credito_devengado": 5488.92370661,
-        "credito_pagado": 5276.99936641
+        "credito_devengado": 5494.91795504,
+        "credito_pagado": 5286.89818036
       },
       {
         "jurisdiccion_id": 88,
@@ -9585,9 +9585,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 1412265.986346,
         "credito_vigente": 1632285.986346,
-        "credito_comprometido": 1324415.90422829,
-        "credito_devengado": 1316076.61937703,
-        "credito_pagado": 1292901.51854328
+        "credito_comprometido": 1356191.6067448,
+        "credito_devengado": 1348273.1648885,
+        "credito_pagado": 1298653.63312176
       },
       {
         "jurisdiccion_id": 88,
@@ -9597,9 +9597,9 @@
         "programa_desc": "Prestaciones Previsionales",
         "credito_presupuestado": 52748936.114251,
         "credito_vigente": 61433436.081176996,
-        "credito_comprometido": 53451414.52664206,
-        "credito_devengado": 53450257.67537329,
-        "credito_pagado": 53358083.53965039
+        "credito_comprometido": 53595532.31248097,
+        "credito_devengado": 53594270.83858535,
+        "credito_pagado": 53430142.060523316
       },
       {
         "jurisdiccion_id": 88,
@@ -9609,9 +9609,9 @@
         "programa_desc": "Complementos a las Prestaciones Previsionales",
         "credito_presupuestado": 2957989.084091,
         "credito_vigente": 2966969.0840910003,
-        "credito_comprometido": 2710146.78710682,
-        "credito_devengado": 2709973.8264564,
-        "credito_pagado": 2709844.3672368
+        "credito_comprometido": 2710963.46307886,
+        "credito_devengado": 2710963.46307886,
+        "credito_pagado": 2709876.40106845
       },
       {
         "jurisdiccion_id": 88,
@@ -9621,9 +9621,9 @@
         "programa_desc": "Seguro de Desempleo",
         "credito_presupuestado": 363257.590214,
         "credito_vigente": 509257.590214,
-        "credito_comprometido": 460303.91622516,
-        "credito_devengado": 455242.1526626,
-        "credito_pagado": 452527.02526694
+        "credito_comprometido": 460190.06158175,
+        "credito_devengado": 455128.29801919,
+        "credito_pagado": 452413.17062353
       },
       {
         "jurisdiccion_id": 88,
@@ -9633,9 +9633,9 @@
         "programa_desc": "Asignaciones Familiares",
         "credito_presupuestado": 10152516.013276,
         "credito_vigente": 12084016.013276,
-        "credito_comprometido": 10763775.40285275,
-        "credito_devengado": 10763769.34151988,
-        "credito_pagado": 10679849.697568191
+        "credito_comprometido": 10787687.74299608,
+        "credito_devengado": 10787684.45054068,
+        "credito_pagado": 10734629.30891957
       },
       {
         "jurisdiccion_id": 88,
@@ -9645,9 +9645,9 @@
         "programa_desc": "Atencion Ex-Cajas Provinciales",
         "credito_presupuestado": 1920828.079576,
         "credito_vigente": 2198828.079576,
-        "credito_comprometido": 1840700.6448118999,
-        "credito_devengado": 1840700.6446119,
-        "credito_pagado": 1840400.02815185
+        "credito_comprometido": 1854006.22734226,
+        "credito_devengado": 1840700.6448118999,
+        "credito_pagado": 1840467.9116473598
       },
       {
         "jurisdiccion_id": 88,
@@ -9657,9 +9657,9 @@
         "programa_desc": "Atencion Pensiones Ex-Combatientes y Regimen Reparatorio Ley Nº26.913",
         "credito_presupuestado": 374777.412159,
         "credito_vigente": 428777.412159,
-        "credito_comprometido": 363342.39655154,
-        "credito_devengado": 363334.35716662,
-        "credito_pagado": 359711.99891122
+        "credito_comprometido": 363343.02098953,
+        "credito_devengado": 363343.02098953,
+        "credito_pagado": 359714.55747506
       },
       {
         "jurisdiccion_id": 88,
@@ -9669,9 +9669,9 @@
         "programa_desc": "Pension Universal para el Adulto Mayor",
         "credito_presupuestado": 981674.734207,
         "credito_vigente": 984774.734207,
-        "credito_comprometido": 827929.91286286,
+        "credito_comprometido": 828979.04579813,
         "credito_devengado": 827929.91286286,
-        "credito_pagado": 827383.40723519
+        "credito_pagado": 827694.2960998199
       },
       {
         "jurisdiccion_id": 88,
@@ -9681,9 +9681,9 @@
         "programa_desc": "Pensiones No Contributivas (Decreto N° 746/2017)",
         "credito_presupuestado": 1280885.11262,
         "credito_vigente": 1460885.11262,
-        "credito_comprometido": 1268366.62987397,
-        "credito_devengado": 1268308.61267695,
-        "credito_pagado": 1267616.3507375
+        "credito_comprometido": 1268634.02016383,
+        "credito_devengado": 1268366.62987397,
+        "credito_pagado": 1267950.1978704599
       },
       {
         "jurisdiccion_id": 88,
@@ -9705,8 +9705,8 @@
         "programa_desc": "Transferencias y Contribuciones a la Seguridad Social y Organismos Descentralizados",
         "credito_presupuestado": 2120757.67981,
         "credito_vigente": 2758737.67981,
-        "credito_comprometido": 2202697.84649255,
-        "credito_devengado": 2187370.45906906,
+        "credito_comprometido": 2485083.85704171,
+        "credito_devengado": 2206757.2738400903,
         "credito_pagado": 2186006.22506743
       },
       {
@@ -9717,9 +9717,9 @@
         "programa_desc": "Fiscalizacion Cumplimiento de la Ley de Riesgos del Trabajo",
         "credito_presupuestado": 14822.0,
         "credito_vigente": 16828.58,
-        "credito_comprometido": 16470.62958587,
-        "credito_devengado": 14749.19524709,
-        "credito_pagado": 14090.81543706
+        "credito_comprometido": 16513.30479364,
+        "credito_devengado": 14791.87045486,
+        "credito_pagado": 14102.37774658
       },
       {
         "jurisdiccion_id": 89,
@@ -9729,9 +9729,9 @@
         "programa_desc": "Actividades Centrales",
         "credito_presupuestado": 6388.622949,
         "credito_vigente": 6755.773247,
-        "credito_comprometido": 5960.36753305,
-        "credito_devengado": 5766.89337508,
-        "credito_pagado": 5507.73366506
+        "credito_comprometido": 5960.51037905,
+        "credito_devengado": 5813.82872972,
+        "credito_pagado": 5529.39020356
       },
       {
         "jurisdiccion_id": 89,
@@ -9755,7 +9755,7 @@
         "credito_vigente": 7003.129757,
         "credito_comprometido": 6322.67459519,
         "credito_devengado": 6295.50731694,
-        "credito_pagado": 6171.63334002
+        "credito_pagado": 6172.24159905
       },
       {
         "jurisdiccion_id": 89,
@@ -9767,7 +9767,7 @@
         "credito_vigente": 991.183499,
         "credito_comprometido": 920.19275671,
         "credito_devengado": 879.35907809,
-        "credito_pagado": 858.91469203
+        "credito_pagado": 866.83820044
       },
       {
         "jurisdiccion_id": 90,
@@ -9777,9 +9777,9 @@
         "programa_desc": "Deudas Directas de la Administracion Central",
         "credito_presupuestado": 14118044.18889,
         "credito_vigente": 18221057.194681,
-        "credito_comprometido": 15116309.55870364,
-        "credito_devengado": 15116309.55870364,
-        "credito_pagado": 15089639.22761853
+        "credito_comprometido": 15162100.09576529,
+        "credito_devengado": 15162100.09576529,
+        "credito_pagado": 15089641.10988092
       },
       {
         "jurisdiccion_id": 91,
@@ -9789,8 +9789,8 @@
         "programa_desc": "Asistencia Financiera a Empresas Publicas y Otros Entes dependientes de la Jefatura de Gabinete de Ministros",
         "credito_presupuestado": 6847.0,
         "credito_vigente": 6847.0,
-        "credito_comprometido": 683.0,
-        "credito_devengado": 683.0,
+        "credito_comprometido": 1359.0,
+        "credito_devengado": 1359.0,
         "credito_pagado": 345.0
       },
       {
@@ -9813,9 +9813,9 @@
         "programa_desc": "Asistencia Financiera a Empresas Publicas y Otros Entes dependientes de la Secretaria de Comunicacion y Prensa",
         "credito_presupuestado": 63983.4,
         "credito_vigente": 84625.606275,
-        "credito_comprometido": 65617.97333865,
-        "credito_devengado": 65617.97333865,
-        "credito_pagado": 64740.29934365
+        "credito_comprometido": 71411.67065365,
+        "credito_devengado": 71411.67065365,
+        "credito_pagado": 71286.50634365
       },
       {
         "jurisdiccion_id": 91,
@@ -9837,9 +9837,9 @@
         "programa_desc": "Asistencia Financiera a Empresas Publicas y Otros Entes del Ministerio de Economia",
         "credito_presupuestado": 82002.0,
         "credito_vigente": 82002.0,
-        "credito_comprometido": 36194.59364,
-        "credito_devengado": 36194.59364,
-        "credito_pagado": 32699.211624
+        "credito_comprometido": 37394.59364,
+        "credito_devengado": 37394.59364,
+        "credito_pagado": 35294.59364
       },
       {
         "jurisdiccion_id": 91,
@@ -9861,9 +9861,9 @@
         "programa_desc": "Asistencia Financiera a Empresas Publicas y Otros Entes de la Secretaria de Energia",
         "credito_presupuestado": 2039715.4,
         "credito_vigente": 1186677.4511799999,
-        "credito_comprometido": 1017476.410938,
-        "credito_devengado": 1017476.410938,
-        "credito_pagado": 977476.410938
+        "credito_comprometido": 1039461.414617,
+        "credito_devengado": 1039461.414617,
+        "credito_pagado": 988222.410938
       },
       {
         "jurisdiccion_id": 91,
@@ -9899,7 +9899,7 @@
         "credito_vigente": 1785019.0,
         "credito_comprometido": 1444783.12572689,
         "credito_devengado": 1444783.12572689,
-        "credito_pagado": 1302594.71141189
+        "credito_pagado": 1304118.4725128901
       },
       {
         "jurisdiccion_id": 91,
@@ -9921,9 +9921,9 @@
         "programa_desc": "Atencion Servicios Financieros y Gastos Judiciales",
         "credito_presupuestado": 12067.0,
         "credito_vigente": 12073.204016,
-        "credito_comprometido": 496.97173546,
-        "credito_devengado": 462.43519226,
-        "credito_pagado": 431.23338226
+        "credito_comprometido": 497.52410446,
+        "credito_devengado": 462.98756126,
+        "credito_pagado": 431.78575126
       },
       {
         "jurisdiccion_id": 91,
@@ -9964,11 +9964,11 @@
     ]
   },
   "latest_snapshot": {
-    "cutoff": "2026-12-02",
+    "cutoff": "2026-12-08",
     "execution": [
       {
         "name": "Administración Nacional",
-        "current": 168043841.77597302,
+        "current": 168043841.775973,
         "months": [
           {
             "month": 1,
@@ -10032,13 +10032,13 @@
           },
           {
             "month": 11,
-            "accrued": 14110888.36827389,
+            "accrued": 14110888.242530009,
             "real": null,
             "partial": false
           },
           {
             "month": 12,
-            "accrued": 422535.01239897,
+            "accrued": 952713.1155483101,
             "real": null,
             "partial": true
           }
@@ -10110,13 +10110,13 @@
           },
           {
             "month": 11,
-            "accrued": 76034.21397777999,
+            "accrued": 76034.0882339,
             "real": null,
             "partial": false
           },
           {
             "month": 12,
-            "accrued": 7952.47214938,
+            "accrued": 10078.87533649,
             "real": null,
             "partial": true
           }
@@ -10272,7 +10272,7 @@
           },
           {
             "month": 12,
-            "accrued": 264.23580995000003,
+            "accrued": 11936.530827889997,
             "real": null,
             "partial": true
           }
@@ -10350,7 +10350,7 @@
           },
           {
             "month": 12,
-            "accrued": 31581.74239713,
+            "accrued": 34379.38848811,
             "real": null,
             "partial": true
           }
@@ -10428,7 +10428,7 @@
           },
           {
             "month": 12,
-            "accrued": 11202.43398244,
+            "accrued": 13754.932989919998,
             "real": null,
             "partial": true
           }
@@ -10506,7 +10506,7 @@
           },
           {
             "month": 12,
-            "accrued": 11918.810620329998,
+            "accrued": 16583.895312959998,
             "real": null,
             "partial": true
           }
@@ -10584,7 +10584,7 @@
           },
           {
             "month": 12,
-            "accrued": 0.0,
+            "accrued": 319.19656832000004,
             "real": null,
             "partial": true
           }
@@ -10662,7 +10662,7 @@
           },
           {
             "month": 12,
-            "accrued": 6.42151542,
+            "accrued": 27429.446313099997,
             "real": null,
             "partial": true
           }
@@ -10740,7 +10740,7 @@
           },
           {
             "month": 12,
-            "accrued": 30432.930366480003,
+            "accrued": 52261.16936783,
             "real": null,
             "partial": true
           }
@@ -10818,7 +10818,7 @@
           },
           {
             "month": 12,
-            "accrued": 19992.356995309998,
+            "accrued": 38624.321735549995,
             "real": null,
             "partial": true
           }
@@ -10896,7 +10896,7 @@
           },
           {
             "month": 12,
-            "accrued": 29583.33241923,
+            "accrued": 54559.04595139,
             "real": null,
             "partial": true
           }
@@ -10974,7 +10974,7 @@
           },
           {
             "month": 12,
-            "accrued": 22568.2711039,
+            "accrued": 49288.76094471,
             "real": null,
             "partial": true
           }
@@ -11052,7 +11052,7 @@
           },
           {
             "month": 12,
-            "accrued": 82458.97041925,
+            "accrued": 393431.7913126,
             "real": null,
             "partial": true
           }
@@ -11130,7 +11130,7 @@
           },
           {
             "month": 12,
-            "accrued": 11.15684308,
+            "accrued": 58.09219772,
             "real": null,
             "partial": true
           }
@@ -11208,7 +11208,7 @@
           },
           {
             "month": 12,
-            "accrued": 28826.2854588,
+            "accrued": 74616.82252044999,
             "real": null,
             "partial": true
           }
@@ -11286,7 +11286,7 @@
           },
           {
             "month": 12,
-            "accrued": 145712.38313509998,
+            "accrued": 175367.6364981,
             "real": null,
             "partial": true
           }
@@ -11298,19 +11298,19 @@
   "method": "Enero–octubre completo. Cada flujo mensual se ajusta por IPC observado antes de acumular. Las comparaciones interanuales corresponden a funciones; los programas conservan su identificación oficial de 2026.",
   "sources": [
     {
-      "path": "nacion/data/execution-sources/2026-12-02/credito-mensual-2026.zip",
+      "path": "nacion/data/execution-sources/2026-12-08/credito-mensual-2026.zip",
       "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-mensual-2026.zip",
-      "sha256": "09cc0754203a697e35f2373bb7c726e8b7e767288081bb7b627e35f768a9a3c3"
+      "sha256": "490cfba1ef2bd32bfa8f9ed713d098558e25a60a96cd15f3a9032672fc761e05"
     },
     {
-      "path": "nacion/data/execution-sources/2026-12-02/credito-anual-2026.zip",
+      "path": "nacion/data/execution-sources/2026-12-08/credito-anual-2026.zip",
       "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
-      "sha256": "10a906d8e0c8a9c9bdcee35cc98d43b3a845c071cdc135c04b1b2696e1bbbc4a"
+      "sha256": "c7b44ed6a0082a840e41db1c1b89cb7e3623b90461d80448fb7cd55afa003db6"
     },
     {
-      "path": "nacion/data/execution-sources/2026-12-02/totales-de-presupuesto.zip",
+      "path": "nacion/data/execution-sources/2026-12-08/totales-de-presupuesto.zip",
       "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/totales-de-presupuesto.zip",
-      "sha256": "264faa6aae518350ab2d58f57cef59b128fe01163500ee86f4f1358ce422df0a"
+      "sha256": "4ae28869779abc8ced0008b9da61d6776dfc6c6592b3ae0d5ceb4667935b8d66"
     },
     {
       "path": "nacion/data/gestion/gasto_mensual_funcion.json",

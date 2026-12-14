@@ -65,7 +65,7 @@ class NationalReportsTest(unittest.TestCase):
             all_text = ' '.join('\n'.join(texts).split())
             self.assertIn('IPC promedio', all_text)
             self.assertIn('no significa necesariamente haberla pagado', all_text)
-            self.assertIn('85,0%', texts[7])
+            self.assertIn('85,3%', texts[7])
             self.assertIn('Diciembre (parcial)', texts[7])
             if entry['price'] == 'real':
                 self.assertRegex(texts[7], r'Diciembre \(parcial\)\s+s/d')

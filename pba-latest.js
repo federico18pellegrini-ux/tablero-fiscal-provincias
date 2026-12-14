@@ -4,13 +4,22 @@ let pbaRecentExecution=null;
 if(typeof Chart!=='undefined')Chart.defaults.font.size=14;
 function renderLatestPbaUpdate(){
  let note=document.getElementById('pbaLatestSummary');
- if(currentProvince!=='Buenos Aires'){if(note)note.hidden=true;const recent=document.getElementById('pbaRecentExecution');if(recent)recent.hidden=true;return;}
+ if(currentProvince!=='Buenos Aires'){if(note)note.hidden=true;const recent=document.getElementById('pbaRecentExecution');if(recent)recent.hidden=true;const debt=document.getElementById('pbaRecentDebt');if(debt)debt.hidden=true;return;}
  if(!pbaExecutionLatest){
   if(!pbaExecutionRequest)pbaExecutionRequest=Promise.all(['pba_execution_latest','pba_execution_q3'].map(file=>fetch(`data/${file}.json?v=20261129`).then(r=>{if(!r.ok)throw Error('PBA execution');return r.json();}))).then(([semester,recent])=>{pbaExecutionLatest=semester;pbaRecentExecution=recent;renderBudgetExecution();}).catch(()=>{pbaExecutionRequest=null;});
   return;
  }
  if(!note){note=document.createElement('p');note.id='pbaLatestSummary';note.className='latest-update';document.querySelector('#governorRoom > .profile-reading')?.after(note);}
  note.hidden=false;
+ const latest=pbaDebtProfile?.latest_report_stock;
+ if(latest){
+  let debt=document.getElementById('pbaRecentDebt');
+  if(!debt){debt=document.createElement('article');debt.id='pbaRecentDebt';debt.className='completion-card';document.getElementById('debtProfileReading')?.after(debt);}
+  debt.hidden=false;debt.replaceChildren();const h=document.createElement('h3');h.textContent='Último stock oficial · septiembre 2026';debt.append(h);
+  budgetParagraph(debt,`La deuda llegó a $${fnum(latest.total_ars_m/1e6)} billones al 30/09/2026. El aumento de $${fnum(latest.quarterly_change_ars_m/1000)} mil millones frente a junio incluye emisiones, pagos y cambios de valuación: no es todo financiamiento nuevo.`);
+  budgetParagraph(debt,'La comparación común entre provincias y el calendario de abajo conservan junio.');
+  const link=document.createElement('a');link.href=latest.source.url+'#page=5';link.textContent='Informe oficial al 30/09 ↗';link.target='_blank';link.rel='noopener';debt.append(link);
+ }
  const row=pbaRecentExecution.rows.find(r=>r.year===2026);
  note.replaceChildren();const title=document.createElement('strong');title.textContent='Último dato · enero–septiembre 2026: ';
  const value=document.createElement('span');value.className='negative-value';value.textContent='déficit de '+fnum(Math.abs(row.financial_pct))+'% de los ingresos.';
