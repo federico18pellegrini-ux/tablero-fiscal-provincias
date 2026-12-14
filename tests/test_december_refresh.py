@@ -10,9 +10,9 @@ def load(p):return json.loads((ROOT/p).read_text('utf8'))
 
 class DecemberRefresh(unittest.TestCase):
  def test_november_execution_is_complete_nominal_without_projected_inflation(self):
-  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-02')
+  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-08')
   n=d['nominal_closed'];self.assertEqual(n['period'],'2026-11')
-  self.assertAlmostEqual(n['total']['credito_devengado'],142348168.88209283,places=5)
+  self.assertAlmostEqual(n['total']['credito_devengado'],142348168.75634897,places=5)
   for rows in n['groups'].values():
    for field in ['credito_devengado','credito_pagado']:
     self.assertAlmostEqual(sum(r[field] for r in rows),n['total'][field],places=3)
@@ -23,7 +23,8 @@ class DecemberRefresh(unittest.TestCase):
   self.assertEqual(d['period'],'2026-10')
 
  def test_latest_workbook_keeps_verified_local_corrections_and_new_months(self):
-  rows,cov=import_top(ROOT/'data/top_sources/top_mensual_2026_20261208.xlsx',manifest_universe())
+  source=load('data/meta.json')['sources']['recaudacion_propia_2026']['original']['path']
+  rows,cov=import_top(ROOT/source,manifest_universe())
   rows=retain_verified_provincial_scope(rows)
   with (ROOT/'top_mensual_2026_normalizado.csv').open(encoding='utf8') as f:published=list(csv.DictReader(f))
   key=lambda r:(r['province'],r['period'],r['tax'])
@@ -32,7 +33,7 @@ class DecemberRefresh(unittest.TestCase):
    actual={r['tax']:float(r['value_millions']) for r in rows if (r['province'],r['period'])==(item['province'],item['period'])}
    self.assertEqual(actual,{k:item[k]/1e6 for k in TAXES & item.keys()})
   d=load('dashboard_real_dynamics_2026.json')['provinces']
-  november=[p for p in cov if max(cov[p])=='2026-11'];self.assertEqual(len(november),8)
+  november=[p for p in cov if max(cov[p])=='2026-11'];self.assertEqual(len(november),12)
   for p in november:
    m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-10')
   self.assertEqual(max(cov['Salta']),'2026-09');self.assertEqual(max(cov['CABA']),'2026-09')

@@ -1,6 +1,6 @@
 {
   "source": "dinámica real 2026",
-  "generated_at": "2026-12-08T22:38:07.343066Z",
+  "generated_at": "2026-12-14T09:04:45.539580Z",
   "methodology": {
     "real_yoy_pct": "((nominal_current / nominal_prev_year) / (ipc_index_current / ipc_index_prev_year) - 1) * 100",
     "real_ytd_pct": "sumas deflactadas a último mes disponible del período",
@@ -281,7 +281,7 @@
       "coverage_note": "La dinámica real 2026 requiere base mensual homogénea. Si falta la serie 2025 comparable del mismo período, el bloque queda compacto.",
       "metrics": {
         "own_revenue": {
-          "last_available_period": "2026-10",
+          "last_available_period": "2026-11",
           "last_comparable_period": "2026-10",
           "last_available_real_yoy_pct": -7.7,
           "ytd_available_through": "2026-10",
@@ -326,7 +326,7 @@
       "coverage_note": "La dinámica real 2026 requiere base mensual homogénea. Si falta la serie 2025 comparable del mismo período, el bloque queda compacto.",
       "metrics": {
         "own_revenue": {
-          "last_available_period": "2026-10",
+          "last_available_period": "2026-11",
           "last_comparable_period": "2026-10",
           "last_available_real_yoy_pct": -11.0,
           "ytd_available_through": "2026-10",
@@ -416,7 +416,7 @@
       "coverage_note": "La dinámica real 2026 requiere base mensual homogénea. Si falta la serie 2025 comparable del mismo período, el bloque queda compacto.",
       "metrics": {
         "own_revenue": {
-          "last_available_period": "2026-10",
+          "last_available_period": "2026-11",
           "last_comparable_period": "2026-10",
           "last_available_real_yoy_pct": -9.2,
           "ytd_available_through": "2026-10",
@@ -641,7 +641,7 @@
       "coverage_note": "La dinámica real 2026 requiere base mensual homogénea. Si falta la serie 2025 comparable del mismo período, el bloque queda compacto.",
       "metrics": {
         "own_revenue": {
-          "last_available_period": "2026-10",
+          "last_available_period": "2026-11",
           "last_comparable_period": "2026-10",
           "last_available_real_yoy_pct": 10.3,
           "ytd_available_through": "2026-10",

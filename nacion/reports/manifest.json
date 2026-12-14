@@ -1,29 +1,29 @@
 {
-  "reviewed": "2026-12-02",
-  "execution_cutoff": "2026-12-02",
+  "reviewed": "2026-12-08",
+  "execution_cutoff": "2026-12-08",
   "project_comparison_cutoff": "2026-09-15",
   "inputs": {
     "nacion/data/debt-latest.json": "95ba9ee688e2e87d95144662ed8cc79d75f7a5d510603ba1e485d72bc1d8e7ec",
     "national_debt_updates.py": "24dc531a2adc97d1010dfc63c72cad58e6aee8010de4bf0228678b685eaa55b8",
-    "nacion/data/legislative-status.json": "6893044d7848a6c4eb1bd201feecf30c07dd0b5787f831a209f1c273d8633048",
-    "nacion/data/execution-closed.json": "ae04a78a1604627987b76d0db8ec833b210cf0900a1efe5483b316424f8a1462",
+    "nacion/data/legislative-status.json": "f7165e341683440ab81471932b935c14b456906ddbaba715076e31aaba129bab",
+    "nacion/data/execution-closed.json": "bbe72cefd3c036dbddbdb436dc71e7fbc50d6fd1691a21320d13bbc5dd793212",
     "nacion/data/rigi-estimate.json": "dec7ed2e10fd818a854ec21fd0f1b8134ce7cf02f5887631908ed6117342e09a",
     "scripts_build_rigi_estimate.py": "184f4a4531f11d59b779a2e3cfe02255e5e8ee1839acd8f4e4603ab0fc302a13",
     "nacion/data/tax-expenditures.json": "ae9267c257c8866cdc4917968a7f088122e29d09ba9cb5468d66f771033a971f",
     "national_tax_report.py": "1cc34b27c20e5a485faf0949561fd64279429ef9a9039c54b13d3784ff7ce022",
-    "nacion/data/execution-latest.json": "62521c00b1c0ebf9089919e70fed7b166233bb926b837502697af28cbea80bd6",
+    "nacion/data/execution-latest.json": "13a24b73ffdb37816f05aed35a304e41d926256c0c38ac3b25406ee1754cd3c7",
     "national_priorities_report.py": "707b3418461bac74eb4baedbd96760271e1cc5d4d4fded964feef752d509ad28",
     "nacion/data/benefits.json": "f3f5d08715e037e8fcb4a1a33b783e20be362da8526a9de6652bab2956dd98cd",
     "nacion/priorities-model.js": "1f0b9788e2504bf9d33664fd3320d7ac47bfea42e945202135d9b62c2030ee8c",
     "nacion/data/budget.json": "19f709358a173c309d4567d1d28456c8007e36faf735e74caaac075a5848df42",
     "data/ipc_source.json": "a640790c59f81ccf138ca5dfe0c8ceb3e6db739139ceb3fb373c3480f9d46f94",
-    "scripts_export_national_reports.py": "cb8a1ff450b8f9cb1cfcea7ff120d32e906651236817171fa1b1c09d86cea963",
+    "scripts_export_national_reports.py": "60d806cd08583e52f65fda985c5192e8c7532d63ed07df3a6916daaadca337e1",
     "national_management_report.py": "107741b38e736a2702f31d257717e7217689dc2ebeeda9cb0a113767c1034501",
-    "nacion/data/gestion.json": "0d15188749385e4d51a40915b589217650ce63f7cf25339607c5c5ec9f976c83",
+    "nacion/data/gestion.json": "b0d3e319e793c4fd75b2abe36e6e27f1012f08af5923c345688ede2a7cc76818",
     "national_decision_report.py": "29d85d5579d361c5139d503de7fd21b3760cdeb6984aba2135aa80ab2fe6c057",
     "national_territory_report.py": "28c7690cfb069f57ee7b5fd292870870312a4a8223f9cb6d066cf142c25c953f",
     "national_portfolio_report.py": "dd76d9323753b13aa1d1647c33611c095bf0d53d1b3707116a473442a2fda9d9",
-    "nacion/data/decisions.json": "11d26b415b9e0cd4d3b02caa6ce1fd83fd10c3164ea693e08cd273032708982f",
+    "nacion/data/decisions.json": "e59d8adb538dc2aaa50b62f886d2c9335148eb1999432e74c859ec473143975f",
     "municipios/assets/manrope-400.ttf": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a",
     "municipios/assets/manrope-700.ttf": "b9584e099e0e7f1e1e914c3037aabb9010c50346a3ce8df5eeeeecc0563044d8"
   },
@@ -34,12 +34,12 @@
       "main": {
         "file": "informe-nacional-nominal-current.pdf",
         "pages": 24,
-        "sha256": "dee2802696c677de93ef2bc087ba34b8e6efc567634846dda350d9bcfe6e2c15"
+        "sha256": "46896ea0cc42840fc69182243a6284a318127786f9de16ad30b8a7aa55b0baf0"
       },
       "full": {
         "file": "informe-nacional-nominal-current-anexo.pdf",
         "pages": 89,
-        "sha256": "76cb715a289e7496f8b6a5ae6ced1a983e147261bfa9dd4757a9d325ea8e30ec"
+        "sha256": "d66703d1b5e137411be6cb84ba256064ccac2a9c06c489ce7eda1e5229ee7645"
       }
     },
     {
@@ -48,12 +48,12 @@
       "main": {
         "file": "informe-nacional-nominal-law.pdf",
         "pages": 24,
-        "sha256": "ff66e0664ed20f5a59f9aeca585ea0b30447f237b2f01c1bc6d4c68f8c783c42"
+        "sha256": "561b6f1c1edebc2669445ff6ce3a17a6ec5c95f8283e71985266270fd6f28893"
       },
       "full": {
         "file": "informe-nacional-nominal-law-anexo.pdf",
         "pages": 89,
-        "sha256": "4cbab30137cd286126c0668c7310c1bbb13d66b51fbdb29ab7d6d6dd402398fe"
+        "sha256": "266a486eb0670d192b4e62abc28de355e2b9b65701dc557ad7b14610d12be0ae"
       }
     },
     {
@@ -62,12 +62,12 @@
       "main": {
         "file": "informe-nacional-nominal-closing.pdf",
         "pages": 24,
-        "sha256": "6f32b5fa030bc3db0ea5ab4e18734c724ea63e957be901aaa07b7cb7e5bc4763"
+        "sha256": "a27fa22134269f89951459c44a435c11f64c08b7ff982c714e70bbc1bf71b937"
       },
       "full": {
         "file": "informe-nacional-nominal-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "c40b417081c39fa6cfd33c5ce064fd30d77c5537afb7c368196b1cbd690b8104"
+        "sha256": "b7ac8c149b1c4e3a5e38d0ddb9124c6a33886ccc2298c967735cd872632c6d53"
       }
     },
     {
@@ -76,12 +76,12 @@
       "main": {
         "file": "informe-nacional-real-current.pdf",
         "pages": 24,
-        "sha256": "6b2bccc690fb1c4f81bc4a1564f2022543e70f5a614a394b01ba70377c13ff6b"
+        "sha256": "332df7a002efbc8884747b2b31f1b2456a6b8cee07bdc52c19aac3d38ee18fcf"
       },
       "full": {
         "file": "informe-nacional-real-current-anexo.pdf",
         "pages": 89,
-        "sha256": "ef4344e59d99ea4f2db7e76ebeb87096ee701d3cc4de28c26699d4a5681bce54"
+        "sha256": "f2d7511bf8839add11c62a32fdd8b30dee44b84b8bd14cf2f5cff48e121321fa"
       }
     },
     {
@@ -90,12 +90,12 @@
       "main": {
         "file": "informe-nacional-real-law.pdf",
         "pages": 24,
-        "sha256": "0c3cfe091a3ab0dabeb261de2c8b6f70fca66f6d9e24fb101beb40346a1ca0b7"
+        "sha256": "13268b20b1024162b87a18ac97fa2da765046200c019fad01203bb8dfc46332f"
       },
       "full": {
         "file": "informe-nacional-real-law-anexo.pdf",
         "pages": 89,
-        "sha256": "be6b185fa29ca584e86bdc0c69bdb173b99b96a77f4696a4b41b8cfb53fb8be0"
+        "sha256": "ff74dbe3f985c6c2022e0f4c3bc8ac58e86e25c44d9f0369becd7136a13075ab"
       }
     },
     {
@@ -104,12 +104,12 @@
       "main": {
         "file": "informe-nacional-real-closing.pdf",
         "pages": 24,
-        "sha256": "b0c9c9a49bb04ce6dd95338ed7c1d0bd3680a865e045d23335b702651ff9b736"
+        "sha256": "95cbb217f90574591d17f0fa6c9a072fc7d687a10c595540cf42bc42206f440b"
       },
       "full": {
         "file": "informe-nacional-real-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "7b6554f3aa59dd8fb3f43d473ade77d22be382ff496caa126d6a49e9c4c0eeb6"
+        "sha256": "290288a4b7e42077fa495f4d6a28c6df5c6846c3cab43c805a629a7d2069cb3c"
       }
     }
   ],

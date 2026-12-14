@@ -337,6 +337,9 @@ class Report:
   stock=(f'Por cada $100 de ingresos de doce meses, había ${number(debt_ratio)} de deuda al 30/06/2026. Ese dato no dice cuánto hay que pagar este año. ' if debt_ratio is not None else 'Falta el monto total de deuda comparable al último corte. ')
   if m['latest_debt']:
    latest=m['latest_debt'];stock=f'Al 30/06/2026, la deuda era {amount(latest["total_ars_m"])}: equivalía al {pct(latest["debt_to_ltm_income_pct"])} de los ingresos de doce meses. '
+   report=self.d.pba_debt.get('latest_report_stock')
+   if report:stock=f'La deuda llegó a {amount(report["total_ars_m"])} al 30/09/2026. La comparación de ingresos y el calendario conservan junio. '
+
   if projection:
    rows=projection['rows'];shown=rows[:5];maxval=max(r['total_ars_m'] for r in shown);unit='millones de pesos'
    self.paragraph(stock+('La primera barra incluye sólo julio-diciembre de 2026. Desde 2027 son años completos.' if m['latest_debt'] else 'El gráfico conserva el calendario y la valuación del documento publicado.'),18,128,174,10.2,13.6,max_end=147)

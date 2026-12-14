@@ -22,3 +22,6 @@ nacion/data/rigi-sources/bo-res-*.html.txt binary
 
 municipios/data/budget-sources/2026-11-29-followup/* -text
 municipios/data/budget-sources/2026-11-29-followup/*.html.txt binary
+
+# Original OPC summary retained for source hashes.
+nacion/data/decision-sources/opc-budget-media-20261214.html -text

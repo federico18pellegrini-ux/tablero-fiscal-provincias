@@ -9,7 +9,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'nacion/data/execution-closed.json'
-ARCHIVE = ROOT / 'nacion/data/execution-sources/2026-12-02'
+ARCHIVE = ROOT / 'nacion/data/execution-sources/2026-12-08'
 GROUPS = {
     'funcion': ['finalidad_id', 'funcion_id', 'funcion_desc'],
     'jurisdiccion': ['jurisdiccion_id', 'jurisdiccion_desc'],
@@ -34,7 +34,7 @@ def build():
                     *FLOWS, *sum(GROUPS.values(), [])]))
         for chunk in pd.read_csv(archive.open(members[0]), decimal=',', usecols=columns,
                                  chunksize=120000, low_memory=False):
-            assert chunk.ultima_actualizacion_fecha.str.contains('02 Diciembre 2026').all()
+            assert chunk.ultima_actualizacion_fecha.str.contains('08 Diciembre 2026').all()
             chunk = chunk[(chunk.subsector_id == 1) &
                           chunk.clasificador_economico_8_digitos_id.astype(str).str.startswith('2')]
             pieces.append(chunk.drop(columns=['ultima_actualizacion_fecha', 'subsector_id',
@@ -49,7 +49,7 @@ def build():
             return pd.read_csv(archive.open(members[0]), decimal=',', low_memory=False)
     annual = archived_csv(annual_source)
     official_totals = archived_csv(totals_source).set_index('ejercicio_presupuestario').loc[2026]
-    assert annual.ultima_actualizacion_fecha.str.contains('02 Diciembre 2026').all()
+    assert annual.ultima_actualizacion_fecha.str.contains('08 Diciembre 2026').all()
     assert set(annual.subsector_id) == {1}
     assert set(annual.clasificador_economico_8_digitos_id.astype(str).str[0]) == {'2'}
     stages = ['credito_presupuestado', 'credito_vigente', 'credito_comprometido', *FLOWS]
@@ -122,10 +122,10 @@ def build():
         assert abs(sum(r['credito_devengado'] for r in records)-nominal_total['credito_devengado'])<.02,kind
     return {
         'nominal_closed': {'period':'2026-11','total':nominal_total,'groups':nominal_groups},
-        'period': '2026-10', 'retrieved': '2026-12-08', 'source_cutoff': '2026-12-02',
+        'period': '2026-10', 'retrieved': '2026-12-14', 'source_cutoff': '2026-12-08',
         'real_base': '2026-08', 'unit': 'ARS millones',
         'latest_stages': latest_total, 'latest_groups': latest_groups,
-        'latest_snapshot': {'cutoff': '2026-12-02', 'execution': snapshot},
+        'latest_snapshot': {'cutoff': '2026-12-08', 'execution': snapshot},
         'scope': 'Administración Nacional, gastos corrientes y de capital devengados y pagados.',
         'method': 'Enero–octubre completo. Cada flujo mensual se ajusta por IPC observado antes de acumular. Las comparaciones interanuales corresponden a funciones; los programas conservan su identificación oficial de 2026.',
         'sources': [{'path': source.relative_to(ROOT).as_posix(),
