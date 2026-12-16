@@ -1,0 +1,20 @@
+{
+  "ipc-series": {
+    "url": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+    "path": "outputs\\audit-20261215\\sources\\ipc-series.csv",
+    "sha256": "8fdf71435a53c4f0cc62a70287ba3a67c7e7f2adbfa9d4bfcc2fc3c059dc5a6a",
+    "bytes": 1263534
+  },
+  "ipc-nov-report": {
+    "url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf",
+    "path": "outputs\\audit-20261215\\sources\\ipc-nov-report.pdf",
+    "sha256": "cfe39759dbd6633ee627a1ee6168407e57a0f961ead0e48cf4be44efe94572cd",
+    "bytes": 1240578
+  },
+  "top-index": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/asuntosprovinciales/direccion-de-recursos-provinciales/recursos-tributarios-de-origen-provincial-top",
+    "path": "outputs\\audit-20261215\\sources\\top-index.html",
+    "sha256": "6afe897911080d55cf46f09a9eac01c98acb493feae704bab20d247bb206692f",
+    "bytes": 51111
+  }
+}

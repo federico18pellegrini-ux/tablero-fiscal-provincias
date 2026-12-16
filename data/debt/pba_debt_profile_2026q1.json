@@ -82,7 +82,7 @@
       "url": "https://www.ec.gba.gov.ar/areas/finanzas/deuda/archivos/Informe%20de%20Deuda%20PBA%20al%2031-dic-2025.pdf"
     }
   },
-  "methodology_note": "El ranking conserva DNAP al 31/03/2026. Stock, moneda y perfil de vencimientos más recientes: PBA al 30/06/2026. La conversión del informe provincial usa $1.482 por USD. El stock excluye intereses devengados e impagos. Las dos fuentes tienen distintos criterios de valuación y no se empalman.",
+  "methodology_note": "El ranking y los indicadores comparables conservan junio de 2026. El último stock y el calendario publicados corresponden al 30/09/2026. Cada bloque mantiene su fecha, perímetro y valuación; no se combinan denominadores de distintos cortes.",
   "latest_official_stock": {
     "cutoff": "2026-06-30",
     "total_ars_m": 17950608.4,
@@ -138,7 +138,7 @@
       "ars_cer": 617234.0
     },
     "quarterly_change_ars_m": 514526.5,
-    "scope": "No incluye intereses devengados e impagos. Stock al 30/09; indicadores y calendario anteriores conservan sus cortes.",
+    "scope": "No incluye intereses devengados e impagos. Stock y calendario al 30/09/2026; ratios de ingresos y composición detallada del panel anterior al 30/06/2026.",
     "source": {
       "publisher": "Dirección Provincial de Deuda y Crédito Público, PBA",
       "url": "https://www.ec.gba.gov.ar/areas/finanzas/deuda/archivos/Informe%20de%20Deuda%20PBA%20al%2030-Sep-2026.pdf",

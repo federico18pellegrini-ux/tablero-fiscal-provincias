@@ -1,0 +1,14 @@
+{
+  "rigi-registry": {
+    "url": "https://docs.google.com/spreadsheets/d/1eytHJrzUjIFOXI-P1Hx_wbmZiSqPxVle059Djdos6u8/gviz/tq?tqx=out:json&sheet=dataset",
+    "bytes": 24947,
+    "sha256": "ad6df45d149f23fadb476db169b298e0a18f1989474841ebbb7726135df9da7f",
+    "path": "outputs\\audit-20261215\\sources\\rigi-registry.txt"
+  },
+  "ron-current": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/informacion_consolidada_2026_8.xlsx",
+    "bytes": 461672,
+    "sha256": "3c918358a3e85fdcfd3a4dba1283f2f4209387e4017c81e49b4df51234ae20c7",
+    "path": "outputs\\audit-20261215\\sources\\ron-current.xlsx"
+  }
+}

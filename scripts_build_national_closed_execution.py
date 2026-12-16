@@ -79,24 +79,24 @@ def build():
         snapshot.append({'name': 'Administración Nacional' if group is None else group['jurisdiccion_desc'],
                          'current': latest_total['credito_vigente'] if group is None else group['credito_vigente'],
                          'months': months})
-    complete = rows[rows.impacto_presupuestario_mes <= 10].copy()
+    complete = rows[rows.impacto_presupuestario_mes <= 11].copy()
     complete['real'] = [amount * ipc['2026-08'] / ipc[f'2026-{month:02}']
                         for amount, month in zip(complete.credito_devengado,
                                                  complete.impacto_presupuestario_mes)]
     complete['paid_real'] = [amount * ipc['2026-08'] / ipc[f'2026-{month:02}']
                              for amount, month in zip(complete.credito_pagado,
                                                       complete.impacto_presupuestario_mes)]
-    october = complete[complete.impacto_presupuestario_mes == 10]
+    october = complete[complete.impacto_presupuestario_mes == 11]
     previous = pd.DataFrame(json.loads(previous_path.read_text(encoding='utf8')))
-    previous = previous[(previous.anio == 2025) & (previous.impacto_presupuestario_mes <= 10)]
+    previous = previous[(previous.anio == 2025) & (previous.impacto_presupuestario_mes <= 11)]
     groups = {}
     for kind, keys in GROUPS.items():
         grouped = complete.groupby(keys, as_index=False, dropna=False)[[*FLOWS, 'real', 'paid_real']].sum()
         month = october.groupby(keys, as_index=False, dropna=False)[[*FLOWS, 'real', 'paid_real']].sum()
-        grouped = grouped.merge(month, on=keys, how='left', suffixes=('', '_octubre'), validate='one_to_one')
+        grouped = grouped.merge(month, on=keys, how='left', suffixes=('', '_noviembre'), validate='one_to_one')
         # The complete ledger includes these groups, with no October transactions.
         for field in [*FLOWS, 'real', 'paid_real']:
-            grouped[field + '_octubre'] = grouped[field + '_octubre'].fillna(0)
+            grouped[field + '_noviembre'] = grouped[field + '_noviembre'].fillna(0)
         if kind == 'funcion':
             # Function codes remain comparable. Program names alone cannot establish continuity.
             prior = previous.groupby(['finalidad_id', 'funcion_id'], as_index=False)[
@@ -122,12 +122,12 @@ def build():
         assert abs(sum(r['credito_devengado'] for r in records)-nominal_total['credito_devengado'])<.02,kind
     return {
         'nominal_closed': {'period':'2026-11','total':nominal_total,'groups':nominal_groups},
-        'period': '2026-10', 'retrieved': '2026-12-14', 'source_cutoff': '2026-12-08',
+        'period': '2026-11', 'retrieved': '2026-12-15', 'source_cutoff': '2026-12-08',
         'real_base': '2026-08', 'unit': 'ARS millones',
         'latest_stages': latest_total, 'latest_groups': latest_groups,
         'latest_snapshot': {'cutoff': '2026-12-08', 'execution': snapshot},
         'scope': 'Administración Nacional, gastos corrientes y de capital devengados y pagados.',
-        'method': 'Enero–octubre completo. Cada flujo mensual se ajusta por IPC observado antes de acumular. Las comparaciones interanuales corresponden a funciones; los programas conservan su identificación oficial de 2026.',
+        'method': 'Enero–noviembre completo. Cada flujo mensual se ajusta por IPC observado antes de acumular. Las comparaciones interanuales corresponden a funciones; los programas conservan su identificación oficial de 2026.',
         'sources': [{'path': source.relative_to(ROOT).as_posix(),
                      'url': 'https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-mensual-2026.zip',
                      'sha256': hashlib.sha256(source.read_bytes()).hexdigest()},
@@ -140,7 +140,7 @@ def build():
                     {'path': ipc_path.relative_to(ROOT).as_posix(),
                      'sha256': hashlib.sha256(ipc_path.read_bytes().replace(b'\r\n', b'\n')).hexdigest()}],
         'total': {'credito_devengado': total, 'credito_pagado': float(complete.credito_pagado.sum()),
-                  'october_accrued': float(october.credito_devengado.sum()),
+                  'november_accrued': float(october.credito_devengado.sum()),
                   'real': total_real, 'previous_real': previous_real,
                   'variacion_real_pct': (total_real / previous_real - 1) * 100},
         'groups': groups,
@@ -159,4 +159,4 @@ if __name__ == '__main__':
         OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False) + '\n', encoding='utf8')
         (ROOT / 'nacion/data/execution-latest.json').write_text(
             json.dumps(result['latest_snapshot'], ensure_ascii=False, allow_nan=False) + '\n', encoding='utf8')
-    print('Cierre de octubre: funciones, organismos, objetos y programas conciliados.')
+    print('Cierre de noviembre: funciones, organismos, objetos y programas conciliados.')

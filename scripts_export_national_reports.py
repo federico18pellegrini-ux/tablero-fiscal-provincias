@@ -267,7 +267,7 @@ class Report:
         self.table(['Mes 2026', 'Gasto del mes', 'Acumulado / vigente'],
                    [[MONTHS[m['month'] - 1] + (' (parcial)' if m['partial'] else ''), num(m['real'] if self.mode == 'real' else m['accrued'], 0), pct(ratio(sum(x['accrued'] for x in ex['months'][:i+1]), ex['current']))] for i, m in enumerate(ex['months'])],
                    [WIDTH - 235, 105, 130], compact=True, padding=2)
-        self.note(f"Gasto mensual en millones · {self.units}. Noviembre completo; diciembre parcial al {date(d['execution_display_cutoff'])}. Ajuste real hasta octubre, último IPC observado.")
+        self.note(f"Gasto mensual en millones · {self.units}. Noviembre completo; diciembre parcial al {date(d['execution_display_cutoff'])}. Ajuste real hasta noviembre, último IPC observado.")
 
         self.section('09 / Historia y lectura final', 'Mirar más allá de un solo año', 'Presupuesto Abierto: totales anuales de ejecución. ONP: proyecto 2027. INDEC: IPC; 2026-2027, escenario.')
         self.add('Entre 2023 y 2025 se muestra el gasto reconocido al cierre de cada año. En 2026, el presupuesto vigente; en 2027, el proyecto. La diferencia entre una autorización y su ejecución importa porque parte de lo aprobado puede quedar sin usar.')
@@ -331,7 +331,7 @@ class Report:
                    [[f"{r['id']} · {r['name']}\n{r['entity']} / {r['jurisdiction']} · p. {r['page']}", r['province'], num(self.value(r['project']), 0)] for r in d['works']],
                    [WIDTH - 165, 90, 75], compact=True)
         self.section('Anexo / Ejecución mensual', 'El detalle de cada jurisdicción', f"Presupuesto Abierto: crédito mensual 2026 al {date(d['execution_display_cutoff'])}. INDEC: IPC observado.")
-        self.note(f"Montos del mes en millones · {self.units}. Acumulado / vigente: porcentaje nominal. Octubre parcial hasta el 04/10, sin IPC observado para expresarlo en reales.")
+        self.note(f"Montos del mes en millones · {self.units}. Acumulado / vigente: porcentaje nominal. Diciembre parcial al {date(d['execution_display_cutoff'])}. El ajuste real llega hasta noviembre.")
         rows = []
         for r in d['execution']:
             cum = 0
@@ -396,14 +396,14 @@ class Report:
         if full:
             self.appendix()
             closed = json.loads((ROOT / 'nacion/data/execution-closed.json').read_text(encoding='utf8'))
-            self.section('Anexo / Octubre completo', 'Ejecución por programa',
+            self.section('Anexo / Noviembre completo', 'Ejecución por programa',
                          'Presupuesto Abierto: ejecución mensual 2026, revisión 08/12/2026. IPC observado.')
-            self.note('Montos en millones · ' + self.units + '. Enero–octubre completo. '
+            self.note('Montos en millones · ' + self.units + '. Enero–noviembre completo. '
                       'Cada fila identifica organismo ejecutor y programa. El cambio interanual individual requiere verificar la continuidad del programa.')
             real = self.mode == 'real'
-            self.table(['Organismo / programa', 'Octubre', 'Enero–octubre', 'Pagado ene–oct'],
+            self.table(['Organismo / programa', 'Noviembre', 'Enero–noviembre', 'Pagado ene–nov'],
                        [[f"{x['servicio_desc']} / {x['programa_id']} · {x['programa_desc']}",
-                         num(x['real_octubre'] if real else x['credito_devengado_octubre'], 0),
+                         num(x['real_noviembre'] if real else x['credito_devengado_noviembre'], 0),
                          num(x['real'] if real else x['credito_devengado'], 0),
                          num(x['paid_real'] if real else x['credito_pagado'], 0)]
                         for x in sorted(closed['groups']['programa'], key=lambda x: -x['credito_devengado'])],

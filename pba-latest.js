@@ -17,7 +17,7 @@ function renderLatestPbaUpdate(){
   if(!debt){debt=document.createElement('article');debt.id='pbaRecentDebt';debt.className='completion-card';document.getElementById('debtProfileReading')?.after(debt);}
   debt.hidden=false;debt.replaceChildren();const h=document.createElement('h3');h.textContent='Último stock oficial · septiembre 2026';debt.append(h);
   budgetParagraph(debt,`La deuda llegó a $${fnum(latest.total_ars_m/1e6)} billones al 30/09/2026. El aumento de $${fnum(latest.quarterly_change_ars_m/1000)} mil millones frente a junio incluye emisiones, pagos y cambios de valuación: no es todo financiamiento nuevo.`);
-  budgetParagraph(debt,'La comparación común entre provincias y el calendario de abajo conservan junio.');
+  budgetParagraph(debt,'El ranking común conserva junio. El calendario se actualizó al 30/09/2026.');
   const link=document.createElement('a');link.href=latest.source.url+'#page=5';link.textContent='Informe oficial al 30/09 ↗';link.target='_blank';link.rel='noopener';debt.append(link);
  }
  const row=pbaRecentExecution.rows.find(r=>r.year===2026);

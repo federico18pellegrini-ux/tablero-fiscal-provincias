@@ -12,11 +12,11 @@ class December14Audit(unittest.TestCase):
   self.assertEqual(d['latest_official_stock']['cutoff'],'2026-06-30')
   self.assertEqual(hashlib.sha256((ROOT/n['source']['path']).read_bytes()).hexdigest(),n['source']['sha256'])
   text=PdfReader(ROOT/'reports/informe-buenos-aires.pdf').pages[2].extract_text()
-  self.assertIn('18,47 billones',text);self.assertIn('30/09/2026',text);self.assertIn('conservan junio',text)
+  self.assertIn('18,47 billones',text);self.assertIn('30/09/2026',text);self.assertIn('conserva junio',text)
  def test_new_months_have_no_fabricated_observed_inflation(self):
   d=load('dashboard_real_dynamics_2026.json')['provinces']
   for p in ['Córdoba','Entre Ríos','Jujuy','Neuquén']:
-   m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-10')
+   m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-11')
  def test_opc_review_is_not_merged_into_original_project_totals(self):
   d=load('nacion/data/legislative-status.json');o=d['opc_review']
   self.assertEqual(d['figures_vintage'],'2026-09-15');self.assertTrue(o['formal_article_totals_unchanged']);self.assertEqual(o['additional_credits_ars_m'],3710000)

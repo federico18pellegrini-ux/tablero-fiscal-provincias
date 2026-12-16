@@ -9,19 +9,19 @@ def append_management(report, data):
     execution_date = '/'.join(reversed(g['meta']['execution_cutoff'].split('-')))
     closed = g['execution']['closed']
     actual = closed['total']
-    r.section('Gestión / Octubre completo', 'Dónde creció y dónde cayó el gasto',
-              'Presupuesto Abierto: ejecución mensual, actualización 17/11/2026. INDEC: IPC observado hasta octubre.')
-    r.add(f"Entre enero y octubre se reconocieron gastos por <b>{money(actual['real'] if r.mode == 'real' else actual['credito_devengado'])}</b> en {('pesos de agosto de 2026' if r.mode == 'real' else 'pesos corrientes')}, "
+    r.section('Gestión / Noviembre completo', 'Dónde creció y dónde cayó el gasto',
+              'Presupuesto Abierto: ejecución mensual, actualización 08/12/2026. INDEC: IPC observado hasta noviembre.')
+    r.add(f"Entre enero y noviembre se reconocieron gastos por <b>{money(actual['real'] if r.mode == 'real' else actual['credito_devengado'])}</b> en {('pesos de agosto de 2026' if r.mode == 'real' else 'pesos corrientes')}, "
           f"un <b>{num(abs(actual['variacion_real_pct']))}% menos en términos reales</b> que en los mismos meses de 2025. "
           'El ajuste por inflación se realiza mes a mes. El cuadro permite identificar en qué funciones se concentró la variación.')
     real = r.mode == 'real'
-    r.table(['Función', 'Enero–octubre', 'Cambio real'],
+    r.table(['Función', 'Enero–noviembre', 'Cambio real'],
             [[x['funcion_desc'], num(x['real'] if real else x['credito_devengado'], 0), pct(x['variacion_real_pct'])]
              for x in sorted(closed['groups']['funcion'], key=lambda x: -x['credito_devengado'])],
             [WIDTH - 180, 100, 80], compact=True)
     r.note('Montos en millones. ' + ('Pesos de agosto de 2026.' if real else 'Pesos corrientes.') +
-           ' Variaciones contra enero–octubre de 2025, con IPC observado. Incluye intereses entre organismos, según el alcance de Presupuesto Abierto.')
-    r.note('El tablero permite abrir este mismo cierre por organismo, objeto y 410 programas. '
+           ' Variaciones contra enero–noviembre de 2025, con IPC observado. Incluye intereses entre organismos, según el alcance de Presupuesto Abierto.')
+    r.note('El tablero permite abrir este mismo cierre por organismo, objeto y '+str(len(closed['groups']['programa']))+' programas. '
            'El crédito vigente y las etapas de ejecución actuales corresponden al ' + '/'.join(reversed(closed['source_cutoff'].split('-'))) + '.')
     cash = {x['indicador']: x for x in g['cash']['comparison']}
     def cash_value(key):
@@ -47,7 +47,7 @@ def append_management(report, data):
     r.table([f'Etapa del presupuesto / al {latest_stage_date}', 'Millones corrientes'],
         [[label,num(t[key],0)] for key,label in [('credito_presupuestado','Inicial'),('credito_vigente','Vigente'),('credito_comprometido','Comprometido'),('credito_devengado','Devengado'),('credito_pagado','Pagado')]], [WIDTH-140,140], compact=True)
     c = closed['total'];n=closed['nominal_closed']['total']
-    r.note(f"APN enero–noviembre: {money(n['credito_devengado'])} reconocidos y {money(n['credito_pagado'])} pagados, en pesos corrientes. La comparación real hasta octubre muestra una baja de {num(abs(c['variacion_real_pct']))}%. SPN y APN tienen distinto alcance y registro; no se suman.")
+    r.note(f"APN enero–noviembre: {money(n['credito_devengado'])} reconocidos y {money(n['credito_pagado'])} pagados, en pesos corrientes. La comparación real hasta noviembre muestra una baja de {num(abs(c['variacion_real_pct']))}%. SPN y APN tienen distinto alcance y registro; no se suman.")
     link('resultado_fiscal_comparacion','Hacienda: informe de ingresos y gastos')
     acts = g['updates']['modifications']['acts']
     sequence = '; '.join(f"{x['title']}: {'+' if x['spending_ars_millions']>0 else ''}{num(x['spending_ars_millions'],0)}" for x in acts)

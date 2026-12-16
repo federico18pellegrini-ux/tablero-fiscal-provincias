@@ -21,15 +21,15 @@ class PbaSeptemberRefresh(unittest.TestCase):
   self.assertAlmostEqual(new['total_ars_m']/new['ars_per_usd'],new['total_usd_m_equivalent'],delta=.1)
   self.assertNotIn('ltm_total_income_ars_m',new)
   schedule=read('data/debt/pba_forward_schedule.json');self.assertEqual(schedule,read('data/provincial_debt_services.json')['projections']['Buenos Aires'])
-  self.assertEqual(schedule['rows'][0]['period_start'],'2026-07-01');self.assertEqual(schedule['rows'][1]['period_start'],'2027-01-01')
+  self.assertEqual(schedule['rows'][0]['period_start'],'2026-10-01');self.assertEqual(schedule['rows'][1]['period_start'],'2027-01-01')
   self.assertEqual(max(schedule['rows'],key=lambda r:r['total_ars_m'])['year'],2027)
  def test_export_contains_updates_and_monthly_claim_basis(self):
   pdf=PdfReader(ROOT/'reports/informe-buenos-aires.pdf');text=' '.join(' '.join(p.extract_text().split()) for p in pdf.pages)
-  for expected in ['enero y septiembre','2,21%','1,99%','30/06/2026','18,47 billones','19,10 billones','julio-diciembre de 2026','enero y noviembre']:
+  for expected in ['enero y septiembre','2,21%','1,99%','30/09/2026','18,47 billones','19,10 billones','octubre-diciembre de 2026','enero y noviembre']:
    self.assertIn(expected,text)
   for page in pdf.pages:self.assertIn('tablero.federicopellegrini.com.ar',page.extract_text())
   lp=' '.join(PdfReader(ROOT/'reports/informe-la-pampa.pdf').pages[2].extract_text().split());self.assertIn('por mes',lp)
  def test_september_price_update_keeps_municipal_price_base(self):
-  self.assertEqual(read('data/ipc_source.json')['latest_period'],'2026-10')
+  self.assertEqual(read('data/ipc_source.json')['latest_period'],'2026-11')
   self.assertEqual(read('municipios/data/dashboard.json')['priceBase'],'2026-07')
-  self.assertEqual(read('municipios/data/deflator.json')['latest'],'2026-10')
+  self.assertEqual(read('municipios/data/deflator.json')['latest'],'2026-11')
