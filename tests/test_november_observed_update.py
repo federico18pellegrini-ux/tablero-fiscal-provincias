@@ -11,6 +11,7 @@ class NovemberObserved(unittest.TestCase):
   record=next(r for r in rows if r['Codigo']=='0' and r['Region']=='Nacional' and r['Periodo']=='202611')
   index=float(record['Indice_IPC'].replace(',','.'));self.assertEqual(index,12980.678)
   saved={r['period']:float(r['ipc_index']) for r in csv.DictReader((ROOT/'data/ipc_national_index.csv').read_text().splitlines())}
+  audit=load('data/inflation_audit.json');self.assertEqual(audit['last_month'],'2026-11');self.assertEqual(audit['november_update']['sha256'],meta['sha256'])
   self.assertEqual(saved['2026-11'],index);self.assertEqual(round((index/saved['2026-10']-1)*100,1),1.5)
   self.assertNotAlmostEqual(index,saved['2026-10']*1.015,places=2)
   self.assertEqual(load('municipios/data/deflator.json')['latest'],'2026-11')
