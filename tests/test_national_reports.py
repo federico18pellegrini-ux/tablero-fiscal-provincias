@@ -154,7 +154,7 @@ class PrioritiesPdfTests(unittest.TestCase):
             for variant in ['main','full']:
                 pdf=PdfReader(ROOT/'nacion/reports'/entry[variant]['file'])
                 text=' '.join(' '.join(p.extract_text() for p in pdf.pages).split())
-                for phrase in ['Qué cambia detrás del gasto total','136,09','134,81','11,40','14,19','10,52','3,3%',
+                for phrase in ['Qué cambia detrás del gasto total','149,48','148,16','13,62','15,89','10,73','2,6%',
                                'Ganar peso dentro del presupuesto no significa recibir más recursos',
                                'Del presupuesto a las personas','18.254.178','35.966','443.768','Promedio de becarios',
                                'enero–junio 2026','mínima con bono perdió','4,6%','25,1%','IPC observado']:
@@ -167,9 +167,9 @@ class PrioritiesPdfTests(unittest.TestCase):
         g=json.loads((ROOT/'nacion/data/gestion.json').read_text(encoding='utf-8'))
         rows,totals=spending_rows(b,g)
         self.assertEqual(len(rows),29)
-        self.assertAlmostEqual(totals[1],134812231.62659156,places=5)
+        self.assertAlmostEqual(totals[1],148157919.19435132,places=5)
         intel=next(r for r in rows if r['id']=='2-12')
-        self.assertAlmostEqual(intel['after'],306717.8330739776,places=5)
+        self.assertAlmostEqual(intel['after'],346565.1461916306,places=5)
         self.assertAlmostEqual(sum(r['share_after'] for r in rows),100)
 
 if __name__ == '__main__':

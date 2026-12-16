@@ -19,8 +19,8 @@ class DecemberRefresh(unittest.TestCase):
    self.assertTrue(all('real' not in r for r in rows))
   months=d['latest_snapshot']['execution'][0]['months']
   november=next(x for x in months if x['month']==11);december=next(x for x in months if x['month']==12)
-  self.assertFalse(november['partial']);self.assertIsNone(november['real']);self.assertTrue(december['partial'])
-  self.assertEqual(d['period'],'2026-10')
+  self.assertFalse(november['partial']);self.assertAlmostEqual(november['real'],november['accrued']*12276.766/12980.678,places=6);self.assertTrue(december['partial'])
+  self.assertEqual(d['period'],'2026-11')
 
  def test_latest_workbook_keeps_verified_local_corrections_and_new_months(self):
   source=load('data/meta.json')['sources']['recaudacion_propia_2026']['original']['path']
@@ -35,7 +35,7 @@ class DecemberRefresh(unittest.TestCase):
   d=load('dashboard_real_dynamics_2026.json')['provinces']
   november=[p for p in cov if max(cov[p])=='2026-11'];self.assertEqual(len(november),12)
   for p in november:
-   m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-10')
+   m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-11')
   self.assertEqual(max(cov['Salta']),'2026-09');self.assertEqual(max(cov['CABA']),'2026-09')
 
  def test_debt_append_preserves_archived_history_and_source_identities(self):

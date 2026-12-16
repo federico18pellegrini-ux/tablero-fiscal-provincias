@@ -1,0 +1,29 @@
+# Revisión y actualización — 15 de diciembre de 2026
+
+## Qué cambió
+
+1. **IPC observado de noviembre:** INDEC publicó 1,5% mensual, 28,3% acumulado y 31,9% interanual. Índice nacional: 12.980,678 (base diciembre 2016=100). El cálculo utiliza ese índice; multiplicar octubre por 1,015 reconstruiría un índice distinto porque la tasa mensual está redondeada. Se conservaron los 119 índices anteriores, incluida su precisión histórica. Solo se añadió noviembre. CSV original en las carpetas IPC provincial y nacional, y PDF oficial archivado con hashes. Script reproducible: scripts_refresh_observed_ipc.py.
+2. **Provincias:** recursos nacionales de las 24 jurisdicciones comparables en términos reales hasta noviembre. Recaudación propia: doce jurisdicciones llegan a noviembre, diez a octubre y CABA/Salta a septiembre; cada una conserva su período homogéneo. Buenos Aires: recursos nacionales enero–noviembre caen 0,7% real; recaudación propia mantiene enero–octubre y −3,3%. TOP y RON nominales no cambiaron desde ayer, según originales contrastados.
+3. **Nación:** once meses completos comparables con IPC observado, sobre la misma revisión presupuestaria del 8/12. Gasto reconocido nominal: $142.348.168,756 millones; en pesos de agosto: $148.157.919,194 millones, frente a $149.476.039,049 millones de 2025. Variación real: −0,8818%. Los cinco clasificadores concilian; se incluyen 411 programas. Diciembre sigue siendo parcial y no tiene IPC observado. El precio de cada flujo se ajusta antes de sumarlo.
+4. **Lectura fiscal:** Seguridad Social +0,1508% real; Salud −2,34%; Educación y Cultura −4,77%; función Inteligencia +7,9037%; intereses y gastos de deuda +16,6824%. Se corrigió la afirmación anterior de caída de Seguridad Social. La función comprende prestaciones distintas: no prueba por sí sola una mejora de cada jubilación. La comparación de prestaciones mensuales conserva su fuente y período propio.
+5. **Escenario 2027:** se incorporó noviembre observado al deflactor. Diciembre 2026 sigue proyectado para alcanzar el supuesto ONP de 29% anual, y 2027 conserva 18%. El cambio real total contra vigente resulta +10,2382%; no se alteran montos nominales, etapa legislativa ni anexos del proyecto original. El escenario previo queda archivado. Se distingue observación de simulación.
+6. **Calendario de deuda bonaerense:** se cerró la transcripción del gráfico 5 del informe oficial al 30/09/2026, página PDF 9 (interna 6), contrastando totales con los gráficos 6 y 7. Son 16 períodos: octubre–diciembre 2026 y años completos 2027–2041. Primera barra: $490.350 millones; 2027: $3.469.349 millones; 2028: $3.461.867 millones. Ambos años suman $6,931216 billones. Se preservan totales publicados y diferencias de hasta un millón por redondeo de componentes. El perfil se valúa a tipos de cambio de septiembre y últimas tasas variables pagadas, no a inflación futura. No se interpreta el menor 2026 parcial como una reducción anual. Se actualizaron CSV, JSON, respaldo embebido, titular, gráficos y PDF; la versión de junio está en data/debt/history/.
+7. **Municipios:** el deflactor compartido ya ofrece noviembre. La base de precios de los indicadores municipales sigue siendo julio, explícita y comparable; los PDF con datos anteriores conservan sus importes. No se incorporaron nuevas cuentas ni presupuestos por el solo cambio de IPC. Sus 135 familias de reportes continúan verificadas por el generador vigente.
+8. **Coherencia:** se retiró del anexo nacional una nota antigua que llamaba parcial a octubre con corte 4/10. Ahora identifica diciembre parcial al 8/12 y reales hasta noviembre. Se diferenciaron las vistas de comparación y pagos pendientes. No se extendió deuda nacional, caja SPN, metas físicas o contratos por asociación con el IPC.
+
+## Evidencia y controles
+
+- IPC: https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv, SHA-256 8fdf71435a53c4f0cc62a70287ba3a67c7e7f2adbfa9d4bfcc2fc3c059dc5a6a.
+- Informe IPC: https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf, SHA-256 cfe39759dbd6633ee627a1ee6168407e57a0f961ead0e48cf4be44efe94572cd.
+- PBA: informe al 30/09/2026 ya archivado; hash 646885c096a3c3cfd71e7cca719ffe954475a15cdb4f59b31d8c4902ac507631. Transcripción y tolerancias en data/debt/pba_forward_schedule.json; stock y calendario nuevos no reemplazan los ratios comparables de junio.
+- Registro detallado RIGI y archivo RON de noviembre: mismo hash que en la auditoría anterior. No se agregan proyectos o cifras sin evidencia.
+- 228 pruebas Python, 169 Node y catorce validadores/generadores. Inspección visual de informes afectados, navegación y descarga en 320/390/768/1440 px. Se regeneran 24 informes provinciales y doce versiones nacionales, con fichas vinculadas. Los PDF municipales se verifican sin atribuirles nuevas cuentas.
+
+## Pendientes reales
+
+- Municipios: diez sin cuenta completa y San Miguel parcial; quince presupuestos 2026 pendientes. Los nombres y bloqueos documentados siguen en la auditoría del 14/12. Esta revisión no vuelve a certificar todos los registros contra una publicación nueva.
+- TOP: octubre de CABA/Salta y noviembre de doce jurisdicciones. Los comparativos se detienen en su último mes verificado.
+- PBA: apertura de ejecución de inversión por proyecto; el calendario financiero ya se completó hasta el corte de septiembre. No confundir stock, pagos proyectados y ejecución de obra.
+- Nación: planillas conciliadas de media sanción 2027, comparaciones homogéneas de caja/RON legadas y fuentes con cortes anteriores. RIGI: diferencia de conteo 32 anunciados/31 documentados, cronogramas anuales por proyecto y bases por impuesto para cuantificar costo fiscal.
+
+La publicación se realiza después de CI y se comprueba contra los archivos públicos y descargas. No se presentaron solicitudes de acceso ni se enviaron comunicaciones externas.

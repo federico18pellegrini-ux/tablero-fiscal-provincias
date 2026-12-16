@@ -6,24 +6,24 @@
     "nacion/data/debt-latest.json": "95ba9ee688e2e87d95144662ed8cc79d75f7a5d510603ba1e485d72bc1d8e7ec",
     "national_debt_updates.py": "24dc531a2adc97d1010dfc63c72cad58e6aee8010de4bf0228678b685eaa55b8",
     "nacion/data/legislative-status.json": "f7165e341683440ab81471932b935c14b456906ddbaba715076e31aaba129bab",
-    "nacion/data/execution-closed.json": "bbe72cefd3c036dbddbdb436dc71e7fbc50d6fd1691a21320d13bbc5dd793212",
+    "nacion/data/execution-closed.json": "e44e7a90826646f7340258d78ffdef39df0dbe8ce29a57b1d44ef7015768d7e1",
     "nacion/data/rigi-estimate.json": "dec7ed2e10fd818a854ec21fd0f1b8134ce7cf02f5887631908ed6117342e09a",
     "scripts_build_rigi_estimate.py": "184f4a4531f11d59b779a2e3cfe02255e5e8ee1839acd8f4e4603ab0fc302a13",
     "nacion/data/tax-expenditures.json": "ae9267c257c8866cdc4917968a7f088122e29d09ba9cb5468d66f771033a971f",
     "national_tax_report.py": "1cc34b27c20e5a485faf0949561fd64279429ef9a9039c54b13d3784ff7ce022",
-    "nacion/data/execution-latest.json": "13a24b73ffdb37816f05aed35a304e41d926256c0c38ac3b25406ee1754cd3c7",
-    "national_priorities_report.py": "707b3418461bac74eb4baedbd96760271e1cc5d4d4fded964feef752d509ad28",
-    "nacion/data/benefits.json": "f3f5d08715e037e8fcb4a1a33b783e20be362da8526a9de6652bab2956dd98cd",
+    "nacion/data/execution-latest.json": "3b143e22279300c2eb17fbde39bdbb04cc5460bc83946bd7188dd9840f45e7ef",
+    "national_priorities_report.py": "2eba85d40ecbdecdea4e67065cd4533055273b14701e819650138d45be150b87",
+    "nacion/data/benefits.json": "f1d98ba51e10c84833b3105b7539511f0c332ccb1e3f5f54bde648ac8518d0fa",
     "nacion/priorities-model.js": "1f0b9788e2504bf9d33664fd3320d7ac47bfea42e945202135d9b62c2030ee8c",
-    "nacion/data/budget.json": "19f709358a173c309d4567d1d28456c8007e36faf735e74caaac075a5848df42",
-    "data/ipc_source.json": "a640790c59f81ccf138ca5dfe0c8ceb3e6db739139ceb3fb373c3480f9d46f94",
-    "scripts_export_national_reports.py": "60d806cd08583e52f65fda985c5192e8c7532d63ed07df3a6916daaadca337e1",
-    "national_management_report.py": "107741b38e736a2702f31d257717e7217689dc2ebeeda9cb0a113767c1034501",
-    "nacion/data/gestion.json": "b0d3e319e793c4fd75b2abe36e6e27f1012f08af5923c345688ede2a7cc76818",
+    "nacion/data/budget.json": "7bdd99af835d0b2956cea97355f26b562c9f4c9a434134a4388f69b22fcde216",
+    "data/ipc_source.json": "d2eb193fb4b235376df94aed859ebadd9ad75f03902076d46753188a01105382",
+    "scripts_export_national_reports.py": "0b3440d58972bae8c2df518fdfea49fd15a6eb53c42882966245a9053007033c",
+    "national_management_report.py": "054e678475f22bec29773fa9ed1491cd556b7d56d9d639b2d9493f41b5819d16",
+    "nacion/data/gestion.json": "e3d6f4aba9c1056a2f5998cc25416ad39dc7076aca680a6610f6ae7bf91e3d41",
     "national_decision_report.py": "29d85d5579d361c5139d503de7fd21b3760cdeb6984aba2135aa80ab2fe6c057",
     "national_territory_report.py": "28c7690cfb069f57ee7b5fd292870870312a4a8223f9cb6d066cf142c25c953f",
     "national_portfolio_report.py": "dd76d9323753b13aa1d1647c33611c095bf0d53d1b3707116a473442a2fda9d9",
-    "nacion/data/decisions.json": "e59d8adb538dc2aaa50b62f886d2c9335148eb1999432e74c859ec473143975f",
+    "nacion/data/decisions.json": "192f56b1342b17242f27ac52abc5619368084b7b4da409d2bdc8b6310162b5bb",
     "municipios/assets/manrope-400.ttf": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a",
     "municipios/assets/manrope-700.ttf": "b9584e099e0e7f1e1e914c3037aabb9010c50346a3ce8df5eeeeecc0563044d8"
   },
@@ -34,12 +34,12 @@
       "main": {
         "file": "informe-nacional-nominal-current.pdf",
         "pages": 24,
-        "sha256": "46896ea0cc42840fc69182243a6284a318127786f9de16ad30b8a7aa55b0baf0"
+        "sha256": "3a1d1d982a69973c88262adedf68a885a8dad0b28eee14e808c672c7c84f77e6"
       },
       "full": {
         "file": "informe-nacional-nominal-current-anexo.pdf",
         "pages": 89,
-        "sha256": "d66703d1b5e137411be6cb84ba256064ccac2a9c06c489ce7eda1e5229ee7645"
+        "sha256": "c858c9c9ee3424e995a6c7c061fdf1e8ce7976e2a7f45dbcba9bf26205eb52a5"
       }
     },
     {
@@ -48,12 +48,12 @@
       "main": {
         "file": "informe-nacional-nominal-law.pdf",
         "pages": 24,
-        "sha256": "561b6f1c1edebc2669445ff6ce3a17a6ec5c95f8283e71985266270fd6f28893"
+        "sha256": "136606e6ca3d7a92670e28cd995b8a1b308875d81135abbe5b98e2442e320b46"
       },
       "full": {
         "file": "informe-nacional-nominal-law-anexo.pdf",
         "pages": 89,
-        "sha256": "266a486eb0670d192b4e62abc28de355e2b9b65701dc557ad7b14610d12be0ae"
+        "sha256": "53c011032fa881127edbd29e607812447686cf65001adde77871c9302aeaf69b"
       }
     },
     {
@@ -62,12 +62,12 @@
       "main": {
         "file": "informe-nacional-nominal-closing.pdf",
         "pages": 24,
-        "sha256": "a27fa22134269f89951459c44a435c11f64c08b7ff982c714e70bbc1bf71b937"
+        "sha256": "89f0c24345854e22416e5fe328c611291864f625faa0eeddf82ea4fc0e117478"
       },
       "full": {
         "file": "informe-nacional-nominal-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "b7ac8c149b1c4e3a5e38d0ddb9124c6a33886ccc2298c967735cd872632c6d53"
+        "sha256": "8fa86a8bf8134ea2bc161a6341f22a601ba86c459e2588ccd019e15f3ae38924"
       }
     },
     {
@@ -76,12 +76,12 @@
       "main": {
         "file": "informe-nacional-real-current.pdf",
         "pages": 24,
-        "sha256": "332df7a002efbc8884747b2b31f1b2456a6b8cee07bdc52c19aac3d38ee18fcf"
+        "sha256": "017c74a193234d94e58c37d47f2d3af9f9591f4c5f0e25c80f143d62f6f0fed6"
       },
       "full": {
         "file": "informe-nacional-real-current-anexo.pdf",
         "pages": 89,
-        "sha256": "f2d7511bf8839add11c62a32fdd8b30dee44b84b8bd14cf2f5cff48e121321fa"
+        "sha256": "078e7e52a0bd425f0a5947d5c8c192a24fb81cbd737a515dc6e55751fcf6a651"
       }
     },
     {
@@ -90,12 +90,12 @@
       "main": {
         "file": "informe-nacional-real-law.pdf",
         "pages": 24,
-        "sha256": "13268b20b1024162b87a18ac97fa2da765046200c019fad01203bb8dfc46332f"
+        "sha256": "8d551daf7d2a8eeb7a52a4916a46f4990bf2270f51407f29c2e1ca4a892270ac"
       },
       "full": {
         "file": "informe-nacional-real-law-anexo.pdf",
         "pages": 89,
-        "sha256": "ff74dbe3f985c6c2022e0f4c3bc8ac58e86e25c44d9f0369becd7136a13075ab"
+        "sha256": "2403ce9ad61834a9611fbc8911134780fada2254bbc1d151057fe9e90e2c682c"
       }
     },
     {
@@ -104,12 +104,12 @@
       "main": {
         "file": "informe-nacional-real-closing.pdf",
         "pages": 24,
-        "sha256": "95cbb217f90574591d17f0fa6c9a072fc7d687a10c595540cf42bc42206f440b"
+        "sha256": "22a3f7f4948115d83c2f46b75d4062589a31df4cdd01aedef5f98be44dc316b3"
       },
       "full": {
         "file": "informe-nacional-real-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "290288a4b7e42077fa495f4d6a28c6df5c6846c3cab43c805a629a7d2069cb3c"
+        "sha256": "eab6d78da36d0146bb291741541d639d9f9fd85e8e617fffc4982d7f44ab4199"
       }
     }
   ],
@@ -124,7 +124,7 @@
       "scope": "inmunizaciones",
       "file": "ficha-nacional-inmunizaciones.pdf",
       "pages": 1,
-      "sha256": "3ff6e2c50a05a2fbd3cb66d550e723431d7d852ba32ad14a6b32c7c287c2694b"
+      "sha256": "98c2ebf3b22b861344fb25180095abb9813b98376054490ee315dc4280f762ad"
     },
     {
       "scope": "educacion-superior",
@@ -148,7 +148,7 @@
       "scope": "medicamentos",
       "file": "ficha-nacional-medicamentos.pdf",
       "pages": 1,
-      "sha256": "e5ab704e9bb920b7f4bae57f364e002e4038a66a1eff05336c3aa9d29ec8026c"
+      "sha256": "3fbc826002fc8c7c4244ae4efba637b2747db2c14611e38aee2de5e62b4ccea5"
     },
     {
       "scope": "seguridad-federal",
@@ -183,7 +183,7 @@
       "province": "Catamarca",
       "file": "ficha-nacional-provincia-10.pdf",
       "pages": 1,
-      "sha256": "1cb59cdd3fd7d5429f9a6ef1cc01990f02a5bc0c65eb0f1e30b72b131085a783"
+      "sha256": "03ec157ccf2c9c6771ae2cf3788f540a8f83b5f6bc03ed1275008a1a328bd806"
     },
     {
       "province_id": 14,
@@ -197,14 +197,14 @@
       "province": "Corrientes",
       "file": "ficha-nacional-provincia-18.pdf",
       "pages": 1,
-      "sha256": "ad2d9331d043cd8b27cdf1a74af6e7058046d182231f7264d9d4a9a64ad64d63"
+      "sha256": "753f01a0b0e19192e2a060b84acf6c0da682a1ab807451cc6b8cef948785a2f1"
     },
     {
       "province_id": 22,
       "province": "Chaco",
       "file": "ficha-nacional-provincia-22.pdf",
       "pages": 1,
-      "sha256": "1632d47bea85b2ff3c7caac07f8b8c565bca03883108ef0fbcce584532af41d0"
+      "sha256": "a34fd4f8516db808187d46b8a9d605a8e18040d4dd1ca6d670eac3d058557361"
     },
     {
       "province_id": 26,
@@ -225,7 +225,7 @@
       "province": "Formosa",
       "file": "ficha-nacional-provincia-34.pdf",
       "pages": 1,
-      "sha256": "afed72bb6fb6225629f7faf383d90c9b80b41ea9001a13fefc981eacdd5ba365"
+      "sha256": "d7e801ed3e04645db2be9b6e1225a6f5d120b59cd75f6fa68c22b44c8bf88ec1"
     },
     {
       "province_id": 38,
@@ -246,21 +246,21 @@
       "province": "La Rioja",
       "file": "ficha-nacional-provincia-46.pdf",
       "pages": 1,
-      "sha256": "1e61685b1268e165c393a165c53436dfd50ec093298716e44ca58074ec89c0e6"
+      "sha256": "251d8aed6939f9c051d21665bb544713b502f45ae16c6b28f5aaab5b678123e5"
     },
     {
       "province_id": 50,
       "province": "Mendoza",
       "file": "ficha-nacional-provincia-50.pdf",
       "pages": 1,
-      "sha256": "8fcd2c4413adebb791809914ee5cb9c44aaf97771c7e76c559915212dcd5dbf4"
+      "sha256": "64c4e115bb44b09fee754dfb8b2543bc1cc7134fab76b38249300a14672d9af3"
     },
     {
       "province_id": 54,
       "province": "Misiones",
       "file": "ficha-nacional-provincia-54.pdf",
       "pages": 1,
-      "sha256": "5830242806047dafc8997f192b7c5012d7a94f498b695e44da04f25dab36e4dd"
+      "sha256": "e9d0ce5e808c753a551f01122e4499f03a2a7cc90ad037057bc2bbaa42e34514"
     },
     {
       "province_id": 58,
@@ -274,49 +274,49 @@
       "province": "Río Negro",
       "file": "ficha-nacional-provincia-62.pdf",
       "pages": 1,
-      "sha256": "08779e9acb59699b05555ddc9656d0460eb0921861331ed369b26636d3383d76"
+      "sha256": "888ef3043571f28f4d70f035cb714d75e1ff7d4ebe7849d0f579aa00e885b25b"
     },
     {
       "province_id": 66,
       "province": "Salta",
       "file": "ficha-nacional-provincia-66.pdf",
       "pages": 1,
-      "sha256": "df4c55d47345d8015beea3066883f8908eb19586633fc102c11f74805d96aa1a"
+      "sha256": "0c2a1fbcbca287f00516eb4a0cea441dc72d618a57ce29fb9e264a0bd52e8e71"
     },
     {
       "province_id": 70,
       "province": "San Juan",
       "file": "ficha-nacional-provincia-70.pdf",
       "pages": 1,
-      "sha256": "4bd94a1003e9381bc0372f5c620f13364d76ecbf906830e923fbbe27e925d058"
+      "sha256": "6303a04ec27cd78a27225ce63ac2e95219f27b52a820c7820d85485c75930b66"
     },
     {
       "province_id": 74,
       "province": "San Luis",
       "file": "ficha-nacional-provincia-74.pdf",
       "pages": 1,
-      "sha256": "fa865673f871a18dad9851befc98d60424b88517004e512fef446932c5187dc0"
+      "sha256": "c358ab8e4471ed6c1bda98c115a55550c5567f833ff4f427fd766cd3d9ac734c"
     },
     {
       "province_id": 78,
       "province": "Santa Cruz",
       "file": "ficha-nacional-provincia-78.pdf",
       "pages": 1,
-      "sha256": "a57c76f7b0cd9f26d7048aef7ee81841107d23953088e063b0711103287fd98e"
+      "sha256": "4289665e9bbc0851aa7fee028972b69480ebca894f62135a7a76c4c16512b460"
     },
     {
       "province_id": 82,
       "province": "Santa Fe",
       "file": "ficha-nacional-provincia-82.pdf",
       "pages": 1,
-      "sha256": "7e4b0ca141786682a1711516662823760b7348fc40f5d8749d210d9392730aa0"
+      "sha256": "492b8528a2450205a62f93e8cf90e7e82932c8ac665a420b36b79f4e6f62088b"
     },
     {
       "province_id": 86,
       "province": "Santiago del Estero",
       "file": "ficha-nacional-provincia-86.pdf",
       "pages": 1,
-      "sha256": "03a5a4e6368923198df767287b203b08133753f895bf5b46d822bbe303189962"
+      "sha256": "e7b6b0d344cda950d9b6560c2dfe1ebbed29b4d6138e7179a3540aea9ccf8bf7"
     },
     {
       "province_id": 90,
@@ -330,7 +330,7 @@
       "province": "Tierra del Fuego",
       "file": "ficha-nacional-provincia-94.pdf",
       "pages": 1,
-      "sha256": "e917b50bd259b12f4debb410b309c1d49c5c8d02d4e8af214e98a879031c9314"
+      "sha256": "98e12b48ff54428b2de98b8f9cef43392cff27fe63bf8cc8a57d350e80509fe6"
     }
   ],
   "portfolios": [
@@ -339,105 +339,105 @@
       "name": "Poder Legislativo Nacional",
       "file": "ficha-nacional-cartera-1.pdf",
       "pages": 2,
-      "sha256": "bbf352607693371490922dc30522334b1867e4da777bd4287cc394274cd972bf"
+      "sha256": "b9c56b1f6d0764c20e86c54b27119958f64192bcb1640488ada86b8b1ddf6fca"
     },
     {
       "portfolio_id": 5,
       "name": "Poder Judicial de la Nación",
       "file": "ficha-nacional-cartera-5.pdf",
       "pages": 3,
-      "sha256": "63b70a924f204ad07b249a219f8a5364f32f61f64ef245cec3865ff25b60de6a"
+      "sha256": "3e1cd10b6ea45781929b92c5bd19ce00375207042dbfd897bbc67d550d103878"
     },
     {
       "portfolio_id": 10,
       "name": "Ministerio Público",
       "file": "ficha-nacional-cartera-10.pdf",
       "pages": 3,
-      "sha256": "22b5915187a8b992d0feaddaeea3e1ed503fdd87dadb63472cec16f3acddf0bb"
+      "sha256": "a83f5ef8ee1ceb1f1ce3824ff1f823b833727156467a7a41d0ada25af233c483"
     },
     {
       "portfolio_id": 20,
       "name": "Presidencia de la Nación",
       "file": "ficha-nacional-cartera-20.pdf",
       "pages": 3,
-      "sha256": "29340b091241ec907b68c32f95d92ddd33c97263032ba5fd61c58df6879afd13"
+      "sha256": "9e7785088e8e5c7825dd81d5f9bf67fab17e793c7149cb3c45e79add06f480c0"
     },
     {
       "portfolio_id": 25,
       "name": "Jefatura de Gabinete de Ministros",
       "file": "ficha-nacional-cartera-25.pdf",
       "pages": 3,
-      "sha256": "ff585ddcaf433baceca7b7ef9d9a09188f2ab812a2e3814bf9f8b3c09d439604"
+      "sha256": "e7df6a8d20123ebd546970f238a6a32914c95aa1b354960434958f2e91bae760"
     },
     {
       "portfolio_id": 35,
       "name": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
       "file": "ficha-nacional-cartera-35.pdf",
       "pages": 3,
-      "sha256": "87df673f96e88de9311e350ea97764c75f1b5a8ed0a2f73a372915d9c35957f8"
+      "sha256": "e6e6c41a62f6527c415c125e4ab2f4501e6368a41b6e5fada528fd3eb0aa13c4"
     },
     {
       "portfolio_id": 40,
       "name": "Ministerio de Justicia",
       "file": "ficha-nacional-cartera-40.pdf",
       "pages": 2,
-      "sha256": "f8aeea28227b8b89907d98862e00dff882fd64b0a950d3adfe96e423579832dc"
+      "sha256": "6f861fa3c9cfca59de495b5d77ff725360700eb0479290398d20296c35a9c778"
     },
     {
       "portfolio_id": 41,
       "name": "Ministerio de Seguridad Nacional",
       "file": "ficha-nacional-cartera-41.pdf",
       "pages": 3,
-      "sha256": "4cb848b4cae18e9eb81ddab86ce4f1c1581f3b100d145b5ccb8b6926ec48fe9b"
+      "sha256": "71927bc2df981e1e31d08745ac3f00b1088212c6339751d590a4cceb6a95ed32"
     },
     {
       "portfolio_id": 45,
       "name": "Ministerio de Defensa",
       "file": "ficha-nacional-cartera-45.pdf",
       "pages": 3,
-      "sha256": "5ada365b59d53ebfcdd25a8fc9a11cdc2395c2a2bc4c6bee5a3448fbf337fcb8"
+      "sha256": "f1fae4e7c6b352c3074a471319de15d5aa00cd021609644fe9c7dfe9d19554ad"
     },
     {
       "portfolio_id": 50,
       "name": "Ministerio de Economía",
       "file": "ficha-nacional-cartera-50.pdf",
       "pages": 3,
-      "sha256": "dcb40a0f44c4ce9b619509e5d1eca737e3de6fd32f12a7063fec00063966c8b5"
+      "sha256": "1843451342d8501e047df43905cb65efcb302e6f0a9c1eaca154334cfae0cf4a"
     },
     {
       "portfolio_id": 80,
       "name": "Ministerio de Salud",
       "file": "ficha-nacional-cartera-80.pdf",
       "pages": 3,
-      "sha256": "d859ef7936323efc971767537924e9ba42d74e6ea2e85126dcc61a7493bee495"
+      "sha256": "9c2581198d471729f6e9d95f4218bcb04dc60446647ed31ef333c9de41f22c1c"
     },
     {
       "portfolio_id": 88,
       "name": "Ministerio de Capital Humano",
       "file": "ficha-nacional-cartera-88.pdf",
       "pages": 3,
-      "sha256": "172cafce27e4fa976dbc7074d80111fd7d9181e9c9a01ecda31cfbfc795d583a"
+      "sha256": "7e5acdeeca160ccc5ecf5dac846e93b25c9f2de6e2eb612bea35f82bd75ee1a4"
     },
     {
       "portfolio_id": 89,
       "name": "Ministerio de Desregulación y Transformación del Estado",
       "file": "ficha-nacional-cartera-89.pdf",
       "pages": 2,
-      "sha256": "093d6e312e1a7441406a2015b009b7f8c66bb38154e682c399da2068d7d838a5"
+      "sha256": "ee57d7fd1a2f49a0005fa4f3c2621fec93246c0abbebc24a41d74610da3723e8"
     },
     {
       "portfolio_id": 90,
       "name": "Servicio de la Deuda Pública",
       "file": "ficha-nacional-cartera-90.pdf",
       "pages": 2,
-      "sha256": "987cc96841f65778f58fac7b9303ccdcdb41b3477039a984ce745e64972c548a"
+      "sha256": "7d4b46bfaf85d999ffb373474ab5eaa2809a6a1999962833965a9a663de8fb25"
     },
     {
       "portfolio_id": 91,
       "name": "Obligaciones a Cargo del Tesoro",
       "file": "ficha-nacional-cartera-91.pdf",
       "pages": 2,
-      "sha256": "b1395ed423b6d730b9ffda2922d377ed2342a7f1f76dff792a1ca4b2e3af8ec8"
+      "sha256": "e2daa3ebf8258416921083f63879ba87cd6100b1371345b64d711cfc89d1804a"
     },
     {
       "portfolio_id": 30,

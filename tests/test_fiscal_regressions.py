@@ -271,9 +271,9 @@ class FiscalRegressionTests(unittest.TestCase):
                 delta=1,
             )
         first = rows[0]
-        self.assertEqual(float(first['total_service_ars_m']), 1678989)
-        self.assertEqual(first['valuation_date'], '2026-06-30')
-        self.assertEqual(first['period_label'], 'Jul–dic 2026')
+        self.assertEqual(float(first['total_service_ars_m']), 490350)
+        self.assertEqual(first['valuation_date'], '2026-09-30')
+        self.assertEqual(first['period_label'], 'Oct–dic 2026')
         self.assertEqual(rows[1]['period_label'], '2027')
         frontend = (ROOT / 'index.html').read_text(encoding='utf-8')
         self.assertIn('Calendario anual de servicios de deuda', frontend)

@@ -24,10 +24,10 @@ test('execution uses full matched months and observed monthly deflation',()=>{
   const model=M.comparisons(B,G,'execution');
   assert.equal(model.rows.filter(r=>r.change!==null).length,29);
   near(model.total.after,G.execution.closed.total.real);
-  const intel=model.rows.find(r=>r.id==='2-12');near(intel.after,306717.8330739776);
+  const intel=model.rows.find(r=>r.id==='2-12');near(intel.after,346565.1461916306);
   const r=model.rows.find(r=>r.id==='1-1');
-  near(r.before,490950.69875492);near(r.after,483887.199216574);
-  near(r.change,-1.43873907426,1e-7);
+  near(r.before,531159.74718675);near(r.after,531455.9420501052);
+  near(r.change,0.055763800800767704,1e-7);
   assert.notEqual(r.after,B.functions.find(f=>f.id===r.id).accrued);
 });
 test('project can be compared to each of three annual bases, using annual mean inflation',()=>{
@@ -70,17 +70,18 @@ test('the existing priorities link opens the execution section',()=>{
 
 test('share reading distinguishes less spending from greater participation across modes',()=>{
  const r=M.comparisons(B,G).rows.find(r=>r.id==='3-15');
- assert.match(M.shareReading(r),/cae en términos reales, pero gana participación/);
- assert.match(M.shareReading(r,'amendments'),/crédito autorizado cae en pesos corrientes/);
- assert.match(M.shareReading(r,'project'),/gasto propuesto/);
+ assert.equal(M.shareReading(r),'');
+ const compositional={change:-2,shareChange:1};assert.match(M.shareReading(compositional),/cae en términos reales, pero gana participación/);
+ assert.match(M.shareReading(compositional,'amendments'),/crédito autorizado cae en pesos corrientes/);
+ assert.match(M.shareReading(compositional,'project'),/gasto propuesto/);
  assert.equal(M.shareReading({change:null,shareChange:1}),'');
  assert.equal(M.shareReading({change:-.01,shareChange:.001}),'');
  assert.match(M.shareReading({change:5,shareChange:-1}),/sube.*pierde participación/);
 });
 test('interest card distinguishes spending level, change, shares and rest of spending',()=>{
  const model=M.comparisons(B,G),i=M.interestComparison(model);
- near(i.row.after,14185456.356186235);near(i.row.delta,2781185.2268085163);
- near(i.row.shareAfter,10.522380784762685);
+ near(i.row.after,15893818.477426063);near(i.row.delta,2272379.9000679925);
+ near(i.row.shareAfter,10.727619936789742);
  near(i.rest.after+i.row.after,model.total.after);
  assert.ok(i.rest.change<model.total.change);
  const incomplete=structuredClone(model);incomplete.total.after=null;
