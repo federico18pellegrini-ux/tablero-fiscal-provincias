@@ -21,7 +21,7 @@ INPUTS=['data/annual_fiscal_accounts.json','data/budget_execution_2026.json',
  'data/government_results_provinces.json','informacion_consolidada_2026_normalizado.csv',
  'informacion_consolidada_2025_normalizado.csv','data/ipc_national_index.csv',
  'data/ron_2025_import.json','data/meta.json','data/pba_execution_latest.json','data/pba_execution_q3.json','data/debt/pba_debt_profile_2026q1.json','dashboard_reclamos_nacion_provincias.json','data/pba_comparison.json','dashboard_real_dynamics_2026.json','data/top_comparable_import.json']
-BUILD_INPUTS=INPUTS+['data/provincial_recent_sources_review.json','data/fiscal_local_updates.json','data/fiscal_q2_2026.json','data/pba_capital_detail.json','scripts_export_management_reports.py','assets/report-fonts/Lato-Regular.ttf','assets/report-fonts/Lato-Bold.ttf']
+BUILD_INPUTS=INPUTS+['data/pba_budget_2027.json','data/provincial_recent_sources_review.json','data/fiscal_local_updates.json','data/fiscal_q2_2026.json','data/pba_capital_detail.json','scripts_export_management_reports.py','assets/report-fonts/Lato-Regular.ttf','assets/report-fonts/Lato-Bold.ttf']
 INK='#172E46';TEAL='#14796F';BLUE='#3679AA';MUTED='#536578';PALE='#EDF4F6';LINE='#D5E1E6';RUST='#A94F38';GOLD='#BB8B3A'
 MM=72/25.4;W,H=A4
 SITE='https://tablero.federicopellegrini.com.ar/'
@@ -88,7 +88,7 @@ class ReportData:
     if r['category_normalized'] in ['Total | (1) + (2)','CFI | Neta','Financiamiento Educativo','Compensación Consenso Fiscal']:
      if k in self.ron:raise ValueError(f'Duplicate RON aggregate: {k}')
      self.ron[k]=float(r['value_millions'])
-  self.transfer_cut=max(k[1] for k in self.ron);self.reviewed=max(self.q2['reviewed_at'],self.annual['reviewed_at'],self.budget['reviewed_at'],self.services['reviewed_at'],self.latest_pba['reviewed_at'],jsonfile('data/meta.json')['sources']['transferencias_nacion_2026'].get('reviewed_at',''))
+  self.transfer_cut=max(k[1] for k in self.ron);self.reviewed=max(jsonfile('data/pba_budget_2027.json')['reviewed_at'],self.q2['reviewed_at'],self.annual['reviewed_at'],self.budget['reviewed_at'],self.services['reviewed_at'],self.latest_pba['reviewed_at'],jsonfile('data/meta.json')['sources']['transferencias_nacion_2026'].get('reviewed_at',''))
  def annual_row(self,province,year):
   return next((r for r in self.annual['rows'] if r['province']==province and r['year']==year and r['status']=='observed'),None)
  def transfers(self,province,through=None,category='Total | (1) + (2)'):
@@ -299,9 +299,11 @@ class Report:
   self.text('Otra apertura del mismo gasto: no se suma al cuadro anterior.',18,197,9,color=MUTED)
   for i,(key,label) in enumerate([('55','Vialidad'),('84','Cultura y Educación'),('57','Instituto de la Vivienda'),('53','Infraestructura')]):
    r=next(x for x in d['institutions'] if x['id']==key)['capital'];v=r['real_change_pct'];self.text(label,18,208+i*8,10);self.right(amount(r['current']),148,208+i*8,9.5);self.right(('+' if v>0 else '')+pct(v),192,208+i*8,10,True,RUST if v<0 else TEAL)
-  self.paragraph('La apertura por organismo incluye transferencias y aportes financieros. Para identificar el recorte de cada ruta, escuela u obra hidráulica todavía falta una ejecución semestral por proyecto. El costo actualizado del mapa de obras no reemplaza ese dato.',18,245,174,9.7,12.5,max_end=264)
-  self.note('CGP: APNF, devengado enero-junio 2025 y 2026. Ajuste por IPC promedio semestral. Obras y equipamiento = inversión real directa; no incluye transferencias de capital.',268,max_end=280)
-  self.link('Datos y fuentes de las 28 funciones y 53 organismos',SITE+'data/pba_capital_detail.json',18,279)
+  budget=jsonfile('data/pba_budget_2027.json')
+  self.section('C','Presupuesto 2027: qué se autorizó',239)
+  self.paragraph(f'Sancionado el 18/12: {amount(budget["spending"])} de gasto y {amount(budget["capital"])} de capital ({pct(budget["capital_share_pct"])} del total). Importes corrientes previstos, no ejecutados. Salud: $2,26 billones de gasto <b>no salarial</b>. IIBB mantiene alícuotas; regularización de agentes de recaudación: hasta 48 cuotas.',18,247,174,9.7,12.5,max_end=268)
+  self.note('2026: CGP, APNF devengado; IPC promedio semestral. Falta ejecución por proyecto. 2027: comunicados de ambas cámaras; anexos finales y promulgación pendientes.',270,max_end=280)
+  self.link('Presupuesto 2027: datos, impuestos y fuentes',SITE+'data/pba_budget_2027.json',18,279)
 
  def page_agenda(self):
   m=self.m;t=m['transfers'];year=t['through'][:4];month=MONTHS[int(t['through'][-2:])-1]
@@ -331,6 +333,9 @@ class Report:
    kind={'reclamo':'reclamo provincial','anticipo':'anticipo acordado','acuerdo':'acuerdo de pago','pago':'cobro informado','credito_compensable':'crédito para compensar obligaciones'}.get(record['kind'],record['kind'])
    federal=f'<b>Relación con Nación.</b> {formatted} como {kind}, según {escape(record["source"]["institution"])} ({date_label(record["published_at"])}). '+('Incluye $4,7 billones de deuda directa, $10,1 billones de obras y $4,3 billones de programas.' if m['province']=='Buenos Aires' else 'El monto conserva el alcance del documento; no se suma a las transferencias recibidas.')
   else:federal='Las transferencias automáticas se distribuyen por ley. Los envíos discrecionales y los reclamos pendientes se analizan por separado.'
+  if m['province']=='Buenos Aires':
+   budget=jsonfile('data/pba_budget_2027.json')
+   federal=f'<b>Relación con Nación.</b> El Senado informó un reclamo de alrededor de {amount(budget["nation_claim"]["amount"])} el 18/12 y la incorporación de un Fondo de Recupero. Es una referencia redondeada: conserva por separado la desagregación anterior de $19,10 billones; no se suma a los ingresos cobrados.'
   self.paragraph(federal,18,92,174,10.5,14.3,max_end=113)
   self.section('B','La deuda importa por cuánto y cuándo se paga',120)
   projection=m['projection'];debt=m['debt'];rank=next((r for r in self.d.q2['ranking'] if r['province']==m['province']),None);debt_ratio=rank['debt_income_pct'] if rank else None
