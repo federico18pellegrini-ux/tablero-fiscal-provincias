@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "province": "Buenos Aires",
+  "year": 2027,
+  "reviewed_at": "2026-12-18",
+  "legislative_status": "sancionado",
+  "sanction_date": "2026-12-18",
+  "law_number": null,
+  "promulgation_date": null,
+  "unit": "ARS millions",
+  "price_basis": "nominal",
+  "amount_precision": "rounded_official_communication",
+  "spending": 58650000,
+  "capital": 4050000,
+  "capital_share_pct": 6.905370843989769,
+  "income": null,
+  "financial_balance": null,
+  "legislative_note": "Sanción confirmada por ambas cámaras. Número de ley, promulgación y anexos definitivos pendientes de conciliación.",
+  "reading": "De cada $100 de gasto previsto, $6,9 se destinan a capital: obras, equipamiento, transferencias de capital e inversión financiera. El seguimiento de 2027 deberá mostrar cuánto se ejecuta y qué se entrega.",
+  "tax_changes": [
+    "Ingresos Brutos mantiene alícuotas y actualiza los límites de facturación para beneficios a MiPyMEs.",
+    "Regularización de deudas de agentes de recaudación: hasta 48 cuotas y reducción de intereses de entre 20% y 60%, según el comunicado de Diputados.",
+    "Se mantienen las alícuotas de Automotor y Sellos. Mantener alícuotas no garantiza una boleta igual: también inciden la valuación y la base imponible."
+  ],
+  "announced_allocations": [
+    {
+      "label": "Salud · gasto no salarial",
+      "amount": 2260000,
+      "scope": "Excluye salarios. Proyecto original, p. 30: $2.256.109 millones; comunicado de sanción redondeado a $2,26 billones.",
+      "scope_verified": true
+    },
+    {
+      "label": "Educación · políticas destacadas",
+      "amount": 1930000,
+      "scope": "Programas destacados en el comunicado; no equivale al gasto total de Educación.",
+      "scope_verified": false
+    },
+    {
+      "label": "Protección social · políticas destacadas",
+      "amount": 2320000,
+      "scope": "Importe anunciado por el Senado; no sumar a clasificaciones funcionales sin conciliar cobertura.",
+      "scope_verified": false
+    },
+    {
+      "label": "Seguridad y servicio penitenciario · políticas destacadas",
+      "amount": 1980000,
+      "scope": "Equipamiento, infraestructura y capacitación destacados; no se presenta como gasto total de la función.",
+      "scope_verified": false
+    }
+  ],
+  "nation_claim": {
+    "amount": 20000000,
+    "qualifier": "aproximado",
+    "as_of": "2026-12-18",
+    "label": "Reclamo provincial a Nación",
+    "note": "Referencia redondeada del Senado, alrededor de $20 billones. No sustituye la desagregación documentada de $19,1 billones ni se registra como ingreso cobrado.",
+    "source_url": "https://www.senado-ba.gov.ar/Prensa_Noticia_Individual.aspx?IdNoticia=18609"
+  },
+  "pending": [
+    "Conciliar texto sancionado y anexos finales con el proyecto original.",
+    "Verificar número de ley y promulgación.",
+    "Verificar por separado la sanción de las autorizaciones de financiamiento y los fondos extraordinarios municipales.",
+    "Conciliar partidas por función, programa, obra y municipio antes de calcular variaciones reales."
+  ],
+  "sources": [
+    {
+      "label": "Senado bonaerense · sanción del Presupuesto y Ley Impositiva",
+      "url": "https://www.senado-ba.gov.ar/Prensa_Noticia_Individual.aspx?IdNoticia=18609",
+      "archive": "data/pba_sources/budget-2027/senado-18609.html",
+      "sha256": "57cb22052a6c1c971010a2c7d7059e404ea51e8ed1aa7610177b5857ce02e2f8",
+      "published_at": "2026-12-18"
+    },
+    {
+      "label": "Diputados · Presupuesto y Fiscal Impositiva 2027",
+      "url": "https://www.hcdiputados-ba.gov.ar/index.php?idNoticia=7005&page=prensa&section=noticia",
+      "archive": "data/pba_sources/budget-2027/diputados.html",
+      "sha256": "58e6f1407512dd1d44b35b715b83496f8908d8bb724489537fd4ec479463359a",
+      "published_at": "2026-12-18"
+    }
+  ],
+  "project_source": {
+    "url": "https://intranet.hcdiputados-ba.gov.ar/proyectos/26-27PE1012026-11-0519-29-54.pdf",
+    "sha256": "4a487a751c34a63798b757d34fd6e72347d3f1fb0e8b6cff34bcd040071a4218",
+    "page": 30,
+    "scope": "Proyecto original; se usa sólo para delimitar el gasto no salarial en Salud, no para afirmar que todos los anexos quedaron sancionados sin cambios.",
+    "page_archive": "data/pba_sources/budget-2027/page-30.png"
+  }
+}

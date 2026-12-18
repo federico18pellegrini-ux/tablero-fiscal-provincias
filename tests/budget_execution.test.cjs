@@ -33,3 +33,15 @@ test('costs distinguish startup, recurring and funding without blank assumptions
  for(const patch of [{unit:null},{months:0},{months:13},{months:1.5},{funding:-1},{quantity:Infinity}])assert.equal(proposalCost({...v,...patch}),null);
  assert.deepEqual(proposalCost({quantity:0,unit:0,months:1,startup:0,funding:0}),{recurring:0,total:0,gap:0});
 });
+
+const {budget2027Share}=require('../provincial-budget-2027.js');
+test('2027 budget is a separate nominal envelope, not an execution ratio',()=>{
+ const d=require('../data/pba_budget_2027.json');
+ assert.equal(d.year,2027);assert.equal(d.price_basis,'nominal');
+ assert.equal(d.income,null);assert.equal(d.financial_balance,null);
+ assert.ok(Math.abs(budget2027Share(d)-d.capital_share_pct)<1e-12);
+ assert.equal(budget2027Share({spending:0,capital:1}),null);
+ assert.equal(budget2027Share({spending:100,capital:null}),null);
+ assert.equal(d.announced_allocations[0].label,'Salud · gasto no salarial');
+ assert.equal(d.nation_claim.qualifier,'aproximado');
+});

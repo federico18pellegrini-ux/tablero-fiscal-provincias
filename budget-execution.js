@@ -12,6 +12,7 @@ function proposalCost(v){
 function budgetParagraph(host,text,className='federal-note'){const p=document.createElement('p');p.className=className;p.textContent=text;host.append(p);return p;}
 function completionTable(caption,headers,rows){const box=managementTable(caption,headers,rows);box.classList.add('completion-table');box.querySelectorAll('tbody tr').forEach(tr=>Array.from(tr.children).forEach((cell,i)=>cell.dataset.label=headers[i]));return box;}
 function renderBudgetExecution(){
+ if(typeof renderBudget2027==='function')renderBudget2027();
  if(!document.getElementById('incomeView'))return;
  if(!budgetExecutionData){
   if(!budgetExecutionRequest)budgetExecutionRequest=fetch('data/budget_execution_2026.json?v=20260906-13').then(r=>{if(!r.ok)throw Error('budget');return r.json();}).then(d=>{budgetExecutionData=d;renderBudgetExecution();}).catch(()=>{budgetExecutionRequest=null;let h=document.getElementById('budgetExecution');if(!h){h=document.createElement('section');h.id='budgetExecution';document.getElementById('incomeView').append(h);}h.textContent='No se pudo cargar presupuesto y ejecución. Cambiá de provincia para reintentar.';});
