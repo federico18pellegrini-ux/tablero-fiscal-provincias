@@ -37,7 +37,14 @@
   }
   function sync(){
     document.querySelectorAll('[data-price],[data-base],[data-lens],[data-rank],[data-history]').forEach(b=>{const k=['price','base','lens','rank','history'].find(k=>b.dataset[k]);b.setAttribute('aria-pressed',String(state[k]===b.dataset[k]));});
-    const u=new URL(location.href);u.searchParams.set('precios',state.price);u.searchParams.set('base',state.base);u.searchParams.set('vista',state.lens);if(state.province)u.searchParams.set('provincia',state.province);else u.searchParams.delete('provincia');history.replaceState(null,'',u);
+    const u=new URL(location.href);
+    // Keep default views at /nacion/ without losing explicit filters or anchors.
+    u.searchParams.delete('referencia');
+    for(const [key,value,defaultValue] of [['precios',state.price,'real'],['base',state.base,'current'],['vista',state.lens,'topics']]){
+      if(value===defaultValue)u.searchParams.delete(key);
+      else u.searchParams.set(key,value);
+    }
+    if(state.province)u.searchParams.set('provincia',state.province);else u.searchParams.delete('provincia');history.replaceState(null,'',u);
     readingControls();
     window.dispatchEvent(new CustomEvent('national:state',{detail:{price:state.price,base:state.base}}));
     document.querySelectorAll('.base-key').forEach(el=>el.textContent=baseLabel());
