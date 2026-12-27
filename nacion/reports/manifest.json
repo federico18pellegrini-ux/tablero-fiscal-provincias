@@ -3,7 +3,7 @@
   "execution_cutoff": "2026-12-22",
   "project_comparison_cutoff": "2026-09-15",
   "inputs": {
-    "nacion/data/budget-final-review.json": "cf00dc41987767a1dee34365b124c3d2e63b6c4bf6f5b0e8efdf5419cd918f5f",
+    "nacion/data/budget-final-review.json": "602b95767e01d34b8c1404bff041bc5215fbeebcbc42800047f527aa170ede5d",
     "nacion/data/debt-latest.json": "95ba9ee688e2e87d95144662ed8cc79d75f7a5d510603ba1e485d72bc1d8e7ec",
     "national_debt_updates.py": "24dc531a2adc97d1010dfc63c72cad58e6aee8010de4bf0228678b685eaa55b8",
     "nacion/data/legislative-status.json": "51c4eefb358cbd78f0e4239ac1ff059008185526cbbb69eea05d2dfa26c849f7",
@@ -35,12 +35,12 @@
       "main": {
         "file": "informe-nacional-nominal-current.pdf",
         "pages": 24,
-        "sha256": "8081ecc83b38fe0e3c21adb63b7ce953fec3865364127e64451d118b22a891e8"
+        "sha256": "52e3b486f21aa460a3336f84c42bd995c3beb8793b368644085f26359368fd73"
       },
       "full": {
         "file": "informe-nacional-nominal-current-anexo.pdf",
         "pages": 89,
-        "sha256": "ef5981c6cf29007a690e9e1364d69b8fd25846616e08c11d6a271641a4e650de"
+        "sha256": "7087ffead594a92c7dd59b9436279cce3b6896bef3957bef5000f423d2cce2da"
       }
     },
     {
@@ -49,12 +49,12 @@
       "main": {
         "file": "informe-nacional-nominal-law.pdf",
         "pages": 24,
-        "sha256": "0ebe7c53c03662582d5a2747744dd2f0dded1498cba077fba27c26662b83f80d"
+        "sha256": "0667392e40abf5df7c58768bb6eafc10645fa6b0e09f3c61d4b7b181645a39a9"
       },
       "full": {
         "file": "informe-nacional-nominal-law-anexo.pdf",
         "pages": 89,
-        "sha256": "8ee07ba1db05de2ea8699a6c3250fb5c9d8f4567f53be4272a5f6f0e17aa75f1"
+        "sha256": "7b389954109825d0add309953250f59347a936b2d434878b7ed45df31588fbb4"
       }
     },
     {
@@ -63,12 +63,12 @@
       "main": {
         "file": "informe-nacional-nominal-closing.pdf",
         "pages": 24,
-        "sha256": "7265fbf69183d4d620060265497343a8f104c285b8ce5a025186c88722db358b"
+        "sha256": "25ca84e9f8a5baf2f60ede6f22ff001f459736cd74026e0019e22cd669ea24d6"
       },
       "full": {
         "file": "informe-nacional-nominal-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "685ae569417f9bbd6aaf73988ec2438f094ca5d37833c358ea93ac24ab6486f1"
+        "sha256": "f5a8457538bc7e4fc6e9d50afbf92d0c289082ff1f30470468124e6897b1478a"
       }
     },
     {
@@ -77,12 +77,12 @@
       "main": {
         "file": "informe-nacional-real-current.pdf",
         "pages": 24,
-        "sha256": "a0e8a0a33a278702054c1cdf8a6dd249243627f2a3db73952c8e3045a0e59fa9"
+        "sha256": "8c011ffacffee16935441c1e2bee9a0e2a6ddf2110ad661c16d90f5e50824331"
       },
       "full": {
         "file": "informe-nacional-real-current-anexo.pdf",
         "pages": 89,
-        "sha256": "eac97a259b05b1272c2556948e97bbc24f748ea8219c435e4ae87988653e4d65"
+        "sha256": "05300b01e5ead9a293c113b163796a41f073304e305677adfb87a8823869f612"
       }
     },
     {
@@ -91,12 +91,12 @@
       "main": {
         "file": "informe-nacional-real-law.pdf",
         "pages": 24,
-        "sha256": "d5dd9311d03545cda4e48d2992d8deb12d6dc978e03a7f8d2643c72ece7929e6"
+        "sha256": "0a03ea0e822880e42846696fc3b7576b4ba119db9359769f542e588da4cdd7af"
       },
       "full": {
         "file": "informe-nacional-real-law-anexo.pdf",
         "pages": 89,
-        "sha256": "8903cdedb0c68b353049d45c280b45415afdfa3be310daa06bf494ae9c53d2d9"
+        "sha256": "b73f65171ef79a78b98e1eecca7cef670812fb61ecb66faf5be581434f9f8342"
       }
     },
     {
@@ -105,12 +105,12 @@
       "main": {
         "file": "informe-nacional-real-closing.pdf",
         "pages": 24,
-        "sha256": "2c23926a2dd14214acf0f1a8dd31ca2f637772eb34bcc82cfcd104e9f8b4983b"
+        "sha256": "e0a84c0874f53fb136207a5a099d512474b388a71df52ae28c2bc527fae919f9"
       },
       "full": {
         "file": "informe-nacional-real-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "92e1a38693074a44e9d3de475743a89781a58ee6d20636d83bdb5bab178c2813"
+        "sha256": "54e8ea883694340e9e660fed0909305f0956060b498bf2090e1312676dd3ac97"
       }
     }
   ],
@@ -131,7 +131,7 @@
       "scope": "educacion-superior",
       "file": "ficha-nacional-educacion-superior.pdf",
       "pages": 1,
-      "sha256": "d25208295905fbe2f410d24eb8361233e46cc1d9174699481c03f74ce20cb21f"
+      "sha256": "0a9be583d9f30879f9726ea28ce76276b22350fdf5727e4b2f66b229f6d32ed2"
     },
     {
       "scope": "jubilaciones",
