@@ -1,0 +1,25 @@
+# Actualización Nación y siete jurisdicciones · 27/12/2026
+
+## Datos incorporados
+
+- Recaudación propia: CABA y Salta avanzan de septiembre a octubre; Chaco, La Rioja, Mendoza, Santa Cruz y Tucumán, de octubre a noviembre. Quedan 17 jurisdicciones a noviembre y siete a octubre. Son 34 observaciones tributarias nuevas y ninguna revisión de importes anteriores (top-revisions.json). Se conserva la serie 2025 y se recalculan acumulados y variaciones reales mes a mes con IPC observado. La matriz fiscal y el ranking mantienen junio, sin mezclar cortes.
+- Santa Cruz: se recuperó el detalle embebido del portal ASIP de noviembre. Recaudación tributaria comparable $44.102.647.729,82; se excluyen $948.626.124,10 de pesca y tasas del total publicado de $45.051.273.853,92. No se incorpora el total DNAP de distinta cobertura como si fueran sólo impuestos.
+- APN: ZIP anual, mensual y totales con fecha interna 22/12/2026. Vigente $167.821.880,300 millones, devengado $159.231.336,512 millones, pagado $148.508.565,120 millones; ejecución 94,8812%, obligaciones devengadas menos pagadas $10.722.771,392 millones. Las cinco aperturas concilian. Enero–noviembre permanece en $142.348.168,756 millones; diciembre es parcial y no se deflacta con IPC proyectado. Se conserva la comparación real cerrada a noviembre.
+- Caja SPN noviembre: ingresos $15.150.124,8 millones; gasto primario $13.124.721,2 millones; resultado primario $2.025.403,6 millones; intereses netos $1.992.256 millones; superávit financiero $33.147,6 millones. Enero–noviembre: $4.925.567,6 millones de superávit. La serie mensual de cinco agregados se toma de la misma edición del archivo, concilia con sus acumulados y conserva las observaciones anteriores como historial. La comparación real detallada del cuadro legado permanece enero–agosto, con fecha explícita.
+- Presupuesto nacional 2027: estado actualizado a sanción definitiva informada por Diputados el 22/12. La página original devuelve 403; se registra evidencia del índice oficial (título, fecha, votación y consulta). La base numérica sigue siendo el proyecto del 15/09: no se inventan partidas de los anexos finales ni número de ley o promulgación. El análisis OPC de la media sanción se identifica como antecedente, no como conciliación de la sanción final.
+- OPC ejecución noviembre: se integra publicación HTML oficial y acceso al informe en web/PDF. La descarga PDF devuelve 410; no se transcribieron sus cuadros inaccesibles ni se equipara su alcance APN con caja SPN.
+- RIGI: resolución 2201/2026 recuperada íntegra desde ARCA. GeoPark/GyP incorpora USD 3.165,813764 millones de activos computables (plan total USD 3.170,488027 millones), adhesión 26/11 y publicación 23/12. Los años 1 y 2 no se transforman en años calendario. La conciliación por identificador reconoce el alias de La Rinconada: aviso BO 350347 = Normativa 432255 (resolución 1983/2026), sin duplicar el proyecto. El registro conciliado reúne 32 proyectos y USD 133.551,3838032 millones computables; última publicación 23/12. No se utiliza esta aprobación posterior para cerrar retroactivamente la diferencia del anuncio del 2/12. El plan sectorial 2027 consultado el 8/12 y los escenarios aduaneros mantienen sus importes y supuestos: no hay nuevo costo fiscal oficial. El Súper RIGI informado como sancionado el 22/12 requiere texto legal y reglamentación antes de aplicarlo a los cálculos.
+
+## Entregables y validación
+
+Se regeneraron acumulados provinciales, gráficos y los 24 PDF de tres páginas. Nación conserva 24 páginas generales, 89 con anexo, ficha tributaria de dos páginas y fichas temáticas breves. Web y PDF se construyen con los mismos JSON y sus huellas verificadas. Se revisaron visualmente las páginas afectadas y se comprobaron las variantes de precios y bases. Las pruebas agregadas controlan identidades de caja, libro fuente, series de la misma edición, límites de Santa Cruz y cortes del proyecto y la ejecución. Validadores, navegador y publicación real se registran en outputs/audit-20261227 del espacio principal. No se revisaron de nuevo las cuentas de los 135 municipios: sus datos no cambiaron.
+
+## Pendientes
+
+1. Texto y anexos finales de Presupuesto nacional y nuevo régimen industrial; número de ley, promulgación y planillas homogéneas para reemplazar la base del proyecto.
+2. Noviembre de Buenos Aires, CABA, Corrientes, La Pampa, Salta, Santa Fe y Tierra del Fuego. Diciembre cerrado e IPC observado de diciembre aún no se incorporan.
+3. Comparación real de caja más reciente con serie mensual 2025 homogénea. Recursos, metas físicas y otras capas conservan sus cortes específicos, no el 22/12 por asociación.
+4. Recuperar PDF de la OPC y verificar sus cuadros originales. No sustituirlo por una síntesis de prensa.
+5. Bases anuales por proyecto e impuesto para costo fiscal RIGI y texto del nuevo régimen. Inversión comprometida no equivale a renuncia tributaria.
+
+Se preservaron los originales, versiones anteriores, fuentes y cambios locales ajenos. La revisión mensual de informes fiscales y la auditoría general continúan sin duplicar esta importación.

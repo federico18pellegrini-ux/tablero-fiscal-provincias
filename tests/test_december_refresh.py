@@ -10,7 +10,7 @@ def load(p):return json.loads((ROOT/p).read_text('utf8'))
 
 class DecemberRefresh(unittest.TestCase):
  def test_november_execution_is_complete_nominal_without_projected_inflation(self):
-  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-08')
+  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-22')
   n=d['nominal_closed'];self.assertEqual(n['period'],'2026-11')
   self.assertAlmostEqual(n['total']['credito_devengado'],142348168.75634897,places=5)
   for rows in n['groups'].values():
@@ -33,10 +33,10 @@ class DecemberRefresh(unittest.TestCase):
    actual={r['tax']:float(r['value_millions']) for r in rows if (r['province'],r['period'])==(item['province'],item['period'])}
    self.assertEqual(actual,{k:item[k]/1e6 for k in TAXES & item.keys()})
   d=load('dashboard_real_dynamics_2026.json')['provinces']
-  november=[p for p in cov if max(cov[p])=='2026-11'];self.assertEqual(len(november),12)
+  november=[p for p in cov if max(cov[p])=='2026-11'];self.assertEqual(len(november),17)
   for p in november:
    m=d[p]['metrics']['own_revenue'];self.assertEqual(m['last_available_period'],'2026-11');self.assertEqual(m['ytd_available_through'],'2026-11')
-  self.assertEqual(max(cov['Salta']),'2026-09');self.assertEqual(max(cov['CABA']),'2026-09')
+  self.assertEqual(max(cov['Salta']),'2026-10');self.assertEqual(max(cov['CABA']),'2026-10')
 
  def test_debt_append_preserves_archived_history_and_source_identities(self):
   # The unmodified August source remains the historical base used by the builder.
@@ -50,7 +50,7 @@ class DecemberRefresh(unittest.TestCase):
 
  def test_rigi_announced_count_is_separate_from_resolved_project_registry(self):
   d=load('nacion/data/rigi-estimate.json');a=d['approval_announcement']
-  self.assertEqual(a['reported_count'],32);self.assertEqual(d['registry']['project_count'],31)
+  self.assertEqual(a['reported_count'],32);self.assertEqual(d['registry']['project_count'],32)
   self.assertIsNone(d['official_fiscal_cost_2027']);self.assertEqual(d['customs']['investment_2027_usd_millions'],14630)
   plans=load('nacion/data/tax-expenditures.json')['rigi']['plans']
   self.assertEqual([sum(x['usd_millions'] for x in p['sectors']) for p in plans],[8794,14630])

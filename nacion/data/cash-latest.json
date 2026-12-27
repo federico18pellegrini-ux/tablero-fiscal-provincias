@@ -1,40 +1,38 @@
 {
-  "period": "2026-10",
-  "reviewed": "2026-11-29",
+  "period": "2026-11",
+  "reviewed": "2026-12-27",
   "unit": "ARS millones corrientes",
   "scope": "Sector Público Nacional, base caja",
   "source": {
-    "url": "https://www.argentina.gob.ar/sites/default/files/octubre.zip",
-    "member": "Octubre/IMIG Octubre 2026.xlsx",
-    "path": "nacion/data/management-sources/imig-octubre2026.xlsx",
-    "sha256": "f44d87556be43ecebcd0f9716f1a40a1330b18b701b73274d60a5373843e5dde",
-    "container_sha256": "b47828862c1810bfab0b956aa709a5999652b82bf14605a567e31edb6a8e6084"
+    "url": "https://www.argentina.gob.ar/sites/default/files/2026/12/imig_noviembre_2026-12_0.xlsx",
+    "path": "nacion/data/management-sources/imig-noviembre2026.xlsx",
+    "sha256": "76f182bb88013e6fd092ec13ef19c68b9bef48781e604a4083d8307ebf059c12"
   },
   "values": {
     "ingresos_totales": {
-      "month": 15725627.299999999,
-      "ytd": 143985679,
-      "cell": "Octubre!G8/L8"
+      "month": 15150124.799999997,
+      "ytd": 159135803.8,
+      "cell": "Noviembre!G8/L8"
     },
     "gasto_primario": {
-      "month": 13794471,
-      "ytd": 128349199,
-      "cell": "Octubre!G28/L28"
+      "month": 13124721.200000001,
+      "ytd": 141473920.2,
+      "cell": "Noviembre!G28/L28"
     },
     "resultado_primario": {
-      "month": 1931156.2999999989,
-      "ytd": 15636480,
-      "cell": "Octubre!G72/L72"
+      "month": 2025403.599999996,
+      "ytd": 17661883.600000024,
+      "cell": "Noviembre!G72/L72"
     },
     "intereses_netos": {
-      "month": 352529.49999999994,
-      "ytd": 10744059.999999998,
-      "cell": "Octubre!G74/L74"
+      "month": 1992256,
+      "ytd": 12736315.999999998,
+      "cell": "Noviembre!G74/L74"
     },
     "resultado_financiero": {
-      "month": 1578626.7999999989,
-      "ytd": 4892420.000000002,
-      "cell": "Octubre!G76/L76"
+      "month": 33147.5999999959,
+      "ytd": 4925567.600000026,
+      "cell": "Noviembre!G76/L76"
     }
   },
   "previous_observations": [
@@ -75,6 +73,378 @@
           "cell": "Septiembre!G76/L76"
         }
       }
+    },
+    {
+      "period": "2026-10",
+      "reviewed": "2026-11-29",
+      "unit": "ARS millones corrientes",
+      "scope": "Sector Público Nacional, base caja",
+      "source": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/octubre.zip",
+        "member": "Octubre/IMIG Octubre 2026.xlsx",
+        "path": "nacion/data/management-sources/imig-octubre2026.xlsx",
+        "sha256": "f44d87556be43ecebcd0f9716f1a40a1330b18b701b73274d60a5373843e5dde",
+        "container_sha256": "b47828862c1810bfab0b956aa709a5999652b82bf14605a567e31edb6a8e6084"
+      },
+      "values": {
+        "ingresos_totales": {
+          "month": 15725627.299999999,
+          "ytd": 143985679,
+          "cell": "Octubre!G8/L8"
+        },
+        "gasto_primario": {
+          "month": 13794471,
+          "ytd": 128349199,
+          "cell": "Octubre!G28/L28"
+        },
+        "resultado_primario": {
+          "month": 1931156.2999999989,
+          "ytd": 15636480,
+          "cell": "Octubre!G72/L72"
+        },
+        "intereses_netos": {
+          "month": 352529.49999999994,
+          "ytd": 10744059.999999998,
+          "cell": "Octubre!G74/L74"
+        },
+        "resultado_financiero": {
+          "month": 1578626.7999999989,
+          "ytd": 4892420.000000002,
+          "cell": "Octubre!G76/L76"
+        }
+      }
+    }
+  ],
+  "monthly_values": [
+    {
+      "period": "2026-01",
+      "indicator": "ingresos_totales",
+      "value": 14517257.600000001,
+      "cell": "Mensualizacion!G8"
+    },
+    {
+      "period": "2026-02",
+      "indicator": "ingresos_totales",
+      "value": 11793011.5,
+      "cell": "Mensualizacion!H8"
+    },
+    {
+      "period": "2026-03",
+      "indicator": "ingresos_totales",
+      "value": 11841366.899999999,
+      "cell": "Mensualizacion!I8"
+    },
+    {
+      "period": "2026-04",
+      "indicator": "ingresos_totales",
+      "value": 13411787.3,
+      "cell": "Mensualizacion!J8"
+    },
+    {
+      "period": "2026-05",
+      "indicator": "ingresos_totales",
+      "value": 14531657.1,
+      "cell": "Mensualizacion!K8"
+    },
+    {
+      "period": "2026-06",
+      "indicator": "ingresos_totales",
+      "value": 14160855.600000001,
+      "cell": "Mensualizacion!L8"
+    },
+    {
+      "period": "2026-07",
+      "indicator": "ingresos_totales",
+      "value": 17092373.7,
+      "cell": "Mensualizacion!M8"
+    },
+    {
+      "period": "2026-08",
+      "indicator": "ingresos_totales",
+      "value": 15027157.4,
+      "cell": "Mensualizacion!N8"
+    },
+    {
+      "period": "2026-09",
+      "indicator": "ingresos_totales",
+      "value": 15884584.6,
+      "cell": "Mensualizacion!O8"
+    },
+    {
+      "period": "2026-10",
+      "indicator": "ingresos_totales",
+      "value": 15725627.299999999,
+      "cell": "Mensualizacion!P8"
+    },
+    {
+      "period": "2026-11",
+      "indicator": "ingresos_totales",
+      "value": 15150124.799999997,
+      "cell": "Mensualizacion!Q8"
+    },
+    {
+      "period": "2026-01",
+      "indicator": "gasto_primario",
+      "value": 11391520.3,
+      "cell": "Mensualizacion!G28"
+    },
+    {
+      "period": "2026-02",
+      "indicator": "gasto_primario",
+      "value": 10382371.8,
+      "cell": "Mensualizacion!H28"
+    },
+    {
+      "period": "2026-03",
+      "indicator": "gasto_primario",
+      "value": 10911082.8,
+      "cell": "Mensualizacion!I28"
+    },
+    {
+      "period": "2026-04",
+      "indicator": "gasto_primario",
+      "value": 12778943.200000001,
+      "cell": "Mensualizacion!J28"
+    },
+    {
+      "period": "2026-05",
+      "indicator": "gasto_primario",
+      "value": 12607290.200000003,
+      "cell": "Mensualizacion!K28"
+    },
+    {
+      "period": "2026-06",
+      "indicator": "gasto_primario",
+      "value": 14857698.5,
+      "cell": "Mensualizacion!L28"
+    },
+    {
+      "period": "2026-07",
+      "indicator": "gasto_primario",
+      "value": 14132041,
+      "cell": "Mensualizacion!M28"
+    },
+    {
+      "period": "2026-08",
+      "indicator": "gasto_primario",
+      "value": 13036835.6,
+      "cell": "Mensualizacion!N28"
+    },
+    {
+      "period": "2026-09",
+      "indicator": "gasto_primario",
+      "value": 14456944.599999998,
+      "cell": "Mensualizacion!O28"
+    },
+    {
+      "period": "2026-10",
+      "indicator": "gasto_primario",
+      "value": 13794471,
+      "cell": "Mensualizacion!P28"
+    },
+    {
+      "period": "2026-11",
+      "indicator": "gasto_primario",
+      "value": 13124721.200000001,
+      "cell": "Mensualizacion!Q28"
+    },
+    {
+      "period": "2026-01",
+      "indicator": "resultado_primario",
+      "value": 3125737.3000000007,
+      "cell": "Mensualizacion!G72"
+    },
+    {
+      "period": "2026-02",
+      "indicator": "resultado_primario",
+      "value": 1410639.6999999993,
+      "cell": "Mensualizacion!H72"
+    },
+    {
+      "period": "2026-03",
+      "indicator": "resultado_primario",
+      "value": 930284.0999999978,
+      "cell": "Mensualizacion!I72"
+    },
+    {
+      "period": "2026-04",
+      "indicator": "resultado_primario",
+      "value": 632844.0999999996,
+      "cell": "Mensualizacion!J72"
+    },
+    {
+      "period": "2026-05",
+      "indicator": "resultado_primario",
+      "value": 1924366.8999999966,
+      "cell": "Mensualizacion!K72"
+    },
+    {
+      "period": "2026-06",
+      "indicator": "resultado_primario",
+      "value": -696842.9,
+      "cell": "Mensualizacion!L72"
+    },
+    {
+      "period": "2026-07",
+      "indicator": "resultado_primario",
+      "value": 2960332.6999999993,
+      "cell": "Mensualizacion!M72"
+    },
+    {
+      "period": "2026-08",
+      "indicator": "resultado_primario",
+      "value": 1990321.8000000007,
+      "cell": "Mensualizacion!N72"
+    },
+    {
+      "period": "2026-09",
+      "indicator": "resultado_primario",
+      "value": 1427640.0000000019,
+      "cell": "Mensualizacion!O72"
+    },
+    {
+      "period": "2026-10",
+      "indicator": "resultado_primario",
+      "value": 1931156.2999999989,
+      "cell": "Mensualizacion!P72"
+    },
+    {
+      "period": "2026-11",
+      "indicator": "resultado_primario",
+      "value": 2025403.599999996,
+      "cell": "Mensualizacion!Q72"
+    },
+    {
+      "period": "2026-01",
+      "indicator": "intereses_netos",
+      "value": 2020578.3,
+      "cell": "Mensualizacion!G74"
+    },
+    {
+      "period": "2026-02",
+      "indicator": "intereses_netos",
+      "value": 1266218.4,
+      "cell": "Mensualizacion!H74"
+    },
+    {
+      "period": "2026-03",
+      "indicator": "intereses_netos",
+      "value": 445495,
+      "cell": "Mensualizacion!I74"
+    },
+    {
+      "period": "2026-04",
+      "indicator": "intereses_netos",
+      "value": 364741.20000000007,
+      "cell": "Mensualizacion!J74"
+    },
+    {
+      "period": "2026-05",
+      "indicator": "intereses_netos",
+      "value": 1445753.7000000002,
+      "cell": "Mensualizacion!K74"
+    },
+    {
+      "period": "2026-06",
+      "indicator": "intereses_netos",
+      "value": 328048.49999999994,
+      "cell": "Mensualizacion!L74"
+    },
+    {
+      "period": "2026-07",
+      "indicator": "intereses_netos",
+      "value": 2715435.5999999996,
+      "cell": "Mensualizacion!M74"
+    },
+    {
+      "period": "2026-08",
+      "indicator": "intereses_netos",
+      "value": 1354793.2,
+      "cell": "Mensualizacion!N74"
+    },
+    {
+      "period": "2026-09",
+      "indicator": "intereses_netos",
+      "value": 450466.6,
+      "cell": "Mensualizacion!O74"
+    },
+    {
+      "period": "2026-10",
+      "indicator": "intereses_netos",
+      "value": 352529.49999999994,
+      "cell": "Mensualizacion!P74"
+    },
+    {
+      "period": "2026-11",
+      "indicator": "intereses_netos",
+      "value": 1992256,
+      "cell": "Mensualizacion!Q74"
+    },
+    {
+      "period": "2026-01",
+      "indicator": "resultado_financiero",
+      "value": 1105159.0000000007,
+      "cell": "Mensualizacion!G76"
+    },
+    {
+      "period": "2026-02",
+      "indicator": "resultado_financiero",
+      "value": 144421.3,
+      "cell": "Mensualizacion!H76"
+    },
+    {
+      "period": "2026-03",
+      "indicator": "resultado_financiero",
+      "value": 484789.1,
+      "cell": "Mensualizacion!I76"
+    },
+    {
+      "period": "2026-04",
+      "indicator": "resultado_financiero",
+      "value": 268102.89999999956,
+      "cell": "Mensualizacion!J76"
+    },
+    {
+      "period": "2026-05",
+      "indicator": "resultado_financiero",
+      "value": 478613.2,
+      "cell": "Mensualizacion!K76"
+    },
+    {
+      "period": "2026-06",
+      "indicator": "resultado_financiero",
+      "value": -1024891.3999999985,
+      "cell": "Mensualizacion!L76"
+    },
+    {
+      "period": "2026-07",
+      "indicator": "resultado_financiero",
+      "value": 244897.09999999963,
+      "cell": "Mensualizacion!M76"
+    },
+    {
+      "period": "2026-08",
+      "indicator": "resultado_financiero",
+      "value": 635528.6,
+      "cell": "Mensualizacion!N76"
+    },
+    {
+      "period": "2026-09",
+      "indicator": "resultado_financiero",
+      "value": 977173.4,
+      "cell": "Mensualizacion!O76"
+    },
+    {
+      "period": "2026-10",
+      "indicator": "resultado_financiero",
+      "value": 1578626.7999999989,
+      "cell": "Mensualizacion!P76"
+    },
+    {
+      "period": "2026-11",
+      "indicator": "resultado_financiero",
+      "value": 33147.5999999959,
+      "cell": "Mensualizacion!Q76"
     }
   ]
 }

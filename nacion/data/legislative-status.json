@@ -1,10 +1,10 @@
 {
-  "reviewed": "2026-12-14",
-  "event_date": "2026-11-26",
-  "stage": "Media sanción de la Cámara de Diputados",
+  "reviewed": "2026-12-27",
+  "event_date": "2026-12-22",
+  "stage": "Sanción definitiva del Congreso",
   "figures_vintage": "2026-09-15",
-  "source_url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-LE-DIO-MEDIA-SANCION-AL-PRESUPUESTO-2027-Y-CONVIRTIO-EN-LEY-LA-REFORMA-DEL-BANCO-CENTRAL/",
-  "note": "Diputados dio media sanción el 26/11. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar las planillas del texto aprobado. No se presenta como ley vigente.",
+  "source_url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-SANCIONO-EL-PRESUPUESTO-2027-Y-EL-REGIMEN-DE-INCENTIVO-PARA-GRANDES-INVERSIONES-EN-NUEVAS-INDUSTRIAS/",
+  "note": "Diputados informó la sanción definitiva el 22/12. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar texto final y anexos. No se presenta como presupuesto vigente antes de verificar promulgación.",
   "opc_review": {
     "reviewed": "2026-12-14",
     "additional_credits_ars_m": 3710000,
@@ -14,6 +14,51 @@
     "source_url": "https://opc.gob.ar/presupuesto-de-la-administracion-nacional/proyecto-de-ley-de-presupuesto-2027-media-sancion-de-la-hcdn/",
     "source_path": "nacion/data/decision-sources/opc-budget-media-20261214.html",
     "sha256": "8af648e1d665f0500147dc3c79b0ecd234022954c00f05388797875b0eaecee2",
-    "note": "La OPC identifica créditos adicionales por $3,71 billones en artículos de la media sanción; $0,05 billones tienen financiamiento identificado. Los totales formales de los artículos 1 a 4 no cambian. No se suman mecánicamente al total del proyecto ni se distribuyen entre partidas sin conciliación."
+    "note": "La OPC identifica créditos adicionales por $3,71 billones en artículos de la media sanción; $0,05 billones tienen financiamiento identificado. Los totales formales de los artículos 1 a 4 no cambian. No se suman mecánicamente al total del proyecto ni se distribuyen entre partidas sin conciliación.",
+    "scope": "Antecedente de la media sanción de Diputados; no es una conciliación del texto final."
+  },
+  "history": [
+    {
+      "reviewed": "2026-12-14",
+      "event_date": "2026-11-26",
+      "stage": "Media sanción de la Cámara de Diputados",
+      "figures_vintage": "2026-09-15",
+      "source_url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-LE-DIO-MEDIA-SANCION-AL-PRESUPUESTO-2027-Y-CONVIRTIO-EN-LEY-LA-REFORMA-DEL-BANCO-CENTRAL/",
+      "note": "Diputados dio media sanción el 26/11. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar las planillas del texto aprobado. No se presenta como ley vigente.",
+      "opc_review": {
+        "reviewed": "2026-12-14",
+        "additional_credits_ars_m": 3710000,
+        "identified_financing_ars_m": 50000,
+        "universities_ars_m_rounded": 3660000,
+        "formal_article_totals_unchanged": true,
+        "source_url": "https://opc.gob.ar/presupuesto-de-la-administracion-nacional/proyecto-de-ley-de-presupuesto-2027-media-sancion-de-la-hcdn/",
+        "source_path": "nacion/data/decision-sources/opc-budget-media-20261214.html",
+        "sha256": "8af648e1d665f0500147dc3c79b0ecd234022954c00f05388797875b0eaecee2",
+        "note": "La OPC identifica créditos adicionales por $3,71 billones en artículos de la media sanción; $0,05 billones tienen financiamiento identificado. Los totales formales de los artículos 1 a 4 no cambian. No se suman mecánicamente al total del proyecto ni se distribuyen entre partidas sin conciliación.",
+        "scope": "Antecedente de la media sanción de Diputados; no es una conciliación del texto final."
+      }
+    }
+  ],
+  "law_number": null,
+  "promulgation_date": null,
+  "new_industries_regime": {
+    "status": "sanción definitiva informada el 22/12",
+    "note": "El nuevo régimen para grandes inversiones en nuevas industrias requiere texto final y reglamentación. No se aplican sus beneficios a la simulación del RIGI vigente sin verificar las normas."
+  },
+  "source_access": {
+    "method": "Publicación oficial indexada por el buscador, título, fecha y síntesis de HCDN",
+    "direct_access": "HTTP 403 el 27/12",
+    "pending": "Recuperar texto completo, ley y anexos oficiales.",
+    "indexed_evidence": {
+      "checked_on": "2026-12-27",
+      "official_title": "Diputados sancionó el Presupuesto 2027 y el Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias",
+      "published_date": "2026-12-22",
+      "vote": {
+        "affirmative": 144,
+        "negative": 6,
+        "abstentions": 85
+      },
+      "query": "site.hcdn.gob.ar \"DIPUTADOS SANCIONÓ EL PRESUPUESTO 2027\" \"22 de diciembre de 2026\""
+    }
   }
 }

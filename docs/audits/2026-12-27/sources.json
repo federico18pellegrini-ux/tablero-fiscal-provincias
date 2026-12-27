@@ -1,0 +1,59 @@
+{
+  "annual": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
+    "path": "nacion/data/execution-sources/2026-12-22/credito-anual-2026.zip",
+    "sha256": "9612cd7a7b6c5915f72e319af424b7e8f130b73d286fb1731f17b7e0e13eadc5",
+    "bytes": 3006301
+  },
+  "monthly": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-mensual-2026.zip",
+    "path": "nacion/data/execution-sources/2026-12-22/credito-mensual-2026.zip",
+    "sha256": "bbd69a0ebafe491d215cda8d9d569aa087768ade1c535e508a4c256ddf65d497",
+    "bytes": 13447991
+  },
+  "totals": {
+    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/totales-de-presupuesto.zip",
+    "path": "nacion/data/execution-sources/2026-12-22/totales-de-presupuesto.zip",
+    "sha256": "5b314f041dedba80cb4db8763e9fe558fd91581bd500aad2c39ffc7e4bed646e",
+    "bytes": 2209
+  },
+  "cash": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2026/12/imig_noviembre_2026-12_0.xlsx",
+    "path": "nacion/data/management-sources/imig-noviembre2026.xlsx",
+    "sha256": "76f182bb88013e6fd092ec13ef19c68b9bef48781e604a4083d8307ebf059c12",
+    "bytes": 42859
+  },
+  "cash-summary": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2026/12/noviembre_26.xlsx",
+    "path": "nacion/data/management-sources/cash-summary-noviembre2026.xlsx",
+    "sha256": "eb50be7c85d58c7ecf3240c433f1bef85ae4b256a49524acdaac3944a99dcd7e",
+    "bytes": 28838
+  },
+  "opc": {
+    "url": "https://opc.gob.ar/download/53798/?tmstv=1797543210",
+    "error": "HTTP Error 410: Gone"
+  },
+  "geopark": {
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-433704",
+    "path": "nacion/data/rigi-sources/geopark-2201-2026.html",
+    "sha256": "1ee1dcab3f0bd9f27c3c42deb29fb55bb8778812ad1a007c1018f691534a6230",
+    "bytes": 40210
+  },
+  "top": {
+    "url": "https://www.argentina.gob.ar/sites/default/files/top_mensual_2026_3.xlsx",
+    "path": "data/top_sources/top_mensual_2026_20261227.xlsx",
+    "sha256": "ecc4b437127b343033f0ca0ff078ada5379eb045429daaa180f6947416a82feb",
+    "bytes": 145496
+  },
+  "opc_html": {
+    "period": "2026-11",
+    "reviewed": "2026-12-27",
+    "published": "2026-12-17",
+    "title": "OPC · Ejecución de la Administración Nacional, noviembre 2026",
+    "url": "https://opc.gob.ar/ejecucion-presupuestaria/analisis-de-la-ejecucion-presupuestaria-de-la-administracion-nacional-noviembre-2026/",
+    "path": "nacion/data/decision-sources/opc-execution-november-20261227.html",
+    "sha256": "8ff80b79caa77cfbf53387bd463277a41ce64e095ca44ff9c52c9769bd5db0ce",
+    "note": "Informe para contrastar resultados, partidas y criterios contables. La ejecución devengada de la Administración Nacional y la caja del Sector Público Nacional tienen alcances distintos.",
+    "pdf_status": "El enlace de descarga devolvió HTTP 410 el 27/12. Se conserva la publicación HTML; no se transcriben cuadros del PDF inaccesible."
+  }
+}

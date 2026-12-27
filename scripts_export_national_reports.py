@@ -183,9 +183,9 @@ class Report:
         self.section('01 / Lectura central', 'Presupuesto Nacional 2027', 'ONP: proyecto 2027 y cuadros comparativos. Presupuesto Abierto: crédito 2026. INDEC: IPC.', first=True)
         self.note(f"Administración Nacional · Proyecto de ley · Datos revisados el {date(d['meta']['reviewed'])}")
         legislative=json.loads((ROOT/'nacion/data/legislative-status.json').read_text(encoding='utf8'))
-        self.note(f"Media sanción de Diputados: {date(legislative['event_date'])}. Cifras del proyecto del {date(legislative['figures_vintage'])}; las planillas del texto aprobado siguen pendientes de conciliación.")
+        self.note(f"{legislative['stage']}: {date(legislative['event_date'])}. Cifras del proyecto del {date(legislative['figures_vintage'])}; las planillas del texto aprobado siguen pendientes de conciliación.")
         if legislative.get('opc_review'):
-            self.note(f"OPC: los artículos de la media sanción agregan $3,71 billones en créditos; $0,05 billones tienen financiamiento identificado. Los totales formales no cambian. Falta conciliar las planillas. <link href=\"{legislative['opc_review']['source_url']}\" color=\"#254b73\">Análisis legislativo</link>.")
+            self.note(f"Antecedente OPC: los artículos de la media sanción agregaban $3,71 billones en créditos; $0,05 billones tienen financiamiento identificado. Los totales formales no cambian. Falta conciliar las planillas. <link href=\"{legislative['opc_review']['source_url']}\" color=\"#254b73\">Análisis legislativo</link>.")
         self.add('El gasto crece. La inflación achica esa suba.' if nominal > 0 and real > 0 else 'El presupuesto pierde poder de compra.' if real < 0 else 'El poder de compra del presupuesto se mantiene.', 'lead')
         self.key_figures(total['project'], nominal, real)
         self.note(f"Gasto propuesto en {self.units.lower()}. Cambios frente a {self.base_label.lower()}. Cambio real: ajustado por inflación según el escenario del tablero.")

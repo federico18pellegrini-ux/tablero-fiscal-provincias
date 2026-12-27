@@ -373,7 +373,22 @@
       "Inmobiliario": 4717130346.5,
       "Automotores": 2270069624.63,
       "Otros": 288393471.46999997
+    },
+    {
+      "province": "Santa Cruz",
+      "period": "2026-11",
+      "source_file": "data/revenue-history-sources/asip-recaudacion-2026-12-27.html",
+      "source_url": "https://www.asip.gob.ar/recaudacion",
+      "sha256": "acdc969f1c2a0cdb952eac4529bdc98baefc3bccf6982890ea87ea30b3bee85f",
+      "institution": "ASIP",
+      "verified_tax_subtotal": 44102647729.82,
+      "reconciliation": "Datos embebidos del portal ASIP, noviembre 2026: IIBB, Inmobiliario Rural, Sellos y Rifas. Se excluyen Pesca y Tasas Varias para conservar el perímetro tributario de los meses previos.",
+      "Iibb": 40224920304.69,
+      "Inmobiliario": 148704.13,
+      "Sellos": 3877578721,
+      "Otros": 0
     }
   ],
-  "method": "Impuestos publicados comparables con DNAP. Se excluyen ingresos varios de Mendoza y derechos mineros/no tributarios de Jujuy. Los rubros no publicados permanecen ausentes, no se imputan ceros. Neuquén: componentes reconciliados contra agosto DNAP. San Juan: Otros conserva el perímetro DNAP (otros ingresos y depósitos judiciales); septiembre no registra importe judicial. Tucumán: Otros suma Salud Pública y Otros Impuestos, reconciliado contra septiembre de 2025; diferencia de un peso entre total publicado y suma de componentes por redondeo."
+  "method": "Impuestos publicados comparables con DNAP. Se excluyen ingresos varios de Mendoza y derechos mineros/no tributarios de Jujuy. Los rubros no publicados permanecen ausentes, no se imputan ceros. Neuquén: componentes reconciliados contra agosto DNAP. San Juan: Otros conserva el perímetro DNAP (otros ingresos y depósitos judiciales); septiembre no registra importe judicial. Tucumán: Otros suma Salud Pública y Otros Impuestos, reconciliado contra septiembre de 2025; diferencia de un peso entre total publicado y suma de componentes por redondeo.",
+  "reviewed_at": "2026-12-27"
 }

@@ -109,9 +109,9 @@ def build():
             assert abs(item['investment_usd_millions']-sum(item['stages_usd_millions'])-item['stages_rounding_difference_usd_millions'])<1e-8
         registry[item['id']]=item
     projects=sorted(registry.values(),key=lambda x:(x['published'],x['id']))
-    current_raw=(SRC/'registry-gviz-2026-11-29.json').read_text(encoding='utf8')
+    current_raw=(SRC/'registry-gviz-2026-12-27.json').read_text(encoding='utf8')
     current_registry,_=json.JSONDecoder().raw_decode(current_raw[current_raw.index('{'):])
-    current_rows=current_registry['table']['rows'][2:]
+    current_rows=[row for row in current_registry['table']['rows'] if len(row['c'])>8 and row['c'][8] and str(row['c'][8].get('v','')).startswith('https://www.argentina.gob.ar/normativa/')]
     assert len({row['c'][1]['v'].strip() for row in current_rows})==len(projects)
     assert all(p['accession_date'] for p in projects)
     assert min(p['dividend_reduction_from'] for p in projects)>='2031-01-01'
@@ -135,14 +135,16 @@ def build():
         scenarios.append(dict(name=name,import_share=imports,incremental_share=additional,tariff=rate,
             import_base_usd_millions=annual*imports*additional,
             cost_usd_millions=customs_cost(annual,imports,additional,rate)))
-    return dict(schema_version=1,reviewed='2026-12-08',year=2027,
+    legislation=json.loads((ROOT/'nacion/data/legislative-status.json').read_text(encoding='utf8'))
+    return dict(schema_version=1,reviewed='2026-12-27',year=2027,
+        new_industries_regime=dict(note=legislation['new_industries_regime']['note'],source_url=legislation['source_url'],event_date=legislation['event_date']),
         estimate_status='Escenarios condicionales de derechos de importación; no estimación del costo total',
         official_fiscal_cost_2027=None,total_estimated_cost_2027=None,
         registry=dict(raw_territorial_rows=len(current_rows),baseline_territorial_rows=len(rows)-2,project_count=len(projects),
             investment_usd_millions=sum(p['investment_usd_millions'] for p in projects),
             last_publication=max(p['published'] for p in projects),projects=projects,
             method='Se cuenta cada resolución una vez. Los 27 registros iniciales conservan el corte y los montos redondeados de Economía; las cuatro altas posteriores usan activos computables declarados en el Boletín Oficial. Un proyecto con dos VPU o dos provincias no se duplica. Las etapas de Argentina LNG suman USD 1 millón menos que el total declarado: se conserva este último. Son planes, no ejecución ni bases tributarias anuales.'),
-        approval_announcement=dict(date='2026-12-02',reported_count=32,verified_detailed_count=len(projects),source_file='economia-2026-12-02.html',source_url='https://www.argentina.gob.ar/noticias/luis-caputo-las-rondas-de-negocios-rigi-van-concretar-miles-de-oportunidades-de-negocios',status='Economía informa 32 aprobaciones; el registro público detallado y las resoluciones conciliadas reúnen 31 proyectos únicos. Diferencia de conteo pendiente de conciliación.'),
+        approval_announcement=dict(date='2026-12-02',reported_count=32,verified_detailed_count=len(projects),source_file='economia-2026-12-02.html',source_url='https://www.argentina.gob.ar/noticias/luis-caputo-las-rondas-de-negocios-rigi-van-concretar-miles-de-oportunidades-de-negocios',status='El anuncio de 32 aprobaciones corresponde al 2/12. El registro detallado actualizado reúne 32 proyectos verificados e incluye una aprobación publicada el 23/12; esa coincidencia numérica no concilia retroactivamente el anuncio anterior.'),
         customs=dict(investment_2027_usd_millions=annual,scenarios=scenarios,
             plan_vintage='2026-12-08',plan_review_status='Calendario sectorial oficial consultado el 08/12. La fuente no identifica el reparto anual por proyecto ni su ejecución.',
             formula='Plan anual × proporción importada × proporción que pagaría arancel sin RIGI × arancel medio contrafactual',

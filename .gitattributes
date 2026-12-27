@@ -27,3 +27,6 @@ municipios/data/budget-sources/2026-11-29-followup/*.html.txt binary
 nacion/data/decision-sources/opc-budget-media-20261214.html -text
 
 data/pba_sources/budget-2027/* -text
+
+# Preserve official monthly review HTML.
+nacion/data/decision-sources/opc-execution-november-20261227.html -text

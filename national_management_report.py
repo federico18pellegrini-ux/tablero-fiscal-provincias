@@ -10,7 +10,7 @@ def append_management(report, data):
     closed = g['execution']['closed']
     actual = closed['total']
     r.section('Gestión / Noviembre completo', 'Dónde creció y dónde cayó el gasto',
-              'Presupuesto Abierto: ejecución mensual, actualización 08/12/2026. INDEC: IPC observado hasta noviembre.')
+              'Presupuesto Abierto: ejecución mensual, actualización '+ '/'.join(reversed(closed['source_cutoff'].split('-'))) + '. INDEC: IPC observado hasta noviembre.')
     r.add(f"Entre enero y noviembre se reconocieron gastos por <b>{money(actual['real'] if r.mode == 'real' else actual['credito_devengado'])}</b> en {('pesos de agosto de 2026' if r.mode == 'real' else 'pesos corrientes')}, "
           f"un <b>{num(abs(actual['variacion_real_pct']))}% menos en términos reales</b> que en los mismos meses de 2025. "
           'El ajuste por inflación se realiza mes a mes. El cuadro permite identificar en qué funciones se concentró la variación.')
@@ -23,6 +23,8 @@ def append_management(report, data):
            ' Variaciones contra enero–noviembre de 2025, con IPC observado. Incluye intereses entre organismos, según el alcance de Presupuesto Abierto.')
     r.note('El tablero permite abrir este mismo cierre por organismo, objeto y '+str(len(closed['groups']['programa']))+' programas. '
            'El crédito vigente y las etapas de ejecución actuales corresponden al ' + '/'.join(reversed(closed['source_cutoff'].split('-'))) + '.')
+    if g['execution'].get('review'):
+        review=g['execution']['review'];r.note(f'<link href="{review["url"]}">{review["title"]}</link>. Alcance APN; no equivale a la caja del SPN.')
     cash = {x['indicador']: x for x in g['cash']['comparison']}
     def cash_value(key):
         return cash[key]['enero_agosto_real_2026' if r.mode == 'real' else 'enero_agosto_2026']

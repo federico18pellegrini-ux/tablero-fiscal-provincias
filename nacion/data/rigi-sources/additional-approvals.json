@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-12-27",
   "records": [
     {
       "id": 350347,
@@ -52,6 +52,33 @@
       ],
       "stages_rounding_difference_usd_millions": 1.0,
       "minimum_investment_deadline": "2028-12-31",
+      "annual_investment_2027_usd_millions": null
+    },
+    {
+      "id": 433704,
+      "name": "DESARROLLO INTEGRADO LOMA JARILLOSA ESTE – PUESTO SILVA OESTE (LJE–PSO)",
+      "company": "GeoPark Argentina S.A. - Gas y Petróleo del Neuquén S.A. Unión Transitoria",
+      "sector": "Petróleo y gas",
+      "investment_usd_millions": 3165.813764,
+      "total_plan_usd_millions": 3170.488027,
+      "investment_scope": "Activos computables; plan total USD 3.170,488027 millones. No es inversión anual.",
+      "years_from_notification_usd_millions": [
+        182.017786,
+        275.075602
+      ],
+      "provinces": [
+        "Neuquén"
+      ],
+      "resolution": "2201/2026",
+      "published": "2026-12-23",
+      "accession_date": "2026-11-26",
+      "resolution_source": "geopark-full-2201-2026.html",
+      "legal_amount_tokens": [
+        "USD 3.165.813.764",
+        "USD 182.017.786",
+        "USD 275.075.602"
+      ],
+      "minimum_investment_deadline": "2030-12-31",
       "annual_investment_2027_usd_millions": null
     }
   ],

@@ -139,7 +139,7 @@ def build():
                  'published_datasets': 28, 'pending_datasets': 1, 'money_unit': 'ARS millones',
                  'debt_unit': 'USD millones equivalentes', 'excluded': EXCLUDED},
         'datasets': datasets,
-        'execution': {'closed': load(DATA / 'execution-closed.json'), 'total': stages, 'project_baseline': baseline, 'comparison': get('gasto_comparacion_real_total'),
+        'execution': {'review': verified_execution_review(), 'closed': load(DATA / 'execution-closed.json'), 'total': stages, 'project_baseline': baseline, 'comparison': get('gasto_comparacion_real_total'),
             'functions_comparison': get('gasto_comparacion_real_funcion'), 'monthly': monthly,
             'groups': {k: get('gasto_etapas_' + k) for k in ['jurisdiccion','funcion','objeto','territorio','programa']}},
         'cash': {'latest': verified_cash_latest(), 'reviewed': '2026-09-19', 'cutoff': '2026-08', 'comparison': cash, 'monthly': verified_cash_monthly(get('resultado_fiscal_caja_mensual'), get('ipc_observado'))},
@@ -152,6 +152,12 @@ def build():
         'history': history,
         'updates': build_updates(stages['credito_presupuestado'], stages['credito_vigente']),
     }
+
+def verified_execution_review():
+    review=load(DATA / 'execution-review.json')
+    assert sha256((ROOT / review['path']).read_bytes()).hexdigest()==review['sha256']
+    return review
+
 
 def verified_cash_latest():
     data=load(DATA / 'cash-latest.json')
@@ -180,6 +186,14 @@ def verified_cash_monthly(rows, ipc):
                 celda=values['cell'].split('/')[0],archivo=observation['source']['path'].rsplit('/',1)[-1],
                 source_url=observation['source']['url'],comparable_2025_2026=False))
             known.add(identity)
+    for item in latest.get('monthly_values',[]):
+        key=(item['period'],item['indicator'])
+        rows=[r for r in rows if (r['periodo'],r['indicador'])!=key]
+        factor=factors.get(item['period'])
+        rows.append(dict(periodo=item['period'],indicador=item['indicator'],nominal_millones=item['value'],
+            real_agosto2026=item['value']*factor if factor is not None else None,
+            celda=item['cell'],archivo=latest['source']['path'].rsplit('/',1)[-1],
+            source_url=latest['source']['url'],comparable_2025_2026=False))
     return sorted(rows,key=lambda r:(r['periodo'],r['indicador']))
 
 def run(folder=None, check=False):
