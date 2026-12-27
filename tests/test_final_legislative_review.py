@@ -17,8 +17,8 @@ class FinalReview(unittest.TestCase):
  def test_pdf_includes_specific_allocation_with_scope(self):
   from pypdf import PdfReader
   for name in ['ficha-nacional-educacion-superior.pdf','informe-nacional-nominal-current.pdf','informe-nacional-real-current.pdf']:
-   text=' '.join(p.extract_text() for p in PdfReader(R/'nacion/reports'/name).pages)
-   self.assertIn('$9,3 billones',text)
+   text=' '.join(' '.join(p.extract_text() for p in PdfReader(R/'nacion/reports'/name).pages).split())
+   self.assertIn('$9,3 billones en pesos corrientes de 2027',text)
    self.assertIn('no equivale a todo el programa',text)
 
  def test_unverified_provinces_keep_october(self):
