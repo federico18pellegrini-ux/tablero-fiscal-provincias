@@ -44,14 +44,16 @@ def append_tax(r,d):
     r.note(link('mensaje2027.pdf','Mensaje 2027')+' · '+link('gastos-2024-2026.pdf','Estimación revisada de 2024')+' · '+link('mensaje2024.pdf','Mensaje y Separata 2024'))
 
     e=d['rigi']['estimate'];c=e['customs'];registry=e['registry'];middle=c['scenarios'][1]
-    r.section('Debate presupuestario / RIGI','Cuánto podemos estimar','Economía y ARCA: registro, planes y beneficios. Boletín Oficial, resoluciones hasta el 26/11; calendario consultado el 08/12/2026.')
+    r.section('Debate presupuestario / RIGI','Cuánto podemos estimar','Economía y ARCA: registro, planes y beneficios. Boletín Oficial, resoluciones hasta el 23/12; calendario consultado el 08/12/2026.')
     r.add('Podemos simular derechos de importación bajo supuestos explícitos. El costo fiscal total sigue sin cuantificación oficial.','lead')
-    r.add(f'<b>{registry["project_count"]} proyectos con resolución verificada · USD {num(registry["investment_usd_millions"],0)} millones comprometidos.</b> Argentina LNG aporta USD 50.750 millones computables: sus dos VPU son un único proyecto. La Rinconada suma USD 218,3 millones computables (USD 230,8 millones totales). Economía informó 32 aprobaciones el 2/12; la diferencia de conteo está pendiente de conciliación. El calendario sectorial consultado el 8/12 prevé USD {num(c["investment_2027_usd_millions"],0)} millones para 2027, sin apertura por proyecto. Son planes, no costo fiscal.')
+    r.add(f'<b>{registry["project_count"]} proyectos verificados · USD {num(registry["investment_usd_millions"],0)} millones computables.</b> GeoPark/GyP, aprobado el 23/12, agrega USD 3.165,8 millones. Son planes completos; no inversión anual ni costo fiscal.')
+    r.note(f'El calendario sectorial consultado el 8/12 prevé USD {num(c["investment_2027_usd_millions"],0)} millones para 2027, sin apertura por proyecto. El anuncio de 32 aprobaciones del 2/12 y el registro actualizado tienen cortes diferentes.')
+    r.note('El Súper RIGI sancionado el 22/12 requiere texto final y reglamentación. Sus beneficios no se incorporan a estos cálculos.')
     r.add('Tres hipótesis para derechos de importación','heading')
     r.note('Costo en millones de USD de 2027. Los porcentajes son supuestos de sensibilidad, no observaciones. No forman un intervalo estadístico ni una previsión central.')
     r.table(['Escenario','Importado','Pagaría sin RIGI','Arancel medio','Costo USD M'],[[x['name'],num(x['import_share']*100,0)+'%',num(x['incremental_share']*100,0)+'%',num(x['tariff']*100,0)+'%',num(x['cost_usd_millions'])] for x in c['scenarios']],[55,70,130,90,WIDTH-345])
-    r.add(f'En B, se supone que se importa 35% del plan, que la mitad de esas compras pagaría arancel sin RIGI y que la tasa media sería 7%. El resultado es <b>USD {num(middle["cost_usd_millions"])} millones de renuncia aduanera</b>. Es un componente parcial condicionado a esos supuestos; no el costo total del régimen.')
-    r.note('Fórmula: plan anual × parte importada × parte que pagaría sin RIGI × arancel medio. Se descuentan compras con arancel cero y beneficios previos, como Ley 24.196. Se excluye tasa de estadística y el resto de los impuestos; no se suma automáticamente al 3,67% del PIB.')
+    r.add(f'En B: 35% importado × 50% que pagaría arancel sin RIGI × 7% de tasa. Sobre el plan anual resulta <b>USD {num(middle["cost_usd_millions"])} millones</b>. Es un componente parcial sujeto a supuestos, no el costo total.')
+    r.note('Fórmula: plan anual × parte importada × parte que pagaría sin RIGI × arancel. Se descuentan arancel cero y beneficios previos. No incluye otros impuestos ni se suma automáticamente al 3,67% del PIB.')
     r.add('Qué puede calcularse por impuesto','heading')
     r.table(['Beneficio','Lectura para el debate'],[
         ['Ganancias','RIGI: 25%. Régimen general: escala 25/30/35%. El ahorro marginal llega a USD 10 por USD 100 adicionales en el tramo de 35%, con la misma base; no es 10% de la inversión ni de toda la utilidad.'],

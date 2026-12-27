@@ -12,20 +12,20 @@ def read(path):return json.loads((ROOT/path).read_text(encoding='utf-8'))
 class NovemberAudit(unittest.TestCase):
     def test_cash_retains_september_and_separate_real_comparison(self):
         latest=verified_cash_latest()
-        self.assertEqual(latest['period'],'2026-10')
-        self.assertAlmostEqual(latest['values']['resultado_financiero']['ytd'],4892420)
+        self.assertEqual(latest['period'],'2026-11')
+        self.assertAlmostEqual(latest['values']['resultado_financiero']['ytd'],4925567.6)
         rows=verified_cash_monthly(read('nacion/data/gestion/resultado_fiscal_caja_mensual.json'),read('nacion/data/gestion/ipc_observado.json'))
         selected=[r for r in rows if r['indicador']=='resultado_financiero' and r['periodo'].startswith('2026')]
-        self.assertEqual(len(selected),10)
-        self.assertAlmostEqual(sum(r['nominal_millones'] for r in selected),4892420,places=1)
+        self.assertEqual(len(selected),11)
+        self.assertAlmostEqual(sum(r['nominal_millones'] for r in selected),4925567.6,places=1)
         self.assertEqual(len({(r['periodo'],r['indicador']) for r in rows}),len(rows))
         self.assertTrue(all(r['real_agosto2026'] is not None for r in selected))
         self.assertEqual(read('nacion/data/gestion.json')['cash']['cutoff'],'2026-08')
 
     def test_projects_count_once_and_no_fiscal_cost_is_invented(self):
         d=build_rigi();projects=d['registry']['projects']
-        self.assertEqual(len(projects),31)
-        self.assertEqual(len({r['id'] for r in projects}),31)
+        self.assertEqual(len(projects),32)
+        self.assertEqual(len({r['id'] for r in projects}),32)
         lng=next(r for r in projects if r['resolution']=='2027/2026')
         self.assertEqual(lng['investment_usd_millions'],50750)
         self.assertEqual(lng['provinces'],['Neuquén','Río Negro'])
