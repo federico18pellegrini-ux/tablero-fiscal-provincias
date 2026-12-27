@@ -1,0 +1,153 @@
+{
+  "hacienda-final": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/ley-de-presupuesto-2027",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/ley-de-presupuesto-2027",
+    "sha256": "3e502ee5b93ea421763968521976586875dfd778451ad65cc83e1a71e87e12aa",
+    "bytes": 32321,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\hacienda-final.html",
+    "links": [
+      {
+        "label": "Pasar al contenido principal",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/ley-de-presupuesto-2027#main-content"
+      },
+      {
+        "label": "Ministerio de Economía",
+        "url": "https://www.argentina.gob.ar/economia"
+      },
+      {
+        "label": "Hacienda",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda"
+      },
+      {
+        "label": "Compartir en Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fley-de-presupuesto-2027&amp;title=Ley+de+Presupuesto+2027"
+      },
+      {
+        "label": "Compartir en X",
+        "url": "https://x.com/share?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fley-de-presupuesto-2027&amp;title=Ley+de+Presupuesto+2027"
+      },
+      {
+        "label": "Compartir en Linkedin",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fley-de-presupuesto-2027"
+      },
+      {
+        "label": "Compartir en Whatsapp",
+        "url": "https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fley-de-presupuesto-2027"
+      },
+      {
+        "label": "Compartir en Telegram",
+        "url": "https://t.me/share/url?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fley-de-presupuesto-2027"
+      },
+      {
+        "label": "Proyecto de Ley de Presupuesto 2027",
+        "url": "https://www.argentina.gob.ar/sites/default/files/proyecto_de_ley_de_presupuesto_2027.pdf"
+      },
+      {
+        "label": "Sintesis Proyecto de Ley de Presupuesto 2027",
+        "url": "https://www.argentina.gob.ar/sites/default/files/sintesis_proyecto_de_ley_de_presupuesto_2027.pdf"
+      }
+    ]
+  },
+  "hcdn-709": {
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-144/144-709.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "hcdn3-709": {
+    "url": "https://www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-144/144-709.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "lapampa-root": {
+    "url": "https://contaduriageneral.lapampa.gob.ar/",
+    "finalUrl": "https://contaduriageneral.lapampa.gob.ar/",
+    "sha256": "e31e406b37a5d4cfa4666853a4a3205bc40659cac6568763f5a182a045577251",
+    "bytes": 21350,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\lapampa-root.html",
+    "links": [
+      {
+        "label": "",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria"
+      },
+      {
+        "label": "INFORMACIÓN PRESUPUESTARIA",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria"
+      },
+      {
+        "label": "Información Fiscal",
+        "url": "https://contaduriageneral.lapampa.gob.ar/organismo/informacion-fiscal"
+      },
+      {
+        "label": "Boletín Oficial",
+        "url": "https://boletinoficial.lapampa.gob.ar/"
+      },
+      {
+        "label": "\"2026- A 50 Años del Golpe de Estado, democracia para Siempre\"",
+        "url": "https://www.mpf.gob.ar/lesa/50-anos-del-ultimo-golpe-de-estado/"
+      }
+    ]
+  },
+  "dgr-lapampa": {
+    "url": "https://dgr.lapampa.gob.ar/",
+    "finalUrl": "https://dgr.lapampa.gob.ar/",
+    "sha256": "2c4573a8dbd71436bd6056e7d0db642b288c0055dc8c60972601f85a1583f071",
+    "bytes": 46271,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\dgr-lapampa.html",
+    "links": []
+  },
+  "salta-index": {
+    "url": "https://www.dgrsalta.gov.ar/Inicio/OtrasGestiones/Estadisticas",
+    "finalUrl": "https://www.dgrsalta.gov.ar/Inicio/OtrasGestiones/Estadisticas",
+    "sha256": "d1a1b4f91bc4cadeb19cb50ce14a400625157278fefc1ee530b32b6adbfad719",
+    "bytes": 884,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\salta-index.html",
+    "links": []
+  },
+  "corrientes-nonwww": {
+    "url": "https://dgrcorrientes.gov.ar/rentascorrientes/jsp/index.jsp",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1087)>"
+  },
+  "caba-estad": {
+    "url": "https://www.estadisticaciudad.gob.ar/eyc/banco-datos/recaudacion-impositiva-de-fuente-propia-mensual-millones-de-pesos-por-concepto-ciudad-de-buenos-aires-anos-19972014/",
+    "finalUrl": "https://www.estadisticaciudad.gob.ar/eyc/banco-datos/recaudacion-impositiva-de-fuente-propia-mensual-millones-de-pesos-por-concepto-ciudad-de-buenos-aires-anos-19972014/",
+    "sha256": "96947f63dff04e64a3a472b6f59e924b8ae97369ef32f63c54e11ba9f4a35d51",
+    "bytes": 233202,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\caba-estad.html",
+    "links": [
+      {
+        "label": "Transparencia Activa",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/transparencia-activa/"
+      },
+      {
+        "label": "Centro de Documentación",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/centro-de-documentacion/"
+      },
+      {
+        "label": "Transparencia Activa",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/transparencia-activa/"
+      },
+      {
+        "label": "Centro de Documentación",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/centro-de-documentacion/"
+      },
+      {
+        "label": "Transparencia Activa",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/transparencia-activa/"
+      },
+      {
+        "label": "Centro de Documentación",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/centro-de-documentacion/"
+      },
+      {
+        "label": "Ver Archivo",
+        "url": "https://www.estadisticaciudad.gob.ar/eyc/wp-content/uploads/2026/09/SP_IP_Reca_concepto.xlsx"
+      }
+    ]
+  },
+  "agip-asset-0": {
+    "url": "https://www.agip.gob.ar/assets/index-DDrY11J4.js",
+    "finalUrl": "https://www.agip.gob.ar/assets/index-DDrY11J4.js",
+    "sha256": "e8195e9c61a44c906a79625f9035fea2514e4b8647444eacfedb62f9d68511f2",
+    "bytes": 471157,
+    "archive": "outputs\\audit-20261227-pending4\\sources\\agip-asset-0.html",
+    "links": []
+  }
+}

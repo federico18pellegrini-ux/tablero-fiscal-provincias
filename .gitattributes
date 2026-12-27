@@ -30,3 +30,7 @@ data/pba_sources/budget-2027/* -text
 
 # Preserve official monthly review HTML.
 nacion/data/decision-sources/opc-execution-november-20261227.html -text
+
+nacion/data/legislative-sources/* -text
+
+docs/audits/2026-12-27-final-annex/sources/* -text
