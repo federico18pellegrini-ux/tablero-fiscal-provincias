@@ -1,0 +1,805 @@
+{
+  "arba-pdf-1": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20total.pdf",
+    "finalUrl": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20total.pdf",
+    "sha256": "1b3ec2c2b09876c94812276f9b13f6432ae454033385416785b5bf722965683e",
+    "bytes": 24393,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\arba-pdf-1.pdf",
+    "links": []
+  },
+  "arba-pdf-2": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20iibb.pdf",
+    "finalUrl": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20iibb.pdf",
+    "sha256": "f7df2edac9a25bea4ab23404de92e7237d03a8d0b11b4d19f3fa0bdd8588da51",
+    "bytes": 41462,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\arba-pdf-2.pdf",
+    "links": []
+  },
+  "arba-pdf-3": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20inmobiliario.pdf",
+    "finalUrl": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20inmobiliario.pdf",
+    "sha256": "5381be651b724e326401fb83d4af9fc88af54d6c1d1d633080085fc5d4c19774",
+    "bytes": 28820,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\arba-pdf-3.pdf",
+    "links": []
+  },
+  "arba-pdf-4": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20automotor%20y%20embarcaciones.pdf",
+    "finalUrl": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20automotor%20y%20embarcaciones.pdf",
+    "sha256": "488e4a34ada681e1c3aea5a999be4d04e09fc475e51d66cc6113f08119f879ed",
+    "bytes": 24567,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\arba-pdf-4.pdf",
+    "links": []
+  },
+  "arba-pdf-5": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20sellos.pdf",
+    "finalUrl": "https://www.arba.gov.ar/archivos/Publicaciones/recaudacion%20impuesto%20sellos.pdf",
+    "sha256": "e194ae4fa86bc9df25d2ab47ca32cac5d32d31c2bbdb24de4d2e6c26422fcc92",
+    "bytes": 34844,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\arba-pdf-5.pdf",
+    "links": []
+  },
+  "arba-pdf-8": {
+    "url": "https://www.arba.gov.ar/archivos/Publicaciones/mapadelsitiov4.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "aref-stat": {
+    "url": "https://www.aref.gob.ar/estadistica-tributaria",
+    "finalUrl": "https://www.aref.gob.ar/estadistica-tributaria",
+    "sha256": "7340f399d6dec9bbc4508eca990c711e04de4891c67e252866e92f4c0432be90",
+    "bytes": 117683,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\aref-stat.html",
+    "links": [
+      {
+        "label": "Fondo de Financiamiento para el Sistema Previsional (FOFISP)",
+        "url": "https://www.aref.gob.ar/category/normativa/fondo-de-financiamiento-para-el-sistema-previsional-fofisp"
+      },
+      {
+        "label": "Certificados de Cumplimiento Fiscal",
+        "url": "https://www.aref.gob.ar/category/normativa/certificados-de-cumplimiento-fiscal"
+      },
+      {
+        "label": "Fiscalización",
+        "url": "https://www.aref.gob.ar/category/normativa/fiscalizacion"
+      },
+      {
+        "label": "Fondo de Financiamiento de Servicios Sociales – FFSS",
+        "url": "https://www.aref.gob.ar/category/normativa/fondo-de-financiamiento-de-servicios-sociales"
+      },
+      {
+        "label": "Código Fiscal",
+        "url": "https://www.aref.gob.ar/category/normativa/leyes/codigo-fiscal"
+      },
+      {
+        "label": "Investigación y Análisis Fiscal",
+        "url": "https://www.aref.gob.ar/investigacion-y-analisis-fiscal"
+      },
+      {
+        "label": "Presentación Octubre 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/11/Plantilla-Oct-2026-Public.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/11/Plantilla-Sep-2026-Public.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/11/Plantilla-Sep-2026-Public.pdf"
+      },
+      {
+        "label": "Presentación Agosto 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/10/Plantilla-Ago-2026.pdf"
+      },
+      {
+        "label": "Presentación Julio 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/09/Plantilla-Jul-2026.pdf"
+      },
+      {
+        "label": "Presentación Junio 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/08/Plantilla-Jun-2026.pdf"
+      },
+      {
+        "label": "Presentación Mayo 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/06/Plantilla-May-2026.pdf"
+      },
+      {
+        "label": "Presentación Abril 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/05/Plantilla-Abr-2026.pdf"
+      },
+      {
+        "label": "Presentación Marzo 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/05/Plantilla-Mar-2026.pdf"
+      },
+      {
+        "label": "Presentación Febrero 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/04/Plantilla-Feb-2026.pdf"
+      },
+      {
+        "label": "Presentación Enero 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/03/Plantilla-Ene-2026.pdf"
+      },
+      {
+        "label": "Presentación Diciembre 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/02/Plantill-Dic-2025.pdf"
+      },
+      {
+        "label": "Presentación Noviembre 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/12/Plantill-Nov-2025.pdf"
+      },
+      {
+        "label": "Presentación Octubre 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/12/Plantill-oct-2025.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/11/Plantill-sep-2025.pdf"
+      },
+      {
+        "label": "Presentación Agosto 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/09/Plantill-ago-2025.pdf"
+      },
+      {
+        "label": "Presentación Julio 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/09/Plantilla-julio-2025-Public.pdf"
+      },
+      {
+        "label": "Presentación Junio 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/07/informe-recaudacion-junio2025.pdf"
+      },
+      {
+        "label": "Presentación Mayo 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/07/Plantill-mayo-2025.pdf"
+      },
+      {
+        "label": "Presentación Abril 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/05/Plantill-Abril-2025.pdf"
+      },
+      {
+        "label": "Presentación Marzo 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/05/Plantilla-Mar-2025-Public-2.pdf"
+      },
+      {
+        "label": "Presentación Febrero 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/04/Plantilla-Febrero-2025.pdf"
+      },
+      {
+        "label": "Presentación Enero 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/04/Plantilla-Ene-2025.pdf"
+      },
+      {
+        "label": "Presentación Diciembre 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/02/Informe-de-recaudacion-Dic-2024.pdf"
+      },
+      {
+        "label": "Presentación Noviembre 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/01/Plantilla-Nov-2024.pdf"
+      },
+      {
+        "label": "Presentación Octubre 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/12/Plantilla-Oct-2024.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/11/Plantilla-Sep-2024.pdf"
+      },
+      {
+        "label": "Presentación Agosto 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/10/Plantilla-Ago-2024.pdf"
+      },
+      {
+        "label": "Presentación Julio 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/09/Plantilla-Jul-2024.pdf"
+      },
+      {
+        "label": "Presentación Junio 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/08/Plantilla-Jun-2024.pdf"
+      },
+      {
+        "label": "Presentación Mayo 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/07/Plantilla-Mayo-2024.pdf"
+      },
+      {
+        "label": "Presentación Abril 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/07/Plantilla-Abril-2024.pdf"
+      },
+      {
+        "label": "Presentación Marzo 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Plantilla-Marzo-2024.pdf"
+      },
+      {
+        "label": "Presentación Febrero 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Plantilla-Feb-2024.pdf"
+      },
+      {
+        "label": "Presentación Enero 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Plantilla-Ene-2024.pdf"
+      },
+      {
+        "label": "Presentación Diciembre 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/02/Plantilla-Dic-2023.pdf"
+      },
+      {
+        "label": "Presentación Noviembre 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/01/Plantilla-Nov-2023.pdf"
+      },
+      {
+        "label": "Presentación Octubre 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/01/Plantilla-oct-2023.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/11/Plantilla-sep-2023.pdf"
+      },
+      {
+        "label": "Presentación Agosto 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/09/Plantilla-Ago-2023.pdf"
+      },
+      {
+        "label": "Presentación Julio 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/08/Plantilla-Jul-2023.pdf"
+      },
+      {
+        "label": "Presentación Junio 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/08/Plantilla-Jun-2023-1.pdf"
+      },
+      {
+        "label": "Presentación Mayo 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/07/Plantilla-May-2023.pdf"
+      },
+      {
+        "label": "Presentación Abril 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/05/Plantilla-Abr-2023.pdf"
+      },
+      {
+        "label": "Presentación Marzo 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/04/Plantilla-Marzo-2023.pdf"
+      },
+      {
+        "label": "Presentación Febrero 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/03/Plantilla-FEB-2023.pdf"
+      },
+      {
+        "label": "Presentación Enero 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/03/Plantilla-Ene-2023.pdf"
+      },
+      {
+        "label": "Presentación Diciembre 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/01/Plantilla-Dic-2022.pdf"
+      },
+      {
+        "label": "Presentación Noviembre 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/01/Plantilla-Nov-2022.pdf"
+      },
+      {
+        "label": "Presentación Octubre 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/11/Plantilla-Octubre-2022.pdf"
+      },
+      {
+        "label": "Presentación Septiembre 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/10/Plantilla-Septiembre-2022.pdf"
+      },
+      {
+        "label": "Presentación Agosto 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/09/Plantilla-Agosto-2022.pdf"
+      },
+      {
+        "label": "Presentación Julio 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/09/Plantilla-Julio-2022.pdf"
+      },
+      {
+        "label": "Presentación Junio 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/07/Presentacion-Junio-2022.pdf"
+      },
+      {
+        "label": "Presentación Mayo 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/07/Presentacion-MAYO-2022.pdf"
+      },
+      {
+        "label": "Presentación Abril 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/05/Presentacion-ABRIL-2022.pdf"
+      },
+      {
+        "label": "Presentación Marzo 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/04/Presentacion-MARZO-2022.pdf"
+      },
+      {
+        "label": "Presentación Febrero 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/03/Presentacion-FEBRERO-2022.pdf"
+      },
+      {
+        "label": "Presentación Enero 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/03/Presentacion-ENERO-2022.pdf"
+      },
+      {
+        "label": "Año 2026",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/11/Salida-web-2026-oct.pdf"
+      },
+      {
+        "label": "Año 2025",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/02/Salida-web-Diciembre-2025.pdf"
+      },
+      {
+        "label": "Año 2024",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/02/Salida-web-mensual-Dic-24.pdf"
+      },
+      {
+        "label": "Año 2023",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/02/Salida-web-mensual-Dic-23.pdf"
+      },
+      {
+        "label": "Año 2022",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/08/Salida-web-mensual-Dic-22-ultimo.pdf"
+      },
+      {
+        "label": "Año 2021",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/03/Salida-web-2021-Dic.pdf"
+      },
+      {
+        "label": "Año 2020",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2021/05/Salida_Mensual_2020-dic-1.pdf"
+      },
+      {
+        "label": "Año 2019",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/08/Salida-Mensual-12-2019.pdf"
+      },
+      {
+        "label": "Año 2018",
+        "url": "http://www.aref.gob.ar/wp-content/uploads/2019/02/Recaudación-Diciembre-18.pdf"
+      },
+      {
+        "label": "Año 2017",
+        "url": "http://www.aref.gob.ar/wp-content/uploads/2018/01/rec-2017-diciembre.pdf"
+      },
+      {
+        "label": "Año 2016",
+        "url": "http://www.aref.gob.ar/wp-content/uploads/2017/12/aref-2016-2.pdf"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/11/Salida-web-10-26.pdf"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/10/Salida-web-09-26.pdf"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/10/Salida-web-08-26.pdf"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/09/Salida-web-07-26.pdf"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/08/Salida-web-06-26.pdf"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/06/Salida-web-05-26.pdf"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/05/Salida-web-04-26.pdf"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/04/Salida-web-03-26.pdf"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/04/Salida-web-02-26.pdf"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/03/Salida-web-01-26.pdf"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2026/02/Salida-web-1225.pdf"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/12/Salida-web-1125.pdf"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/12/Salida-web-1025.pdf"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/11/Salida-web-0925.pdf"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/09/Salida-web-0825.pdf"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/09/Salida-web-0725.pdf"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/07/reca-diaria-junio-2025.pdf"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/07/Salida-web-0525.pdf"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/05/Salida-web-0425.pdf"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/05/Salida-web-0325.pdf"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/04/Salida-web-0225-Diaria.pdf"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/04/Salida-web-0125-Diaria.pdf"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/02/Salida-web-1224-Diaria.pdf"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2025/01/Salida-web-1124-Diaria.pdf"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/12/Salida-web-1024-Diaria.pdf"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/11/Salida-web-0924-Diaria.pdf"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/10/Salida-web-0824-Diaria.pdf"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/09/Salida-web-0724-Diaria.pdf"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/08/Salida-web-06-24.pdf"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/07/Salida-web-05-24.pdf"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/07/Salida-web-04-24.pdf"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Salida-web-03-24.pdf"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Salida-web-02-2024.pdf"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/05/Salida-web-01-2024.pdf"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/02/Salida-web-dic-23.pdf"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/01/Salida-web-11-23.pdf"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2024/01/salida-web-10-23-Rectificativa-I.pdf"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/11/web-09-23.pdf"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/09/Salida-web-08-23.pdf"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/08/Salida-web-07-23.pdf"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/08/web-06-23-ajustado.pdf"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/07/Salida-web-05-23.pdf"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/05/Salida-web-04-23-ajuste.pdf"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/05/Salida-03-23-Ajuste.pdf"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/05/Salida-02-23-Ajuste.pdf"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/05/Salida-01-23-Ajuste.pdf"
+      },
+      {
+        "label": "Diciembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2023/01/salida-web-12-22.pdf"
+      },
+      {
+        "label": "Noviembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/12/Salida-web-11-22.pdf"
+      },
+      {
+        "label": "Octubre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/11/Salida-web-10-22.pdf"
+      },
+      {
+        "label": "Septiembre",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/10/salida-web-09-22.pdf"
+      },
+      {
+        "label": "Agosto",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/09/reca-web-08-22.pdf"
+      },
+      {
+        "label": "Julio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/08/salida-web-29-22.pdf"
+      },
+      {
+        "label": "Junio",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/07/Salida-web-30-06-22.pdf"
+      },
+      {
+        "label": "Mayo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/07/Recaudacion-web-05-22.pdf"
+      },
+      {
+        "label": "Abril",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/05/Recaudacion-web-04-final-1.pdf"
+      },
+      {
+        "label": "Marzo",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/04/reca-web-al-31-3.pdf"
+      },
+      {
+        "label": "Febrero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/05/reca-web-febrero-2022.pdf"
+      },
+      {
+        "label": "Enero",
+        "url": "https://www.aref.gob.ar/wp-content/uploads/2022/02/Reca-web-enero-22.pdf"
+      },
+      {
+        "label": "0    RESOLUCIÓN GENERAL AREF N° 878/26.-    21 diciembre, 2026",
+        "url": "https://www.aref.gob.ar/resolucion-general-aref-n-878-26.htm"
+      },
+      {
+        "label": "0    RESOLUCIÓN GENERAL AREF N° 879/26.-    21 diciembre, 2026",
+        "url": "https://www.aref.gob.ar/resolucion-general-aref-n-879-26.htm"
+      },
+      {
+        "label": "0    RESOLUCIÓN GENERAL AREF N° 878/26.-    21 diciembre, 2026",
+        "url": "https://www.aref.gob.ar/resolucion-general-aref-n-878-26.htm"
+      },
+      {
+        "label": "0    RESOLUCIÓN GENERAL AREF N° 875/26.-    14 diciembre, 2026",
+        "url": "https://www.aref.gob.ar/resolucion-general-aref-n-875-26.htm"
+      }
+    ]
+  },
+  "ipiec-xlsx": {
+    "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2026/11/13_02_01-1.xlsx",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "legal-pointer": {
+    "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado",
+    "finalUrl": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado",
+    "sha256": "2886a82acae5784cba96dce4146f056118c071e488180a3d3c90fbe8a3b55368",
+    "bytes": 50080,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\legal-pointer.html",
+    "links": [
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#search-mobile"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#search"
+      },
+      {
+        "label": "Juan Francisco Díaz",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "Ley de Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027 (Expte. 13-J.G.M.-2026 / Orden del Día N° 709 / CD-126/26)",
+        "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-144/144-709.pdf"
+      },
+      {
+        "label": "Facebook",
+        "url": "http://www.facebook.com/sharer.php?u=http://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado"
+      },
+      {
+        "label": "Twitter",
+        "url": "http://twitter.com/share?url=http://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado"
+      },
+      {
+        "label": "El Congreso sancionó el Presupuesto 2027 con un acuerdo universitario de $9,3 billones y superávit financiero proyectado",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-$9,3-billones-y-superavit-financiero-proyectado"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      },
+      {
+        "label": "",
+        "url": "https://www.palabrasdelderecho.com.ar/articulo/7189/El-Congreso-sanciono-el-Presupuesto-2027-con-un-acuerdo-universitario-de-%249%2C3-billones-y-superavit-financiero-proyectado#"
+      }
+    ]
+  },
+  "hacienda-law": {
+    "url": "https://www.argentina.gob.ar/economia/sechacienda/presupuesto",
+    "finalUrl": "https://www.argentina.gob.ar/economia/sechacienda/presupuesto",
+    "sha256": "40db737685be0eb7d84212dad5538248c96634d2327dddd10d13b66fcb95894b",
+    "bytes": 40312,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\hacienda-law.html",
+    "links": [
+      {
+        "label": "Pasar al contenido principal",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/presupuesto#main-content"
+      },
+      {
+        "label": "Ministerio de Economía",
+        "url": "https://www.argentina.gob.ar/economia"
+      },
+      {
+        "label": "Hacienda",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda"
+      },
+      {
+        "label": "Compartir en Facebook",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fpresupuesto&amp;title=Subsecretar%C3%ADa+de+Presupuesto"
+      },
+      {
+        "label": "Compartir en X",
+        "url": "https://x.com/share?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fpresupuesto&amp;title=Subsecretar%C3%ADa+de+Presupuesto"
+      },
+      {
+        "label": "Compartir en Linkedin",
+        "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fpresupuesto"
+      },
+      {
+        "label": "Compartir en Whatsapp",
+        "url": "https://web.whatsapp.com/send?text=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fpresupuesto"
+      },
+      {
+        "label": "Compartir en Telegram",
+        "url": "https://t.me/share/url?url=https%3A%2F%2Fwww.argentina.gob.ar%2Feconomia%2Fsechacienda%2Fpresupuesto"
+      },
+      {
+        "label": "Presentación Presupuesto 2027 al Honorable Congreso de la Nación \n       \n\n \n  .tarjeta-evento {\n      box-shadow: 0 0.667rem 0.889rem 0.056rem rgba(0, 0, 0, 0.20); \n      margin: 0px 0px;\n  }\n  .tj-texto {padding: 10px 40px;}\n  .tarjeta-ima {\n      border-radius: 0px; \n      padding: 0px;\n      aspect-ratio: 16 / 9; \n      overflow: hidden; \n      display: flex;\n      align-items: center;\n      justify-content: center;\n  }\n.tarjeta-ima img {\n  width: 100%;\n  height: 100%;\n  object-fit: contain; \n  object-position: center; \n}\n  .tarjeta-evento .tarjeta-ima img {\n    border-radius: 0px;\n  }",
+        "url": "https://www.argentina.gob.ar/sites/default/files/presentacion_presupuesto_2027_congreso_jp_vf.pdf"
+      },
+      {
+        "label": "Ley de Presupuesto 2027 \n       \n\n \n  .tarjeta-evento {\n      box-shadow: 0 0.667rem 0.889rem 0.056rem rgba(0, 0, 0, 0.20); \n      margin: 0px 0px;\n  }\n  .tj-texto {padding: 10px 40px;}\n  .tarjeta-ima {\n      border-radius: 0px; \n      padding: 0px;\n      aspect-ratio: 16 / 9; \n      overflow: hidden; \n      display: flex;\n      align-items: center;\n      justify-content: center;\n  }\n.tarjeta-ima img {\n  width: 100%;\n  height: 100%;\n  object-fit: contain; \n  object-position: center; \n}\n  .tarjeta-evento .tarjeta-ima img {\n    border-radius: 0px;\n  }",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/ley-de-presupuesto-2027"
+      },
+      {
+        "label": "Manual de Clasificaciones Presupuestarias para el Sector Público Nacional \n       \n\n \n  .tarjeta-evento {\n      box-shadow: 0 0.667rem 0.889rem 0.056rem rgba(0, 0, 0, 0.20); \n      margin: 0px 0px;\n  }\n  .tj-texto {padding: 10px 40px;}\n  .tarjeta-ima {\n      border-radius: 0px; \n      padding: 0px;\n      aspect-ratio: 16 / 9; \n      overflow: hidden; \n      display: flex;\n      align-items: center;\n      justify-content: center;\n  }\n.tarjeta-ima img {\n  width: 100%;\n  height: 100%;\n  object-fit: contain; \n  object-position: center; \n}\n  .tarjeta-evento .tarjeta-ima img {\n    border-radius: 0px;\n  }",
+        "url": "https://www.argentina.gob.ar/sites/default/files/manual_de_clasificaciones_presupuestarias_para_el_sector_publico_nacional_-_septima_edicion_-_2026.pdf"
+      },
+      {
+        "label": "Presupuesto Abierto",
+        "url": "https://www.presupuestoabierto.gob.ar/sici/"
+      },
+      {
+        "label": "Resultado Fiscal",
+        "url": "https://www.mecon.gob.ar/onp/ejecucion/2024#aif"
+      },
+      {
+        "label": "Cuenta de Inversión",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/cgn/cuentainversion"
+      },
+      {
+        "label": "e-SIDIF",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/dgsiaf/e-sidif"
+      },
+      {
+        "label": "Oficina Nacional de Presupuesto",
+        "url": "https://www.argentina.gob.ar/economia/onp"
+      },
+      {
+        "label": "Tesorería General de la Nación",
+        "url": "https://www.argentina.gob.ar/economia/tesoreria-general-de-la-nacion"
+      },
+      {
+        "label": "Contaduría General de la Nación",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/cgn"
+      },
+      {
+        "label": "Dirección Nacional de Seguimiento de la Inversión en Capital Humano del Sector Público Nacional",
+        "url": "https://www.argentina.gob.ar/economia/dnsichspn"
+      },
+      {
+        "label": "Dirección General de Sistemas Informáticos de Administración Financiera",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/dgsiaf"
+      },
+      {
+        "label": "Objetivos",
+        "url": "https://www.argentina.gob.ar/economia/sechacienda/presupuesto/objetivos"
+      },
+      {
+        "label": "Subsecretario",
+        "url": "https://www.argentina.gob.ar/subsecretaria-de-presupuesto/subsecretario"
+      }
+    ]
+  },
+  "agip-js": {
+    "url": "https://www.agip.gob.ar/institucional/estadisticas-y-recaudacion",
+    "finalUrl": "https://www.agip.gob.ar/institucional/estadisticas-y-recaudacion",
+    "sha256": "9d4ab8ab3f0bb3802298a12334336b3fbb091b2de8e5d7504a4ba36a07563518",
+    "bytes": 1686,
+    "archive": "outputs\\audit-20261227-pending3\\sources\\agip-js.html",
+    "links": []
+  }
+}

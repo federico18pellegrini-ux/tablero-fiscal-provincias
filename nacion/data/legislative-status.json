@@ -4,7 +4,7 @@
   "stage": "Sanción definitiva del Congreso",
   "figures_vintage": "2026-09-15",
   "source_url": "https://www.hcdn.gob.ar/prensa/noticia/DIPUTADOS-SANCIONO-EL-PRESUPUESTO-2027-Y-EL-REGIMEN-DE-INCENTIVO-PARA-GRANDES-INVERSIONES-EN-NUEVAS-INDUSTRIAS/",
-  "note": "Diputados informó la sanción definitiva el 22/12. Las cifras del tablero conservan el proyecto del Ejecutivo del 15/09; falta conciliar texto final y anexos. No se presenta como presupuesto vigente antes de verificar promulgación.",
+  "note": "Sanción definitiva informada el 22/12. Texto legislativo recuperado del Senado: control parcial de totales y universidades. La comparación original conserva el proyecto del 15/09.",
   "opc_review": {
     "reviewed": "2026-12-14",
     "additional_credits_ars_m": 3710000,
@@ -39,7 +39,7 @@
       }
     }
   ],
-  "law_number": null,
+  "law_number": 27846,
   "promulgation_date": null,
   "new_industries_regime": {
     "status": "sanción definitiva informada el 22/12",
@@ -48,7 +48,7 @@
   "source_access": {
     "method": "Publicación oficial indexada por el buscador, título, fecha y síntesis de HCDN",
     "direct_access": "HTTP 403 el 27/12",
-    "pending": "Recuperar texto completo, ley y anexos oficiales.",
+    "pending": "Conciliar la totalidad de anexos y verificar promulgación.",
     "indexed_evidence": {
       "checked_on": "2026-12-27",
       "official_title": "Diputados sancionó el Presupuesto 2027 y el Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias",
@@ -60,5 +60,7 @@
       },
       "query": "site.hcdn.gob.ar \"DIPUTADOS SANCIONÓ EL PRESUPUESTO 2027\" \"22 de diciembre de 2026\""
     }
-  }
+  },
+  "law_number_basis": "Catálogo oficial del Senado; promulgación no verificada",
+  "final_review": "nacion/data/budget-final-review.json"
 }

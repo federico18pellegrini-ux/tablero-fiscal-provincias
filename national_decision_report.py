@@ -47,7 +47,12 @@ def policy_page(r,d,slug,first=False):
     else:
         reported=sum(x['ejecutado_acumulado_trim2'] is not None for x in p['physical'])
         r.add(f"El segundo trimestre tiene ejecución informada en <b>{reported} de {len(p['physical'])} mediciones</b>. Las restantes quedan sin dato; no equivalen a prestaciones que no se realizaron. Este corte es anterior al financiero.")
-        r.add('El proyecto prácticamente mantiene el poder de compra del vigente. Recomendamos contrastarlo con salarios, funcionamiento y prestaciones de las universidades. La variación presupuestaria no alcanza para evaluar la calidad educativa ni para saber si cubre los costos previstos.')
+        import json
+        from scripts_export_national_reports import ROOT
+        review=json.loads((ROOT/'nacion/data/budget-final-review.json').read_text(encoding='utf8'))
+        r.add('Texto legislativo / artículo 11','heading')
+        r.add(review['universities']['reading'],'small')
+        r.note('<link href="'+review['source']['url']+'#page=7" color="#254b73">Senado: artículos y planillas</link>. Control parcial; pendiente la distribución por universidad y la promulgación.')
     links=[(p['sources']['project']['url']+'#page='+str(p['program']['page']),'Presupuesto'),(p['sources']['execution']['url'],'Ejecución'),(p['sources']['physical']['url'],'Prestaciones'),(SITE+'#politica-'+slug,'Ficha y todas las mediciones')]
     r.note(' · '.join(f'<link href="{escape(url)}" color="#254b73">{label}</link>' for url,label in links))
 

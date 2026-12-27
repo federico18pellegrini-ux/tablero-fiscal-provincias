@@ -1,0 +1,79 @@
+{
+  "reviewed": "2026-12-27",
+  "document_date": "2026-12-17",
+  "final_approval_reported": "2026-12-22",
+  "catalogue_law_number": 27846,
+  "promulgation_verified": false,
+  "unit": "ARS",
+  "price_basis": "Pesos corrientes de 2027",
+  "source": {
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/118106/Texto%20Definitivo%20-%20Ley%20Nro.%2027846/descargarPdfParla",
+    "path": "nacion/data/legislative-sources/senado-27846.pdf",
+    "sha256": "9f015f2f0dc45fe2b6ddd6e599b0c63b36dc703cb3dc018a75f9443cb552dc64",
+    "pages": 130,
+    "catalogue_url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL"
+  },
+  "scope": "Control parcial: artículos 1, 2 y 11, páginas 1, 2 y 7–9. No se conciliaron todas las partidas ni la distribución por universidad.",
+  "expenditure": {
+    "current": 198333153743019,
+    "capital": 3768278757147,
+    "total": 202101432500166
+  },
+  "resources": {
+    "current": 201833529080974,
+    "capital": 514644426852,
+    "total": 202348173507826
+  },
+  "purposes": [
+    {
+      "id": "1",
+      "name": "Administración gubernamental",
+      "current": 9348210171251,
+      "capital": 574539809645,
+      "total": 9922749980896
+    },
+    {
+      "id": "2",
+      "name": "Servicios de defensa y seguridad",
+      "current": 9242499858741,
+      "capital": 290886264859,
+      "total": 9533386123600
+    },
+    {
+      "id": "3",
+      "name": "Servicios sociales",
+      "current": 150304615574894,
+      "capital": 608876286003,
+      "total": 150913491860897
+    },
+    {
+      "id": "4",
+      "name": "Servicios económicos",
+      "current": 10828651997827,
+      "capital": 2293976396640,
+      "total": 13122628394467
+    },
+    {
+      "id": "5",
+      "name": "Deuda pública",
+      "current": 18609176140306,
+      "capital": 0,
+      "total": 18609176140306
+    }
+  ],
+  "universities": {
+    "article": 11,
+    "base": 7349082049312,
+    "treasury_compensation": 1950917950688,
+    "total": 9300000000000,
+    "personnel_pct": 90,
+    "operations_pct": 10,
+    "overall_expenditure_change": 0,
+    "reading": "El artículo 11 reúne $9,3 billones para universidades: $7,35 billones de asignación base y $1,95 billones compensados desde el Tesoro. Reordena recursos dentro del presupuesto; no aumenta el gasto total. Esta asignación específica no equivale a todo el programa de educación superior."
+  },
+  "pending": [
+    "Promulgación y publicación en el Boletín Oficial",
+    "Conciliación completa de programas, organismos, obras y distribución por universidad",
+    "Planillas finales de ONP: enlaces consultados devuelven 404"
+  ]
+}

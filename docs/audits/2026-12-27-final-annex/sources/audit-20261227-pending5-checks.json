@@ -1,0 +1,104 @@
+{
+  "lapampa-fiscal": {
+    "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria",
+    "finalUrl": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria",
+    "sha256": "29e882616d740f45cc8c1d74b34d32752495a5b2322fc18439fa193bd5377fb8",
+    "bytes": 19887,
+    "archive": "outputs\\audit-20261227-pending5\\sources\\lapampa-fiscal.html",
+    "links": [
+      {
+        "label": "Ley de Presupuesto",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/presupuesto"
+      },
+      {
+        "label": "Presupuesto Ciudadano",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/presupuesto-ciudadano"
+      },
+      {
+        "label": "¿Qué es la Cuenta de Inversión",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/que-es-la-cuenta-de-inversion"
+      },
+      {
+        "label": "Ejecución Presupuestaria",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/ejecucion-presupuestaria"
+      },
+      {
+        "label": "Transferencia a Municipios",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/transferencia-a-municipios"
+      },
+      {
+        "label": "Deuda Pública",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria/deuda-publica"
+      },
+      {
+        "label": "Información Fiscal",
+        "url": "https://contaduriageneral.lapampa.gob.ar/organismo/informacion-fiscal"
+      },
+      {
+        "label": "Boletín Oficial",
+        "url": "https://boletinoficial.lapampa.gob.ar/"
+      },
+      {
+        "label": "\"2026- A 50 Años del Golpe de Estado, democracia para Siempre\"",
+        "url": "https://www.mpf.gob.ar/lesa/50-anos-del-ultimo-golpe-de-estado/"
+      },
+      {
+        "label": "",
+        "url": "https://contaduriageneral.lapampa.gob.ar/informacion-presupuestaria#top"
+      }
+    ]
+  },
+  "senado-final": {
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL",
+    "finalUrl": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL",
+    "sha256": "3f8e7f1d102855039d1010434425729375b50722910abb7f34e39c569bce1170",
+    "bytes": 51927,
+    "archive": "outputs\\audit-20261227-pending5\\sources\\senado-final.html",
+    "links": [
+      {
+        "label": "577/26",
+        "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/ordenDelDiaResultadoLink/2026/577"
+      },
+      {
+        "label": "Texto Definitivo Ley Nro. 27846",
+        "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/118106/Texto%20Definitivo%20-%20Ley%20Nro.%2027846/descargarPdfParla"
+      },
+      {
+        "label": "Texto Original 501433",
+        "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/501433/downloadPdf"
+      },
+      {
+        "label": "AGENDA",
+        "url": "https://www.senado.gob.ar/parlamentario/Agenda/AgendaWeb/27,12,2026"
+      },
+      {
+        "label": "Boletín de Novedades",
+        "url": "https://www.senado.gob.ar/parlamentario/sesiones/"
+      },
+      {
+        "label": "Dirección de Transparencia  y Fortalecimiento Institucional",
+        "url": "https://www.senado.gob.ar/micrositios/oficinatransparencia"
+      },
+      {
+        "label": "Partidas presupuestarias",
+        "url": "https://www.senado.gob.ar/administrativo/partida"
+      },
+      {
+        "label": "Guía de información disponible en el sitio",
+        "url": "https://www.senado.gob.ar/bundles/senadomicrositios/pdf/transparencia/guia.pdf"
+      }
+    ]
+  },
+  "agip-api-menu": {
+    "url": "https://www.agip.gob.ar/api/menu-items",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "corrientes-hacienda": {
+    "url": "https://hacienda.corrientes.gob.ar/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1087)>"
+  },
+  "corrientes-contaduria": {
+    "url": "https://www.corrientes.gob.ar/home/contaduria-general",
+    "error": "HTTP Error 404: Page not found: /home/contaduria-general"
+  }
+}

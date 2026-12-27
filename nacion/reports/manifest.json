@@ -3,9 +3,10 @@
   "execution_cutoff": "2026-12-22",
   "project_comparison_cutoff": "2026-09-15",
   "inputs": {
+    "nacion/data/budget-final-review.json": "cf00dc41987767a1dee34365b124c3d2e63b6c4bf6f5b0e8efdf5419cd918f5f",
     "nacion/data/debt-latest.json": "95ba9ee688e2e87d95144662ed8cc79d75f7a5d510603ba1e485d72bc1d8e7ec",
     "national_debt_updates.py": "24dc531a2adc97d1010dfc63c72cad58e6aee8010de4bf0228678b685eaa55b8",
-    "nacion/data/legislative-status.json": "d837ca0833e9ebbaf8dbd5aa62db735cd8d35e051cde43d19af35fc90a29812c",
+    "nacion/data/legislative-status.json": "51c4eefb358cbd78f0e4239ac1ff059008185526cbbb69eea05d2dfa26c849f7",
     "nacion/data/execution-closed.json": "db300172621dcd85ddd1303bdb78eca2a09561c4095e2615bf6e58e725ea3bb7",
     "nacion/data/rigi-estimate.json": "127558da10c3728920a9e183985166f4a570ce1ff84f55704d5a95f1de257caf",
     "scripts_build_rigi_estimate.py": "b9a5fa1c7111112ba7ba9eb9618bc2199e1d5636d607267372b5f6a39a7f13c8",
@@ -17,10 +18,10 @@
     "nacion/priorities-model.js": "1f0b9788e2504bf9d33664fd3320d7ac47bfea42e945202135d9b62c2030ee8c",
     "nacion/data/budget.json": "7bdd99af835d0b2956cea97355f26b562c9f4c9a434134a4388f69b22fcde216",
     "data/ipc_source.json": "d2eb193fb4b235376df94aed859ebadd9ad75f03902076d46753188a01105382",
-    "scripts_export_national_reports.py": "bd76bdcb9e2512286c7a503061beb01beb6f835583208857250d0a9512d4be39",
+    "scripts_export_national_reports.py": "dfb11b1bafb0fbba88b55be7a3b6dc20bbae62c9f04ffce28d52992a85dee73f",
     "national_management_report.py": "ca0703944f6ec96e51698735d8daaec5f897f33fc27345b68bcb5dc9680824d9",
     "nacion/data/gestion.json": "e0172c4ace042ed3c1bf0d07c8e9b0cf3b2cfe7a7a2d4ae13c3fc7fb198ba9c9",
-    "national_decision_report.py": "29d85d5579d361c5139d503de7fd21b3760cdeb6984aba2135aa80ab2fe6c057",
+    "national_decision_report.py": "71a3c686b99b4072b81819b04bd4d1e5f473a23827fd836df6825bce78a11fef",
     "national_territory_report.py": "28c7690cfb069f57ee7b5fd292870870312a4a8223f9cb6d066cf142c25c953f",
     "national_portfolio_report.py": "dd76d9323753b13aa1d1647c33611c095bf0d53d1b3707116a473442a2fda9d9",
     "nacion/data/decisions.json": "47be8729980c231fc0fcd228644587d79b811769f351f7c99f4153f0568b315b",
@@ -34,12 +35,12 @@
       "main": {
         "file": "informe-nacional-nominal-current.pdf",
         "pages": 24,
-        "sha256": "c6f41e53c828820eae3ecfbf792325aa01f61f1153eb95aade3ddaec04ae6a5f"
+        "sha256": "8081ecc83b38fe0e3c21adb63b7ce953fec3865364127e64451d118b22a891e8"
       },
       "full": {
         "file": "informe-nacional-nominal-current-anexo.pdf",
         "pages": 89,
-        "sha256": "47faabd07e213a347c89235a725a30fe756de62a5804bb2c6a0c501c05d4cd0d"
+        "sha256": "ef5981c6cf29007a690e9e1364d69b8fd25846616e08c11d6a271641a4e650de"
       }
     },
     {
@@ -48,12 +49,12 @@
       "main": {
         "file": "informe-nacional-nominal-law.pdf",
         "pages": 24,
-        "sha256": "1b4219eb8a0ddad65dfb11490c4dc49cbfd3bdb5c7f7e0680be5bef384acd790"
+        "sha256": "0ebe7c53c03662582d5a2747744dd2f0dded1498cba077fba27c26662b83f80d"
       },
       "full": {
         "file": "informe-nacional-nominal-law-anexo.pdf",
         "pages": 89,
-        "sha256": "5d8a484437365af1e1f96f4188aed71ba17ba8d141e3388fd9a3fe6a0f1ee464"
+        "sha256": "8ee07ba1db05de2ea8699a6c3250fb5c9d8f4567f53be4272a5f6f0e17aa75f1"
       }
     },
     {
@@ -62,12 +63,12 @@
       "main": {
         "file": "informe-nacional-nominal-closing.pdf",
         "pages": 24,
-        "sha256": "0a7c2db927aed1cf3564a32c35a023704a696b3257967a43bb899788b6d978df"
+        "sha256": "7265fbf69183d4d620060265497343a8f104c285b8ce5a025186c88722db358b"
       },
       "full": {
         "file": "informe-nacional-nominal-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "8374575e5a12406f0aac8d558a9166834f525b79f2479350babc4c2864372bbe"
+        "sha256": "685ae569417f9bbd6aaf73988ec2438f094ca5d37833c358ea93ac24ab6486f1"
       }
     },
     {
@@ -76,12 +77,12 @@
       "main": {
         "file": "informe-nacional-real-current.pdf",
         "pages": 24,
-        "sha256": "255a356c089668cb97f86c6e692785fd9689a1011856fa49f256913e6663f535"
+        "sha256": "a0e8a0a33a278702054c1cdf8a6dd249243627f2a3db73952c8e3045a0e59fa9"
       },
       "full": {
         "file": "informe-nacional-real-current-anexo.pdf",
         "pages": 89,
-        "sha256": "6a240fe42aa7de4da90fde1fb362e6f775eb30c606ca7cc675199daa71ef780c"
+        "sha256": "eac97a259b05b1272c2556948e97bbc24f748ea8219c435e4ae87988653e4d65"
       }
     },
     {
@@ -90,12 +91,12 @@
       "main": {
         "file": "informe-nacional-real-law.pdf",
         "pages": 24,
-        "sha256": "5a4ee7ead0b544a0582158e42606b99ab6a37a8deecd4b867207f92b586c0baf"
+        "sha256": "d5dd9311d03545cda4e48d2992d8deb12d6dc978e03a7f8d2643c72ece7929e6"
       },
       "full": {
         "file": "informe-nacional-real-law-anexo.pdf",
         "pages": 89,
-        "sha256": "693bb066b0a22aa3e31e207f655eec98f2c94daa5a29792db9d68b82fee34350"
+        "sha256": "8903cdedb0c68b353049d45c280b45415afdfa3be310daa06bf494ae9c53d2d9"
       }
     },
     {
@@ -104,12 +105,12 @@
       "main": {
         "file": "informe-nacional-real-closing.pdf",
         "pages": 24,
-        "sha256": "0f8cde5174a0637b22540bfff4f4bf928e3b44157035434678433aa6ce3c6621"
+        "sha256": "2c23926a2dd14214acf0f1a8dd31ca2f637772eb34bcc82cfcd104e9f8b4983b"
       },
       "full": {
         "file": "informe-nacional-real-closing-anexo.pdf",
         "pages": 89,
-        "sha256": "c471ceee0752a7d133ec5c8022b9048f86560d1c884470c909767ef4526c0363"
+        "sha256": "92e1a38693074a44e9d3de475743a89781a58ee6d20636d83bdb5bab178c2813"
       }
     }
   ],
@@ -130,7 +131,7 @@
       "scope": "educacion-superior",
       "file": "ficha-nacional-educacion-superior.pdf",
       "pages": 1,
-      "sha256": "3d4375e86f3eef6bdd0140075453464620e10c5a0163238b4de866c0d4e7ee62"
+      "sha256": "d25208295905fbe2f410d24eb8361233e46cc1d9174699481c03f74ce20cb21f"
     },
     {
       "scope": "jubilaciones",
