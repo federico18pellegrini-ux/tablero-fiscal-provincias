@@ -38,8 +38,8 @@ export const METRICS = [
   {...metric('ingresos-habitante', 'Ingresos por habitante', 'Cuentas', 'fiscal.ingresos_totales', 'money', 'Acumulado al 30 de junio de 2026 · población 2022', 'Recursos corrientes y de capital percibidos, divididos por habitantes del Censo 2022. Pesos corrientes del período informado, sin anualizar. No incluye fuentes financieras; los organismos y servicios incluidos pueden diferir.', false), perCapita:true},
   {...metric('gasto-habitante', 'Gasto por habitante', 'Cuentas', 'fiscal.gastos_totales', 'money', 'Acumulado al 30 de junio de 2026 · población 2022', 'Gastos corrientes y de capital devengados, divididos por habitantes del Censo 2022. Pesos corrientes del período informado, sin anualizar. Devengado significa que se generó la obligación de pagar; no incluye aplicaciones financieras. Más gasto no prueba mejores servicios.', false), perCapita:true},
   metric('robos', 'Robos por 100.000 habitantes', 'Seguridad', 'community.crime.2025.robberyRate', 'rate', 'Año 2025 · tasa oficial SNIC', 'SNIC: robos registrados, incluidos los agravados y excluidas las tentativas. La tasa usa la población de referencia oficial del SNIC, no el Censo 2022 del tablero. No incluye todos los delitos ni mide percepción de inseguridad. En municipios pequeños, pocos hechos pueden cambiar mucho la tasa.', false),
-  metric('transparencia', 'Publicación de información fiscal', 'Transparencia', 'transparency.score', 'score', 'ASAP · relevamiento del 1 al 8 de mayo de 2026', 'Puntaje de 0 a 100 por publicación, actualidad, integridad y acceso a información fiscal. Describe lo observado por ASAP en esa fecha; no mide el resultado fiscal ni acredita la calidad de gestión.', false),
-  metric('cambio-transparencia', 'Cambio del puntaje', 'Transparencia', 'transparency.change', 'points', 'ASAP · mayo de 2026 vs. noviembre de 2025', 'Diferencia en puntos del índice publicado. Cada edición exige información del período correspondiente: una baja puede reflejar documentos que quedaron desactualizados. No mide cambios en la situación financiera.', false)
+  metric('transparencia', 'Publicación de información fiscal', 'Transparencia', 'transparency.score', 'score', 'ASAP · datos al 30/09/2026 · relevamiento de octubre', 'Puntaje de 0 a 100 por publicación, actualidad, integridad y acceso a información fiscal. Describe lo observado por ASAP en esa fecha; no mide el resultado fiscal ni acredita la calidad de gestión.', false),
+  metric('cambio-transparencia', 'Cambio del puntaje', 'Transparencia', 'transparency.change', 'points', 'ASAP · septiembre vs. mayo 2026 recalculado', 'Diferencia en puntos con la misma metodología; mayo está recalculado por ASAP. Cada edición exige información del período correspondiente: una baja puede reflejar documentos que quedaron desactualizados. No mide cambios en la situación financiera.', false)
 ];
 // Economic meaning is independent of the numeric sign, sorting and peer group.
 const changeReading = (note, positive='Aumento', negative='Caída') => ({kind:'change',note,positive,negative,neutral:'Sin cambio'});
@@ -103,17 +103,17 @@ export function rankingAssessment(meta, value) {
   return {tone,label:reading[tone]};
 }
 export const TRANSPARENCY_COMPONENTS = [
-  {id:'presupuesto',label:'Presupuesto',max:30},
-  {id:'situacion_economico_financiera',label:'Situación económica y financiera',max:35},
-  {id:'ejecucion',label:'Ejecución de ingresos y gastos',max:10},
-  {id:'gasto_finalidad_funcion',label:'Gasto por finalidad y función',max:10},
-  {id:'deuda',label:'Información de deuda',max:10},
-  {id:'accesibilidad',label:'Facilidad de acceso',max:5}
+  {id:'presupuesto',label:'Presupuesto',max:50},
+  {id:'situacion_economico_financiera',label:'Situación económica y financiera',max:15},
+  {id:'ejecucion',label:'Ejecución de ingresos y gastos',max:15},
+  {id:'deuda',label:'Información de deuda',max:15},
+  {id:'gasto_finalidad_funcion',label:'Gasto por finalidad y función',max:5}
 ];
 export function transparencyStatus(component, score) {
   if(!finite(score))return 'Sin dato';
-  if(component.id==='accesibilidad')return score===5?'Acceso fácil en el relevamiento.':'Acceso confuso o nulo según ASAP.';
-  if(component.id==='presupuesto')return score===30?'Presupuesto vigente publicado.':score===20?'Presupuesto publicado de forma parcial.':score===0?'No recibió puntos por presupuesto vigente.':'Puntaje publicado fuera de la escala metodológica.';
+  const allowed=component.id==='presupuesto'?[0,50]:component.id==='gasto_finalidad_funcion'?[0,2,5]:[0,5,15];
+  if(!allowed.includes(score))return 'Puntaje publicado fuera de la escala metodológica.';
+  if(component.id==='presupuesto')return score===50?'Presupuesto del año publicado.':'No recibió puntos por presupuesto del año.';
   return score===component.max?'Información completa y al día en el relevamiento.':score===0?'Sin puntaje: información ausente o fuera del período admitido.':'Información parcial o de un trimestre anterior.';
 }
 export const VALID_VIEWS = ['panorama', 'rankings', 'recursos', 'gestion', 'empleo', 'simular', 'informe'];

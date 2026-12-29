@@ -39,6 +39,6 @@ class December27Update(unittest.TestCase):
  def test_legislative_stage_does_not_change_project_vintage(self):
   d=load('nacion/data/legislative-status.json');self.assertEqual(d['event_date'],'2026-12-22')
   self.assertEqual(d['figures_vintage'],'2026-09-15');self.assertEqual(d['law_number'],27846);self.assertIsNone(d['promulgation_date'])
-  g=load('nacion/data/gestion.json');self.assertEqual(g['execution']['closed']['source_cutoff'],'2026-12-22')
+  g=load('nacion/data/gestion.json');self.assertEqual(g['execution']['closed']['source_cutoff'],'2026-12-27')
   self.assertEqual(g['execution']['project_baseline']['total'][0]['corte'],'2026-09-15')
 if __name__=='__main__':unittest.main()
