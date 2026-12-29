@@ -277,38 +277,39 @@ test('ASAP scores retain all 135 municipalities, zero scores, ties, and point ch
   const ranked=rankMunicipalities(rows,metric('transparencia'));
   assert.equal(data.transparency.coverage,135);
   assert.equal(ranked.length,135);
-  assert.equal(ranked.filter(r=>r.rank===1&&r.value===100).length,65);
-  assert.equal(ranked.filter(r=>r.value===0).length,9);
+  assert.equal(ranked.filter(r=>r.rank===1&&r.value===100).length,74);
+  assert.equal(ranked.filter(r=>r.value===0).length,16);
   assert.equal(metric('cambio-transparencia').unit,'points');
   for(const m of rows){
     const t=m.transparency;
-    assert.deepEqual(t.history.map(h=>h.edition),['2025-11','2026-05']);
+    assert.deepEqual(t.history.map(h=>h.edition),['2026-05-reweighted','2026-09']);
     assert.equal(t.change,t.score-t.previousScore);
     for(const h of t.history)assert.equal(h.score,Object.values(h.components).reduce((a,b)=>a+b,0));
   }
-  assert.equal(rows.filter(m=>m.transparency.change>0).length,20);
-  assert.equal(rows.filter(m=>m.transparency.change<0).length,23);
-  assert.equal(rows.filter(m=>m.transparency.change===0).length,92);
+  assert.equal(rows.filter(m=>m.transparency.change>0).length,27);
+  assert.equal(rows.filter(m=>m.transparency.change<0).length,11);
+  assert.equal(rows.filter(m=>m.transparency.change===0).length,97);
   assert.equal(readState('?vista=rankings&indicador=transparencia',rows).metric,'transparencia');
 });
 
 test('publication snapshot remains separate from later accounts and ambiguous component scores',()=>{
   const lasHeras=rows.find(m=>m.id==='06329'),tigre=rows.find(m=>m.id==='06805');
-  assert.equal(lasHeras.transparency.score,30);
+  assert.equal(lasHeras.transparency.score,15);
   assert.equal(lasHeras.fiscal.fin,'2026-06-30');
-  assert.equal(tigre.transparency.score,5);
-  assert.equal(tigre.transparency.change,-33);
+  assert.equal(tigre.transparency.score,65);
+  assert.equal(tigre.transparency.change,65);
   assert.ok(tigre.management.budget);
   assert.equal(tigre.fiscal.fin,'2026-06-30');
-  assert.equal(data.transparency.editions.at(-1).observedThrough,'2026-05-08');
+  assert.equal(data.transparency.editions.at(-1).observedThrough,'2026-09-30');
   assert.equal(rows.find(m=>m.id==='06385').transparency.score,100); // Corrected General Viamonte score.
   const sef=TRANSPARENCY_COMPONENTS.find(c=>c.id==='situacion_economico_financiera');
-  assert.match(transparencyStatus(sef,15),/parcial o de un trimestre anterior/);
+  assert.match(transparencyStatus(sef,5),/parcial o de un trimestre anterior/);
   assert.match(transparencyStatus(sef,0),/ausente o fuera del período/);
   assert.equal(transparencyStatus(sef,null),'Sin dato');
-  const moron=rows.find(m=>m.id==='06568').transparency;
-  assert.equal(moron.history[0].components.presupuesto,15);
-  assert.match(moron.history[0].note,/no figuran en su escala/);
+  const legacy=JSON.parse(fs.readFileSync(new URL('../municipios/data/transparency_asap_legacy.json',import.meta.url)));
+  const moron=legacy.editions[0].records.find(m=>m.id==='06568');
+  assert.equal(moron.components.presupuesto,15);
+  assert.match(moron.note,/no figuran en su escala/);
   assert.match(transparencyStatus(TRANSPARENCY_COMPONENTS.find(c=>c.id==='presupuesto'),15),/fuera de la escala/);
 });
 test('ranking preserves ties and recomputes within the chosen population cohort',()=>{

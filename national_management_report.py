@@ -4,7 +4,7 @@ from xml.sax.saxutils import escape
 
 def append_management(report, data):
     # Imported here to share the report's formatting without a module cycle.
-    from scripts_export_national_reports import ROOT, WIDTH, finite, num, money, pct, ratio
+    from scripts_export_national_reports import ROOT, WIDTH, finite, num, money, pct, ratio, MONTHS
     r, g = report, data
     execution_date = '/'.join(reversed(g['meta']['execution_cutoff'].split('-')))
     closed = g['execution']['closed']
@@ -55,12 +55,14 @@ def append_management(report, data):
     sequence = '; '.join(f"{x['title']}: {'+' if x['spending_ars_millions']>0 else ''}{num(x['spending_ars_millions'],0)}" for x in acts)
     r.note(f'Cambios del gasto autorizado, en millones corrientes: {sequence}. La suma concilia con el aumento neto de {num(g["updates"]["modifications"]["reconciliation"]["net"],0)} millones, dentro del redondeo. <link href="https://tablero.federicopellegrini.com.ar/nacion/#normas" color="#254b73">Anexos oficiales y detalle por programa</link>.')
 
-    r.section('12 / Deuda nacional', 'Cuándo vence la deuda y en qué moneda', 'Finanzas: stock y pagos a octubre 2026. OPC: perfil al 31/07, informe 10/09. Largo plazo: Finanzas, stock al 31/03.')
     d = g['debt']['monthly'][-1]
+    debt_month=MONTHS[int(d['periodo'][-2:])-1].lower()
+    r.section('12 / Deuda nacional', 'Cuándo vence la deuda y en qué moneda', f"Finanzas: stock y pagos a {debt_month} {d['periodo'][:4]}. OPC: perfil al 31/07, informe 10/09. Largo plazo: Finanzas, stock al 31/03.")
     fx = ratio(d['stock_moneda_extranjera'],d['stock_situacion_normal'])
     cer = ratio(d['stock_ajustable_cer'],d['stock_moneda_local'])
-    r.add(f"La deuda bruta alcanzó <b>USD {num(d['stock_bruto'],0)} millones equivalentes</b> en octubre. Incluye títulos en pesos convertidos a dólares por la fuente. El {num(fx)}% de la deuda en situación de pago normal está en moneda extranjera. Dentro de la deuda en pesos, el {num(cer)}% ajusta por CER, un índice ligado a la inflación.")
-    r.note(f"En octubre se pagaron USD {num(d['capital_pagado'],0)} millones de capital y USD {num(d['intereses_pagados'],0)} millones de intereses. El stock aumentó USD {num(d['variacion_stock'],0)} millones: incluye transacciones, valuación y otros ajustes.")
+    r.add(f"La deuda bruta alcanzó <b>USD {num(d['stock_bruto'],0)} millones equivalentes</b> en {debt_month}. Incluye títulos en pesos convertidos a dólares por la fuente. El {num(fx)}% de la deuda en situación de pago normal está en moneda extranjera. Dentro de la deuda en pesos, el {num(cer)}% ajusta por CER, un índice ligado a la inflación.")
+    stock_reading=(f"El stock {'aumentó' if d['variacion_stock']>0 else 'bajó'} USD {num(abs(d['variacion_stock']),0)} millones" if d['variacion_stock'] else 'El stock no cambió')
+    r.note(f"En {debt_month} se pagaron USD {num(d['capital_pagado'],0)} millones de capital y USD {num(d['intereses_pagados'],0)} millones de intereses. {stock_reading}: incluye transacciones, valuación y otros ajustes.")
     recent = g['updates']['debt']
     r.add('Pagos proyectados al 31 de julio', 'heading')
     r.table(['Mes de 2026','Pesos / miles de millones','Moneda extranjera / USD millones'],

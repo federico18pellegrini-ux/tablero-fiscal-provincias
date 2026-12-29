@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "generated": "2026-11-29",
+  "generated": "2026-12-29",
   "input_sha256": {
-    "municipios/data/dashboard.json": "899bac583064ae92329ea9a8844c42488cd34f5982d05eeedf92953a6b6b5fac",
+    "municipios/data/dashboard.json": "20d013bdf17804a0c5f28cb83d1e747b07b6ec50267ca446526efb6e3a016c57",
     "municipios/data/geografia_original.geojson": "877e30549e9d73487828d158584981635f7746739412669656bb3dfa4645173f",
-    "municipios/data/fuentes.csv": "ce1e82a6494ce3f106da9acb0108c788ab42fb0c2fe4b499c76a2dfaabe57edb",
+    "municipios/data/fuentes.csv": "160bb9ac865b02e152721c31399485507cbd9aa0e53e2d5dd6bd09276201d987",
     "scripts_export_municipal_reports.py": "7f566bf2220086b9ce329409cc261dfb866a9aa7113872344865c13977ef9ca8",
     "scripts_municipal_editorial.py": "37b097cf911fb39f76d8e2ceeeb1f9a4192d14937db232a160cd289166a4e3ae",
     "municipios/assets/manrope-400.ttf": "a13d9b41b0a471ce58f0e46d377fa3cc76615e4632c3b15eb397caadf7a13f0a",
@@ -16,8 +16,8 @@
       "municipality": "Adolfo Alsina",
       "file": "informe-06007.pdf",
       "pages": 7,
-      "bytes": 160057,
-      "sha256": "fcb669e8c422f04d3052159d3c9d111ed8f0368fad447e59ad01172149a5384f",
+      "bytes": 160058,
+      "sha256": "89f28e3660c8eb708e51f27dc27b81d0f33794048cc74a0f4a927c8bf38bbe0d",
       "sections": [
         "lectura",
         "cuentas",
@@ -102,8 +102,8 @@
       "brief": {
         "file": "informe-06007-breve.pdf",
         "pages": 3,
-        "bytes": 70795,
-        "sha256": "d037dea22f6e777b106b034058308c6d8cb83f4efc14fc976f263b8c8ea0414f"
+        "bytes": 70796,
+        "sha256": "b06229c9b47f82b5dc805655050cb3af8e5d54b916b04529663981987d645a3a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -117,7 +117,7 @@
       "file": "informe-06014.pdf",
       "pages": 7,
       "bytes": 160037,
-      "sha256": "b1271f178a164e0dcbf4a8257054209732a12e5cafa1562bf42722d6cc498495",
+      "sha256": "7150235f9d940d610a039dea5ccb854948644e7968a43f4d51c28db25ac4c185",
       "sections": [
         "lectura",
         "cuentas",
@@ -203,7 +203,7 @@
         "file": "informe-06014-breve.pdf",
         "pages": 3,
         "bytes": 70827,
-        "sha256": "e1056268f352c9a44aa84bc4ee353a363c6ebdf9ae1247de7900a872c7c40992"
+        "sha256": "8560919ce537929c96da03cb1dca1e1383a40a5d319508fc0d418069a55036f0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -217,7 +217,7 @@
       "file": "informe-06021.pdf",
       "pages": 7,
       "bytes": 158737,
-      "sha256": "e7e23d2c98869b71109e5d712b252cd7e5f0575ca022fffef0f9678fca2c9a92",
+      "sha256": "04c2db5e043b0483efe39b81c5fe21198802bcd37a399d6cf560cac19112c6da",
       "sections": [
         "lectura",
         "cuentas",
@@ -303,7 +303,7 @@
         "file": "informe-06021-breve.pdf",
         "pages": 3,
         "bytes": 70863,
-        "sha256": "48cf61776392585f4269b70bd7c64eda14a5893231b49dacbd62f29b99637972"
+        "sha256": "b76a7cf1c4fde3c8f19c531a6b3ae86a61d2de44cdeaf416a5bacfea66efbf91"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -316,8 +316,8 @@
       "municipality": "Almirante Brown",
       "file": "informe-06028.pdf",
       "pages": 8,
-      "bytes": 181943,
-      "sha256": "16edc0086abd596ab70c499fc8eae1095b45e6898db35f4cae580405888bdb35",
+      "bytes": 181946,
+      "sha256": "828a4f1703a0c7623078a3cd6e9fe306d13404557a58903cb09b9c7633a76351",
       "sections": [
         "lectura",
         "cuentas",
@@ -413,8 +413,8 @@
       "brief": {
         "file": "informe-06028-breve.pdf",
         "pages": 3,
-        "bytes": 70653,
-        "sha256": "b9c6f2cf1a9a622dac471dcf836b7e9df6db637d32d1e54f82a85ca00ec45040"
+        "bytes": 70656,
+        "sha256": "4011abb6d604c6dc3e54c124a2608378f2ff4c73563d4c51be7058ae99000dca"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -428,7 +428,7 @@
       "file": "informe-06077.pdf",
       "pages": 7,
       "bytes": 160288,
-      "sha256": "9599e4df7462fa88bfd9c03b07c88bfff90cf1ff7cc58d6de8191e674bcbb681",
+      "sha256": "9a9cafbc108462e1f4439eeada5f2bbadea1bdba25dc9ff9d46c5389bf88f207",
       "sections": [
         "lectura",
         "cuentas",
@@ -514,7 +514,7 @@
         "file": "informe-06077-breve.pdf",
         "pages": 3,
         "bytes": 71050,
-        "sha256": "db39428cb11eff66d6d6e0d3163abbf36d3552866c1c342116e50156879a1942"
+        "sha256": "d3c37eaa83e2d4386efb84d566b3b76fd12d77fed5560f722ecb91c07e8f298e"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -528,7 +528,7 @@
       "file": "informe-06035.pdf",
       "pages": 6,
       "bytes": 139372,
-      "sha256": "90d75e03efa83d090c108ae41c19ece12b9f6c0b75e3c50d93b77ca1109a01a4",
+      "sha256": "e00bd5997a26cc5937173f234e384bdd195957e838964dcf53eeeec6ddc7897a",
       "sections": [
         "lectura",
         "cuentas",
@@ -603,7 +603,7 @@
         "file": "informe-06035-breve.pdf",
         "pages": 3,
         "bytes": 70957,
-        "sha256": "ab160dde7fecd594166589bb5307675e9efd223298110aa3a8db846bdadb02a3"
+        "sha256": "4d815f5d5f55dcebd5341dd1ba5f9903226f4519528d6885b4fa958fd007f3d9"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -617,7 +617,7 @@
       "file": "informe-06042.pdf",
       "pages": 6,
       "bytes": 138932,
-      "sha256": "82ff44e6b3e0412a210735e8bd1c1718caf671d904ba429c11d7650adb8862d2",
+      "sha256": "6bf86b9cb1953aee2593f37566bddf9e1377646e54c621e7cfacd8b1ef1ac7db",
       "sections": [
         "lectura",
         "cuentas",
@@ -692,7 +692,7 @@
         "file": "informe-06042-breve.pdf",
         "pages": 3,
         "bytes": 71838,
-        "sha256": "b3c617b0e58f90c1bff15f38b4debf2ae81ea5cd1a269f31fb315ee320181f4a"
+        "sha256": "b7ba85fd8137e960dbb16fb01e4a6638f594965719d1937fec37e312e8129de9"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -706,7 +706,7 @@
       "file": "informe-06049.pdf",
       "pages": 6,
       "bytes": 139479,
-      "sha256": "8f982fd28e12adb5955d83a5a27f08c458493a4041fbfe376cc43689237ec301",
+      "sha256": "ced03c5c334ffd5b35b2fb0c62ef2ce99c69c19411f5e71f53216fada2201632",
       "sections": [
         "lectura",
         "cuentas",
@@ -781,7 +781,7 @@
         "file": "informe-06049-breve.pdf",
         "pages": 3,
         "bytes": 71095,
-        "sha256": "438f7caab25e07daede206dd08b10ec5a95ead4e8e08ecee6711669b29c84770"
+        "sha256": "27566c89ae6cfe9379d2f4fc75a8cb5bbeeb92911ab659753b21da947eba2fa5"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -795,7 +795,7 @@
       "file": "informe-06056.pdf",
       "pages": 7,
       "bytes": 161866,
-      "sha256": "6e67d04f5f6090c4436b324a325540c6d4164b60d88699927618941b649a042d",
+      "sha256": "3fe77d326ccb55991aaf066190611c6d04e3b3d1fa826cbfe3f317cad0f79d6b",
       "sections": [
         "lectura",
         "cuentas",
@@ -881,7 +881,7 @@
         "file": "informe-06056-breve.pdf",
         "pages": 3,
         "bytes": 71438,
-        "sha256": "a1e795287bbfd466973c6f5bb3c1bf02f4c418eb1ed7ab35e0ad4c7e9b36aab2"
+        "sha256": "fa6f19d572e8cea8dbc09eeda78acc145c6d4389ead7f1e61b125307a82de4c8"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -895,7 +895,7 @@
       "file": "informe-06063.pdf",
       "pages": 6,
       "bytes": 139285,
-      "sha256": "204f392f550de3aec62493679354b42f35a0b29f89a820bb8dd04da02f401e62",
+      "sha256": "9e87effa246465471dac68539b83f0dca5e4faabd27213417049fc9acdd21c92",
       "sections": [
         "lectura",
         "cuentas",
@@ -970,7 +970,7 @@
         "file": "informe-06063-breve.pdf",
         "pages": 3,
         "bytes": 70871,
-        "sha256": "e61ac5ea6298bb1e21b17b00fd94abbddb2ac4def63ddd131611c561951ee027"
+        "sha256": "99726278d201c6eff9c564fb1fffcab372ca6029df11a52cfa47ef0bca9db641"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -983,8 +983,8 @@
       "municipality": "Baradero",
       "file": "informe-06070.pdf",
       "pages": 7,
-      "bytes": 160173,
-      "sha256": "1516c84721863938365aa0d472cd2c41f9e32623965a3a20734a465826dcc7d5",
+      "bytes": 160174,
+      "sha256": "b9ea97a8162d423e9c479204b6832d02185078cd7729c7a301376ee8bbf03e4e",
       "sections": [
         "lectura",
         "cuentas",
@@ -1069,8 +1069,8 @@
       "brief": {
         "file": "informe-06070-breve.pdf",
         "pages": 3,
-        "bytes": 70944,
-        "sha256": "fa241fafccabd446229a0ebd5fe5fb1e776be0b45f8adba42fc309855adbfe5d"
+        "bytes": 70945,
+        "sha256": "458de7e92e779fcf6a1bc91005f675079818a57505c79d0ed3f4d2ee3ba740a1"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1084,7 +1084,7 @@
       "file": "informe-06084.pdf",
       "pages": 6,
       "bytes": 139399,
-      "sha256": "96a7b592527321640cc36a0d44556df753f0f7b7b9e7286b89a61e6da4b59b50",
+      "sha256": "0d09895e3b78636027c17d9c5d9ee504a0508523c81300fbe4fde179eadb4435",
       "sections": [
         "lectura",
         "cuentas",
@@ -1159,7 +1159,7 @@
         "file": "informe-06084-breve.pdf",
         "pages": 3,
         "bytes": 70906,
-        "sha256": "efca75d600d0f26aa536d7bdcf5c9c9c4fdc6120c117ded0223a217d7900d7eb"
+        "sha256": "eed9b716d68185051beed6c30df8187bf463f44ef61aad0029a7bddaa4eecfa1"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1172,8 +1172,8 @@
       "municipality": "Berazategui",
       "file": "informe-06091.pdf",
       "pages": 6,
-      "bytes": 139451,
-      "sha256": "2c8c3925710bccfe7c20538f8284a8c8454883943b217d0bc164db324f7288ec",
+      "bytes": 139450,
+      "sha256": "20710769bab2d97250c2daf4ce08c2bb31346cc84d8884781939022dcafc8299",
       "sections": [
         "lectura",
         "cuentas",
@@ -1247,8 +1247,8 @@
       "brief": {
         "file": "informe-06091-breve.pdf",
         "pages": 3,
-        "bytes": 71045,
-        "sha256": "9952b54a32e3e5d481d0b7cbd5b26a2d135a57583693f8a13fbc17861519bc7b"
+        "bytes": 71044,
+        "sha256": "da64773a77e316777b9a030154a3ea666af8f807fe3e59ec30e12983b3eff116"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1262,7 +1262,7 @@
       "file": "informe-06098.pdf",
       "pages": 7,
       "bytes": 160032,
-      "sha256": "4db36b2fba5c06649efb6213486d360920c8aa56206ce241b342c86e90fb976a",
+      "sha256": "bf20268d1df4736446b5e94179e9dd85c14b1dc8b6b8a6933298c07a5911dbf5",
       "sections": [
         "lectura",
         "cuentas",
@@ -1348,7 +1348,7 @@
         "file": "informe-06098-breve.pdf",
         "pages": 3,
         "bytes": 70865,
-        "sha256": "bfaa3f18caa285d9ba8c32a71f59b35a7acc71cbe5d3342aa562635f99593540"
+        "sha256": "d7b4f04b90b1d1c61acf9dfaabbddb8eb9f986fe5b2bc85e3fdd320aae429e12"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1362,7 +1362,7 @@
       "file": "informe-06105.pdf",
       "pages": 7,
       "bytes": 160200,
-      "sha256": "6f774f1a9e2abf3f75b825f94064a07b69da8393d4341f391e99f7effb399a20",
+      "sha256": "12f0c4b5b90631b50773282124ad29e0a3b7af4c1682ffa3346b7d4b06a92245",
       "sections": [
         "lectura",
         "cuentas",
@@ -1448,7 +1448,7 @@
         "file": "informe-06105-breve.pdf",
         "pages": 3,
         "bytes": 70907,
-        "sha256": "c907f11cb65e9003d77158cd8857567f70382f0a3f5c5528af72eb4528443677"
+        "sha256": "b6c50865942f12f25040535fd804d950661efc7c91959a10d4f3c54c6631f7a3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1462,7 +1462,7 @@
       "file": "informe-06112.pdf",
       "pages": 7,
       "bytes": 161279,
-      "sha256": "4a26f336036d3b431f264344c5600cd43589ce5352babdae0f8a076e95f2df7e",
+      "sha256": "eaab797d06dde50650ae56dfd7e7eddaa7d8d68855479775b6ca90959a42c299",
       "sections": [
         "lectura",
         "cuentas",
@@ -1548,7 +1548,7 @@
         "file": "informe-06112-breve.pdf",
         "pages": 3,
         "bytes": 71302,
-        "sha256": "bd4da0f28898ec38c5a57800ef042a452e0e330cb774c42a8c34f6df07089447"
+        "sha256": "0034bf2d7c41c11fd47734ed8b257c4b95a1fbb27427db636c92a46115eec568"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1562,7 +1562,7 @@
       "file": "informe-06119.pdf",
       "pages": 7,
       "bytes": 160027,
-      "sha256": "a5608da73599e1ee48b90ef9fc5e6e0bef4c4d53a9e6ec0bc26526748e6936df",
+      "sha256": "a4fb9b7108dfab0a1e491528440a9905d017276ec007da6da7c0727dcd7f2455",
       "sections": [
         "lectura",
         "cuentas",
@@ -1648,7 +1648,7 @@
         "file": "informe-06119-breve.pdf",
         "pages": 3,
         "bytes": 70862,
-        "sha256": "eae9bfce5bbfdbbd3ff6f54ba9756f64c902e7c85deb86dcecc4c2f59b087ebc"
+        "sha256": "d45b91123a05dd6d7a4796e12c0a00560d2d5a3c56edc9ea1c8d10dc3011000f"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1662,7 +1662,7 @@
       "file": "informe-06126.pdf",
       "pages": 6,
       "bytes": 139288,
-      "sha256": "7953e03e6d46b31e499d723c2f0cca42f2dae105b8f098606c9e2aa7a6f7de42",
+      "sha256": "903769ab1641d6b5d131922da33332f351b28362b442640297ba0e0fe303ebfd",
       "sections": [
         "lectura",
         "cuentas",
@@ -1737,7 +1737,7 @@
         "file": "informe-06126-breve.pdf",
         "pages": 3,
         "bytes": 70894,
-        "sha256": "6ddf33d0859400982812938deda1f61022e70d5053a7ded98734c15fbdde6ebe"
+        "sha256": "9751d0896998993aa0353c529e045cffa2934adb42334bc11afdb0bc149d2adb"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1751,7 +1751,7 @@
       "file": "informe-06134.pdf",
       "pages": 6,
       "bytes": 137845,
-      "sha256": "1516aadb7393637966eccc19015c635e17236307dee8d71d8ac49cb9155b819a",
+      "sha256": "5bde6d03ecec59b4053fbdf2ffd38d7b9313d79b0159d141a4842dd866969096",
       "sections": [
         "lectura",
         "cuentas",
@@ -1826,7 +1826,7 @@
         "file": "informe-06134-breve.pdf",
         "pages": 3,
         "bytes": 69193,
-        "sha256": "0509289c0e104420666532a317399bcbb9c24b670be96d30e661cb3b6eb79056"
+        "sha256": "f26df76e4d89ea1a0e53d5076c4c7cc11ad8d95a974bd0f1205a029ed8a2478a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1840,7 +1840,7 @@
       "file": "informe-06140.pdf",
       "pages": 7,
       "bytes": 160226,
-      "sha256": "b7707161058de15f937673c9b938647457fc861fd6937bed84e04e5898d2f9b9",
+      "sha256": "bb5d53ba5743a694be52ccf39f31ef35a55c40f5f7ee1001d92845970a4172d0",
       "sections": [
         "lectura",
         "cuentas",
@@ -1926,7 +1926,7 @@
         "file": "informe-06140-breve.pdf",
         "pages": 3,
         "bytes": 70864,
-        "sha256": "4224e2fe0f5471d69cc7b9f9cf58ebc2afd5305091f36624c815f66acdb305a9"
+        "sha256": "d05c8666fcff1050c55006e4a3771ffba50109dc3b5bcfac53aa89acb729d2f7"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -1939,8 +1939,8 @@
       "municipality": "Carlos Casares",
       "file": "informe-06147.pdf",
       "pages": 7,
-      "bytes": 160162,
-      "sha256": "5ca8183725162175d91cc68d3495d740b1d3fc01c06251ff5b2bdcf6c307c3eb",
+      "bytes": 160164,
+      "sha256": "b3a03c836a293af2410e9e9ff57593a01389fdec46fd6865f331391c1e114ba1",
       "sections": [
         "lectura",
         "cuentas",
@@ -2025,8 +2025,8 @@
       "brief": {
         "file": "informe-06147-breve.pdf",
         "pages": 3,
-        "bytes": 70948,
-        "sha256": "fa05a489b50cf5f7f3310fe07ef65e7a5f357d84cfd7f0e186173c15730f5aef"
+        "bytes": 70950,
+        "sha256": "bbd94a62e9b2f7578e5817747e4f9a402e94fba3c7322153522d4c81c0dad028"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2040,7 +2040,7 @@
       "file": "informe-06154.pdf",
       "pages": 7,
       "bytes": 160168,
-      "sha256": "922a42aa00a6eb78ed9313b9b68e05672d42626c75d961f9a355978ee16d12c4",
+      "sha256": "3119a3a22c6b4054c31ca99b97dafd5254b697167bf49a1a73010bd8b8a2a0bc",
       "sections": [
         "lectura",
         "cuentas",
@@ -2126,7 +2126,7 @@
         "file": "informe-06154-breve.pdf",
         "pages": 3,
         "bytes": 71074,
-        "sha256": "be5fc4bd5716477f85eabed2329f0488ea9336dafb1fcdc2d432e92348efd449"
+        "sha256": "820770cfd3c5675de82454c9aedc5db3cf9a390932b4181a6702a66fe15063e9"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2139,8 +2139,8 @@
       "municipality": "Carmen de Areco",
       "file": "informe-06161.pdf",
       "pages": 7,
-      "bytes": 160739,
-      "sha256": "f685ecea60e3b82e3a8bd45308702ffd3e0b208762c6f6185fc15ad9fb8cd3b5",
+      "bytes": 160741,
+      "sha256": "690c0b830fc9509c2b87ccb7a71348f75ee762f142b17584fb139fb122d6e7d2",
       "sections": [
         "lectura",
         "cuentas",
@@ -2225,8 +2225,8 @@
       "brief": {
         "file": "informe-06161-breve.pdf",
         "pages": 3,
-        "bytes": 71523,
-        "sha256": "0d617389e0f4300f028445f8ba6e530878243016d3e4d51639998031a89dc49e"
+        "bytes": 71525,
+        "sha256": "f8c1818e5fc24ce4c50412d1acfe4b3e93a000a451168470bfeb1546e6d2362c"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2239,8 +2239,8 @@
       "municipality": "Castelli",
       "file": "informe-06168.pdf",
       "pages": 6,
-      "bytes": 138322,
-      "sha256": "024da23659defa135adb237b17b35bece98f8fd67a01d6d0bd95ea001ec26eb7",
+      "bytes": 138321,
+      "sha256": "85056bc441f10fa8cf839a3b01618944a89a588215177dbb43101b59ca8e87a0",
       "sections": [
         "lectura",
         "cuentas",
@@ -2314,8 +2314,8 @@
       "brief": {
         "file": "informe-06168-breve.pdf",
         "pages": 3,
-        "bytes": 71052,
-        "sha256": "880748fcea12216612ef1bbe5ebeb474aa50c2aa095e1853cd85bee1c0175127"
+        "bytes": 71051,
+        "sha256": "267e7820b4dea78a465f3c63c29f92c7a60ed92e6e77a006de372b100312689a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2329,7 +2329,7 @@
       "file": "informe-06210.pdf",
       "pages": 6,
       "bytes": 139409,
-      "sha256": "0a93c72941c3e7acfd2e3980b4441466a9e47874ec80192dd91220ff42b42aaf",
+      "sha256": "2d4c91d96d13c944f8444fde437b914830991622468ee97b617269b8727e566b",
       "sections": [
         "lectura",
         "cuentas",
@@ -2404,7 +2404,7 @@
         "file": "informe-06210-breve.pdf",
         "pages": 3,
         "bytes": 71010,
-        "sha256": "a2c52e9f762a8826937c3491f71e2e9a5a21b1c88d6cb1fb7576b8a86a50638a"
+        "sha256": "18fdcf76a27e3662ce735a98326238959d732b643e32a3639bee4aa803a2d439"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2418,7 +2418,7 @@
       "file": "informe-06218.pdf",
       "pages": 7,
       "bytes": 160396,
-      "sha256": "02d7906371c23b649317dba982c3e88243de9dc78e791c86b7caf11da5a0ae44",
+      "sha256": "e10111f9ddd164bc0a7a053fe6764b23d39a73be7609e45d9b409cec4b49f855",
       "sections": [
         "lectura",
         "cuentas",
@@ -2504,7 +2504,7 @@
         "file": "informe-06218-breve.pdf",
         "pages": 3,
         "bytes": 71039,
-        "sha256": "a61908ed02f9b5b6556cb1c662e8e443703baa53f1d4f075820b3b21c571dfba"
+        "sha256": "5ed94819940d8393529fddf103fb4df4b55f39e523fdea1506067aecbc84f130"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2517,8 +2517,8 @@
       "municipality": "Chivilcoy",
       "file": "informe-06224.pdf",
       "pages": 7,
-      "bytes": 160775,
-      "sha256": "372d70bdf17bf7378b954d4f676eea1fb6283717825b1300151dda2c44093dc3",
+      "bytes": 160774,
+      "sha256": "e4fa83dbabb745090b3d63cbe1bbeddbb3cedc48f757416efc475e902432c63f",
       "sections": [
         "lectura",
         "cuentas",
@@ -2603,8 +2603,8 @@
       "brief": {
         "file": "informe-06224-breve.pdf",
         "pages": 3,
-        "bytes": 71003,
-        "sha256": "c11ea75fc796c8c1ed8488f6f8fe5dd18491b1b063df6c37a01b76e7b2e3b23c"
+        "bytes": 71002,
+        "sha256": "a3196c391cae92e77bb7a756c624f3e098c6a9e18f0fb62a4a3c8f85182dd635"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2617,8 +2617,8 @@
       "municipality": "Colón",
       "file": "informe-06175.pdf",
       "pages": 7,
-      "bytes": 161247,
-      "sha256": "cd070c47e86caf407330e2a4cbc207999f85625ef2c21e10ae4ee6b3c4a5bb86",
+      "bytes": 161246,
+      "sha256": "222340e1f85fb5c4e293490b010598c2939de8bb9878cb0ec30999e159c02ae8",
       "sections": [
         "lectura",
         "cuentas",
@@ -2703,8 +2703,8 @@
       "brief": {
         "file": "informe-06175-breve.pdf",
         "pages": 3,
-        "bytes": 71077,
-        "sha256": "6198a7bef04b18165c8924a26b920cebca854fd8b1dab132e1d89da737536636"
+        "bytes": 71076,
+        "sha256": "005909c06c3c7a3e20e96a93307406c280fbd29928b5c7ee1577a10692255087"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2718,7 +2718,7 @@
       "file": "informe-06182.pdf",
       "pages": 7,
       "bytes": 160276,
-      "sha256": "735cf6a17185c77f3bfc6d160c90f807ab69c9cb9a37609ff66ba799a082f4e2",
+      "sha256": "a936af3ee461b65837f97d7463bcf3e7c0842424306ae4d470afd3d4524e1158",
       "sections": [
         "lectura",
         "cuentas",
@@ -2804,7 +2804,7 @@
         "file": "informe-06182-breve.pdf",
         "pages": 3,
         "bytes": 71003,
-        "sha256": "78e9e40e83467b044d431313d16715dc828add3dc39a1656e4bd12545c1ae9aa"
+        "sha256": "a80fdff9d64ae9ff965405c583771feb03d3999fb447610d49605c7959c24885"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2818,7 +2818,7 @@
       "file": "informe-06189.pdf",
       "pages": 7,
       "bytes": 160874,
-      "sha256": "4d2360827cf9bc1134e09f8ca2bdbcfe9d575bd12c95506b36a2a13149296fd2",
+      "sha256": "46cb93824624b54240af602642703c506e9eaa8508a7332690dbbcf0bc7f06bc",
       "sections": [
         "lectura",
         "cuentas",
@@ -2904,7 +2904,7 @@
         "file": "informe-06189-breve.pdf",
         "pages": 3,
         "bytes": 71062,
-        "sha256": "6f5d80489256d2f25c42cbef4ecbbbe083713f191976688163fe2d4084b2992e"
+        "sha256": "9a641b09765ad07ff56b39f4204250bee32547930397e426d058d8730c0022f4"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -2918,7 +2918,7 @@
       "file": "informe-06196.pdf",
       "pages": 7,
       "bytes": 160945,
-      "sha256": "e738c3c21e2046b28602479edf979428895c00a66edf60a0a2d7d42c920f7730",
+      "sha256": "3377ceabb8a2ff01ac595a6b7213b697ea0a034c72644535a533eb064e3e9003",
       "sections": [
         "lectura",
         "cuentas",
@@ -3004,7 +3004,7 @@
         "file": "informe-06196-breve.pdf",
         "pages": 3,
         "bytes": 71106,
-        "sha256": "d4fee5275784b2d3b62ee6410ed94657a38abb9d47bd0f9b589463620a917f32"
+        "sha256": "54f3ec041ca971fe3ee0e1702eefb4abee3e6dd8bf2e871d3a2f409722f7d7f2"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3018,7 +3018,7 @@
       "file": "informe-06203.pdf",
       "pages": 7,
       "bytes": 160358,
-      "sha256": "83ff34d4c93ab27d2549d5b7e27ff15865b1f3888d6a5fffed5a1baad817f923",
+      "sha256": "b3b1c2c5b310c59d143aee0364b3669ec706f70875fd79170b7bb4e3af9c0a02",
       "sections": [
         "lectura",
         "cuentas",
@@ -3104,7 +3104,7 @@
         "file": "informe-06203-breve.pdf",
         "pages": 3,
         "bytes": 70917,
-        "sha256": "eed94318a5e0f2c28508576ffadbd7731b3fbf361b9ee15182181354027cf73e"
+        "sha256": "c1213859e2d57185c34fb52ce7d0cb39938c91c4149c984153b479f0c5bcb639"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3118,7 +3118,7 @@
       "file": "informe-06231.pdf",
       "pages": 7,
       "bytes": 160694,
-      "sha256": "d9618d9474953731eae8cf9477bd291447f2f952191c7977794f1f366be0b904",
+      "sha256": "683e4509e2c9eee43e05c511b13ca0dc79710645c356cb09f682e5fb5f9eecf8",
       "sections": [
         "lectura",
         "cuentas",
@@ -3204,7 +3204,7 @@
         "file": "informe-06231-breve.pdf",
         "pages": 3,
         "bytes": 70951,
-        "sha256": "edc318e7044f7b75bda60cce5cdebdf5ab35019c63e7f792cdf4a393ebc14da4"
+        "sha256": "9a178ed3e2cd92f79e8706acd8f610d9b108bf634534c9c7902a49478a4abd4c"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3217,8 +3217,8 @@
       "municipality": "Dolores",
       "file": "informe-06238.pdf",
       "pages": 6,
-      "bytes": 139413,
-      "sha256": "5003980a9c5020223501f96a9f736940d91ac3fce4918d2189b5e11be4d361db",
+      "bytes": 139410,
+      "sha256": "0682d45b5334d1cfe2a7139675767e14d0a8fd7b57685971868eab3faf2ccfad",
       "sections": [
         "lectura",
         "cuentas",
@@ -3292,8 +3292,8 @@
       "brief": {
         "file": "informe-06238-breve.pdf",
         "pages": 3,
-        "bytes": 71003,
-        "sha256": "63b5654ba4a2358071d731b3d808252cff89fe0ba19070cf23c6af6d671d3f53"
+        "bytes": 71000,
+        "sha256": "1356450564e30e87aca84e01cde456be11c6d6b43708755f963b73cd182bf085"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3306,8 +3306,8 @@
       "municipality": "Ensenada",
       "file": "informe-06245.pdf",
       "pages": 6,
-      "bytes": 139428,
-      "sha256": "6f2011acc45641695b4ef83055bf51ddbada9b714e0b222145afffe1640d2988",
+      "bytes": 139427,
+      "sha256": "78d1edffb95a4610122744ba4c1aa92df52a0d9e5dba68e9391163e5a7de0fc9",
       "sections": [
         "lectura",
         "cuentas",
@@ -3381,8 +3381,8 @@
       "brief": {
         "file": "informe-06245-breve.pdf",
         "pages": 3,
-        "bytes": 71035,
-        "sha256": "7c1948a6ff5a06ecb152d2884ea31e29ec1cfe9afbd5e7f9cc4f4a895e1c8072"
+        "bytes": 71034,
+        "sha256": "c7feb17ab86aef0948dff51877837d29786faa31fb460bb7149b02368d5f4ec6"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3395,8 +3395,8 @@
       "municipality": "Escobar",
       "file": "informe-06252.pdf",
       "pages": 8,
-      "bytes": 182596,
-      "sha256": "763010d666c11eade216ced0c03dc19996fcf57f09721bf95f1b54ad8e31f1a1",
+      "bytes": 182595,
+      "sha256": "8124f650fd9308e0ce3df5937f61e2334770fb087c4983fa2acb883a551e2849",
       "sections": [
         "lectura",
         "cuentas",
@@ -3492,8 +3492,8 @@
       "brief": {
         "file": "informe-06252-breve.pdf",
         "pages": 3,
-        "bytes": 72554,
-        "sha256": "34d8f76e0a0e63518b1b27d068b05c6d55fb5566bc84666f7c7c8ad626b9799f"
+        "bytes": 72553,
+        "sha256": "7b0cf96c59139b79ccf32f3a4a72f65baa2089acb2f5ab2a69d361efcfab3344"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3507,7 +3507,7 @@
       "file": "informe-06260.pdf",
       "pages": 6,
       "bytes": 137755,
-      "sha256": "a0eacdda531527cd94f32585734b6a948421c9d68b58cdeb113069b0144bbc85",
+      "sha256": "ef4f6dca66211ead71154038d7ced744cc8f0b2b070d505bb6f445a612bd6aad",
       "sections": [
         "lectura",
         "cuentas",
@@ -3582,7 +3582,7 @@
         "file": "informe-06260-breve.pdf",
         "pages": 3,
         "bytes": 69228,
-        "sha256": "309244c0802bbb33a6039b67db5be3c32f460d9d85d8d930f0dfae72d89052b3"
+        "sha256": "0de3743c8d5e91212a1a543f89706ea5aa6ddcfe0333237c110b50fb2f73aa5d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3595,8 +3595,8 @@
       "municipality": "Exaltación de la Cruz",
       "file": "informe-06266.pdf",
       "pages": 6,
-      "bytes": 139558,
-      "sha256": "5ab6b0cdaeb9d4f60d45178467e6cc4b5655abb3ace16c2ebdbae22e25200c6e",
+      "bytes": 139559,
+      "sha256": "0601689115e4d9207667ee4188936997416b0d83bdf728f9af4999e47f4cf72a",
       "sections": [
         "lectura",
         "cuentas",
@@ -3670,8 +3670,8 @@
       "brief": {
         "file": "informe-06266-breve.pdf",
         "pages": 3,
-        "bytes": 71136,
-        "sha256": "5a13acca1170a53a0cbede85914281bfac7dd0badfaff7fd7ded4ed6b75f3ba2"
+        "bytes": 71137,
+        "sha256": "73a354de1f01925c4831cdf25058d09b48ceab6200af119167c186f66578ae8e"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3684,8 +3684,8 @@
       "municipality": "Ezeiza",
       "file": "informe-06270.pdf",
       "pages": 6,
-      "bytes": 139255,
-      "sha256": "7864f01c963ba510d8c4d878b6b9c96f8b517258744c4a2c005f3dbff53db231",
+      "bytes": 139254,
+      "sha256": "b651f95f5891e6145598a0b27793c055925ff181c2ebece91540c1a5d7bb95f4",
       "sections": [
         "lectura",
         "cuentas",
@@ -3759,8 +3759,8 @@
       "brief": {
         "file": "informe-06270-breve.pdf",
         "pages": 3,
-        "bytes": 70868,
-        "sha256": "5c625c50691d01f8922d826d0e9e7043affb19bc21e8c7f8ad357c3ad5299910"
+        "bytes": 70867,
+        "sha256": "8a29cfc72d1ebc1d1d49a1b4ed7a6150c45673eea97610e6983ce57cfe1460c8"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3774,7 +3774,7 @@
       "file": "informe-06274.pdf",
       "pages": 6,
       "bytes": 139451,
-      "sha256": "5ec1c6999ad4c716649ea908a72bd9d807f3df05c5e5548ea367a906e45a2318",
+      "sha256": "90724819f89648391c0f2bc30afdbb2b385d9dcba4a9796babae1db35ce11bcc",
       "sections": [
         "lectura",
         "cuentas",
@@ -3849,7 +3849,7 @@
         "file": "informe-06274-breve.pdf",
         "pages": 3,
         "bytes": 71023,
-        "sha256": "1c00179c938c7ac75d37e4c8f44a60f5d3e1694f58d01ba2fd6b75aa0e2ca444"
+        "sha256": "d186471aef362e6b42bdd02a0dddfb0f05fd60c8ec33dea6e6443c14f7d80901"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3863,7 +3863,7 @@
       "file": "informe-06277.pdf",
       "pages": 6,
       "bytes": 139418,
-      "sha256": "c6ccac1a90152fd2361a295ce8d3181aee6429e74a8faeaf7ead6a6e9308b622",
+      "sha256": "c0cc2c776b455940dcc83e2cd15f9d1d325fcdb9b147b4109c6d53fb3307e411",
       "sections": [
         "lectura",
         "cuentas",
@@ -3938,7 +3938,7 @@
         "file": "informe-06277-breve.pdf",
         "pages": 3,
         "bytes": 71001,
-        "sha256": "af5a9df50237de2aff0a90a594be6572d344e4616f80f1d7754c641a5aea63ef"
+        "sha256": "f347f1481114fa28ebf19bd97d7191de6e65581c527295c96955072d789ad3b7"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -3952,7 +3952,7 @@
       "file": "informe-06280.pdf",
       "pages": 7,
       "bytes": 160671,
-      "sha256": "77c7730ec2d3e0d8b055ffb3b793169a1bd97c273ee75ab5b67f2b42787514c9",
+      "sha256": "f06d98c179cd7c64ee9c6bf828363dad90beb8303d203c494a41461d1b6d918d",
       "sections": [
         "lectura",
         "cuentas",
@@ -4038,7 +4038,7 @@
         "file": "informe-06280-breve.pdf",
         "pages": 3,
         "bytes": 70917,
-        "sha256": "659d8e04be1b26065e1cc60d842f1380043ade7de58badefea5ab2f99594a901"
+        "sha256": "388c52ea297aa9bb15b0e85a9c1a67ec46dac8208dbc92f58869a8a2e347a7c6"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4052,7 +4052,7 @@
       "file": "informe-06287.pdf",
       "pages": 6,
       "bytes": 137654,
-      "sha256": "745702493c20108566cea55b4e5ce1d2d35638c0376e13bccb218fc4eb8f6076",
+      "sha256": "c4a2e60120f0fc09475b27ec70a168dbd7fa99b6d774c2386bd9bc32489ad1ca",
       "sections": [
         "lectura",
         "cuentas",
@@ -4127,7 +4127,7 @@
         "file": "informe-06287-breve.pdf",
         "pages": 3,
         "bytes": 70921,
-        "sha256": "c94c3c18386869961bbf3a967301961628d34ed62fc4714ca6f0adf3301be58a"
+        "sha256": "dd1fdc8cc8b4ec8831fa5bb5544063d19c20d17fc0cee99db83023467c60ecb5"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4141,7 +4141,7 @@
       "file": "informe-06294.pdf",
       "pages": 6,
       "bytes": 138867,
-      "sha256": "d58136142f1fdc70bd6f98ffd61402844429a704061a9e6e24f1a7b272ffbbf6",
+      "sha256": "b8e0922fd74b58ddd8fcff7f4014f436dfe109c2b9121f11b6b1bcad7ab219a4",
       "sections": [
         "lectura",
         "cuentas",
@@ -4216,7 +4216,7 @@
         "file": "informe-06294-breve.pdf",
         "pages": 3,
         "bytes": 70485,
-        "sha256": "7019157c662e046dc0cb2e6a94f3e4b92807ed92934d6d8140166f407b6a2a83"
+        "sha256": "265c26459ad43b5b86b9b347ec7b5d0ff569ac80a0f6445044afb9ee6b5d31f8"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4230,7 +4230,7 @@
       "file": "informe-06301.pdf",
       "pages": 7,
       "bytes": 160835,
-      "sha256": "be82c8e55b70923c082f43a52c38dff29a44a71cf332e53c42f2d194adbdbbb8",
+      "sha256": "58fa02c8d50258d1661efa031707f2e48728d77d7b2ff579509a09b212b3547f",
       "sections": [
         "lectura",
         "cuentas",
@@ -4316,7 +4316,7 @@
         "file": "informe-06301-breve.pdf",
         "pages": 3,
         "bytes": 70996,
-        "sha256": "1af7fb7691316565a4a9f88712efde01f8631c45e5289c85a0be3d56559ddf66"
+        "sha256": "b8b8043744b1bf56264e322ccdb887dff4540d12b22fbb22658f29edd596123a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4330,7 +4330,7 @@
       "file": "informe-06308.pdf",
       "pages": 6,
       "bytes": 138865,
-      "sha256": "b529f42797bf6f1525c5770683f2522b83b6b29b0f36e131a95450d2501d7948",
+      "sha256": "5d03fd7a510caf3ad21fbe37a0d894ed0175b49ca2191fc524860996dfcb6eed",
       "sections": [
         "lectura",
         "cuentas",
@@ -4405,7 +4405,7 @@
         "file": "informe-06308-breve.pdf",
         "pages": 3,
         "bytes": 71526,
-        "sha256": "936ba584e8c925aa34c74eaae968f0a9e3c2452f6c2e213cbb0d59237864ed24"
+        "sha256": "ea17db2d13dc3e079ca4f53996ea1c853d34fa54a5a0f204050aca612c2f7879"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4419,7 +4419,7 @@
       "file": "informe-06315.pdf",
       "pages": 6,
       "bytes": 137772,
-      "sha256": "6d126b8ba650bfb1441390007d553b564438655f83ef071b0adb4e413eeaee38",
+      "sha256": "b83c4771f3fedd6e447a901c3a90457b7c2b01647a2895f4e94de6eb868b078b",
       "sections": [
         "lectura",
         "cuentas",
@@ -4494,7 +4494,7 @@
         "file": "informe-06315-breve.pdf",
         "pages": 3,
         "bytes": 71010,
-        "sha256": "a1a0a7b13c1c095b48abbe3fe602c6f3d73b059e8b9d7a60e3b71c613f5066df"
+        "sha256": "bd1c6c824455f6a31589b44055e71b07b83abce8964c5129f623d0fe6f9d7bed"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4508,7 +4508,7 @@
       "file": "informe-06322.pdf",
       "pages": 7,
       "bytes": 160142,
-      "sha256": "812febe8be3ac87de862c81c130a6dea758228d232349a6a6e6b171052015584",
+      "sha256": "b844475dae6df5bffa48024a9867334a39b76ac1cd389f0764a1523fb4fe4343",
       "sections": [
         "lectura",
         "cuentas",
@@ -4594,7 +4594,7 @@
         "file": "informe-06322-breve.pdf",
         "pages": 3,
         "bytes": 70933,
-        "sha256": "f8208b3d74604943023bd8cb3766f04936b1ebdf6355855b2a12ccbf1bbc5536"
+        "sha256": "34cf15ee172318a24dbe19f77de025b858a88ca03935d5433f804f5173d6a003"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4608,7 +4608,7 @@
       "file": "informe-06329.pdf",
       "pages": 9,
       "bytes": 202826,
-      "sha256": "222568120d1ec28d11ae32d590888d1a96ddd2a61b557354fc6bb19e7bc78971",
+      "sha256": "8a95f31680144eb427cb1f4833c23e21a6e918c019ba4da03fbab41f0532ac7c",
       "sections": [
         "lectura",
         "cuentas",
@@ -4716,7 +4716,7 @@
         "file": "informe-06329-breve.pdf",
         "pages": 3,
         "bytes": 70907,
-        "sha256": "e2d25836c7eb3cec0f4adfe7048dccc0f8df2822306d72d4c82d2ff500af3b40"
+        "sha256": "ba5eeaaafad75e9b829da742ff65f911cbb4e4df4b1d28f6c1370fdd5e253c7e"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4730,7 +4730,7 @@
       "file": "informe-06336.pdf",
       "pages": 6,
       "bytes": 137755,
-      "sha256": "c96f499cff5f3c4590c597720c65c5a91366c961caa88576badefc7bff41c026",
+      "sha256": "97a2bd627c683e8edf52c30271ba54d20ff514e8317f9102a0fcb056b4a1f004",
       "sections": [
         "lectura",
         "cuentas",
@@ -4805,7 +4805,7 @@
         "file": "informe-06336-breve.pdf",
         "pages": 3,
         "bytes": 70971,
-        "sha256": "49ce2daf3c12a96698e8f95e83d4912731bf89e2af36c7b6d1fc37863fbd58df"
+        "sha256": "77f0916b4708151e3d6ac0c1ee83de6865f06c4201372c3862fbdf9750836a49"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4819,7 +4819,7 @@
       "file": "informe-06343.pdf",
       "pages": 5,
       "bytes": 115557,
-      "sha256": "81f7033965f2dba7d9d70195f3d8ea43de9fae6c2b66a6bd3a5140f60d6a8a75",
+      "sha256": "2c5dcc7d36cd586f2ab57a4cf664544e87721af0d8b69b08fa86ce7a7a2f9d61",
       "sections": [
         "lectura",
         "cuentas",
@@ -4883,7 +4883,7 @@
         "file": "informe-06343-breve.pdf",
         "pages": 3,
         "bytes": 69602,
-        "sha256": "ab1fbb78bbf86b0a269b4f4e657be4547d29a28301056c3f27dd3b4d6c148039"
+        "sha256": "e059a72521169795a24d983f248b5f98b92e15c6e4f77dcefcce43917e2118ee"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4897,7 +4897,7 @@
       "file": "informe-06351.pdf",
       "pages": 5,
       "bytes": 116954,
-      "sha256": "8b5c42d76ca448516c1b368b29adb493b3613f25be9371dbbb4602737738d0eb",
+      "sha256": "e00d93eaa446a6cbbdcb9688f8adad27c599c6ff13552cbb1ce927b47e28ac4d",
       "sections": [
         "lectura",
         "cuentas",
@@ -4961,7 +4961,7 @@
         "file": "informe-06351-breve.pdf",
         "pages": 3,
         "bytes": 70969,
-        "sha256": "fc3cfb4de76523b29fc374cc21f7f8227d76330b2618ff566c93374878bdef4b"
+        "sha256": "a87a8f404a01591a337c98e8c03ae2e550611f06682feecb781c78d2779ebdb5"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -4975,7 +4975,7 @@
       "file": "informe-06357.pdf",
       "pages": 7,
       "bytes": 160995,
-      "sha256": "c7f7c4601bac9a128be020c1761a325479abb84141897e059832d22af54f42d1",
+      "sha256": "f50db0697f8d63930f3f77c64f5c67be4f6b383ca35a88955be6aea0606c074d",
       "sections": [
         "lectura",
         "cuentas",
@@ -5061,7 +5061,7 @@
         "file": "informe-06357-breve.pdf",
         "pages": 3,
         "bytes": 71069,
-        "sha256": "806d3db73c026584dfba6ca711c546a756f80cd30c935d5d48c1a6299941d9cb"
+        "sha256": "4b1846be5a20ef1810bacfea7e29f5a903d9fdcdbb2ea6ffc44a21ce8d53e5ed"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5075,7 +5075,7 @@
       "file": "informe-06364.pdf",
       "pages": 6,
       "bytes": 139461,
-      "sha256": "ee545b5fec7aed1d782e664089905acf5962ca1d05d69380ad972afb271f2eb5",
+      "sha256": "377de07a13fa79f591cc43664e203dda36b282b303148214f27877f9c13ed70e",
       "sections": [
         "lectura",
         "cuentas",
@@ -5150,7 +5150,7 @@
         "file": "informe-06364-breve.pdf",
         "pages": 3,
         "bytes": 70938,
-        "sha256": "15b8f25f0ebc67069cf8c8ef1f8b6e003da839165e37356aa2f2aac7aee757a2"
+        "sha256": "480e1307913655173fd5347e0e9e2dabb5dce03741fd0e6ccb2d70f64a5387cc"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5164,7 +5164,7 @@
       "file": "informe-06371.pdf",
       "pages": 7,
       "bytes": 161554,
-      "sha256": "637c332e2840ccaacd5ffa0b75e182b607b292c0c43f84b3a31c887d99456ccc",
+      "sha256": "5e2f4adfdd2188c762e7d81236d057298b95c08671a7e6f2888dcb061b632d5d",
       "sections": [
         "lectura",
         "cuentas",
@@ -5250,7 +5250,7 @@
         "file": "informe-06371-breve.pdf",
         "pages": 3,
         "bytes": 72208,
-        "sha256": "79887870d4ed49e46bc259b0321978aa026e3517e06f289ded0358fdc00f9ca1"
+        "sha256": "33657c60e1e19ab0f825dbf28a7eb760a3e63817865c1d53bfc941c0c621f04d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5264,7 +5264,7 @@
       "file": "informe-06385.pdf",
       "pages": 5,
       "bytes": 117874,
-      "sha256": "7fba979d8ba5564fe9c08fa07539ae8c4115d42d7de2b2e0063a806fb231e126",
+      "sha256": "aee32e47b7e9e883951b8adbe289b1dee87f19aad3c08269bab63d04eae239a1",
       "sections": [
         "lectura",
         "cuentas",
@@ -5328,7 +5328,7 @@
         "file": "informe-06385-breve.pdf",
         "pages": 3,
         "bytes": 71893,
-        "sha256": "5365231f6851ab3fd454d8f199c76e56561da2ede5f78ef1228f465ff9b3c12e"
+        "sha256": "1188f44aec63605e34a88d5fe16c86f7aa927aa4a4322042af209c8a468d2c6e"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5342,7 +5342,7 @@
       "file": "informe-06392.pdf",
       "pages": 7,
       "bytes": 160146,
-      "sha256": "7b33dbceaa7ea596775fdc5b182cd59526ece2235e15c80b9deaad37250ff89a",
+      "sha256": "509a257e290e3d3e8be2b9ffd5cd7d84429d97a9150fab0478fe9b9f1681790b",
       "sections": [
         "lectura",
         "cuentas",
@@ -5428,7 +5428,7 @@
         "file": "informe-06392-breve.pdf",
         "pages": 3,
         "bytes": 70912,
-        "sha256": "0672355f1e144332eafef76d4486a76fe4fce8f4f116765e393ab770af2faa83"
+        "sha256": "c222bf1d2d54dd7280b3063b27507dd2074535da4851f421dc52c7cd278d48a3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5441,8 +5441,8 @@
       "municipality": "Guaminí",
       "file": "informe-06399.pdf",
       "pages": 7,
-      "bytes": 160614,
-      "sha256": "20df327c068a2bd09536866a97fec7dfd548af31c82050ca788944ac478fd145",
+      "bytes": 160615,
+      "sha256": "17548388f1d090e82124da16bcd75545e5a7c45cf42ebd04830721881b2d3167",
       "sections": [
         "lectura",
         "cuentas",
@@ -5527,8 +5527,8 @@
       "brief": {
         "file": "informe-06399-breve.pdf",
         "pages": 3,
-        "bytes": 70814,
-        "sha256": "0450d5cefbb71b3fca8ed9ea5c57d039c5bf2e64f14e64ca135db22ddbf956e4"
+        "bytes": 70815,
+        "sha256": "a8a20ff0ac0685060b91785a9763a3d44c9d47f145bd1c18a41c8e34c58b1316"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5542,7 +5542,7 @@
       "file": "informe-06406.pdf",
       "pages": 5,
       "bytes": 116997,
-      "sha256": "87d7cc7cfcf52cb81ecd60a20112557a3609ea67a8ec0ce067691c17991be2ab",
+      "sha256": "38c2bfcb899b3a13300352da6e14944f2357150edbdfce54f79b2b55c6cfdb07",
       "sections": [
         "lectura",
         "cuentas",
@@ -5606,7 +5606,7 @@
         "file": "informe-06406-breve.pdf",
         "pages": 3,
         "bytes": 71018,
-        "sha256": "a4951985611bd6438603434ec7de708f81784c8cc6c40f1da6a8d66e5cec2b4f"
+        "sha256": "90492f883a7060e9ef533054a5452fdf3fc3945f322d870c8fb1297ab1a4a301"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5619,8 +5619,8 @@
       "municipality": "Hurlingham",
       "file": "informe-06408.pdf",
       "pages": 6,
-      "bytes": 139748,
-      "sha256": "c19677a8dcd488f04c57fc8b277e60f393d6e1217188b9b7e3e40a9d43794a3c",
+      "bytes": 139745,
+      "sha256": "98ccd9f792079b8b3729dd441d509a7e94cc155608f63e968a009ff914597203",
       "sections": [
         "lectura",
         "cuentas",
@@ -5694,8 +5694,8 @@
       "brief": {
         "file": "informe-06408-breve.pdf",
         "pages": 3,
-        "bytes": 71351,
-        "sha256": "bc5b5b7ed7ba93111a4a6172fb8b725e1495fda35b32917f1f295ba77cd2a61f"
+        "bytes": 71348,
+        "sha256": "93955688afe67de47c4ac1b237435fc69508e156c3d9077affd3d3622b639569"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5708,8 +5708,8 @@
       "municipality": "Ituzaingó",
       "file": "informe-06410.pdf",
       "pages": 7,
-      "bytes": 160624,
-      "sha256": "abf6aa5da3c4bc6391f3c0cb0107d9e4818aba12dcc7cd75fefa862bf3260715",
+      "bytes": 160622,
+      "sha256": "61db0644edf80d140ecd6a32f5ab1e11165b35712fcb9f5f20e3aca820f72dda",
       "sections": [
         "lectura",
         "cuentas",
@@ -5794,8 +5794,8 @@
       "brief": {
         "file": "informe-06410-breve.pdf",
         "pages": 3,
-        "bytes": 71327,
-        "sha256": "38ba396c92900319df146ac2ab76b8176c60a23eb33e8cec80f29fd91f020c25"
+        "bytes": 71325,
+        "sha256": "d252fe51c46c7585b89186237d16e2169fde456763382ca955838d23820f7c90"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5809,7 +5809,7 @@
       "file": "informe-06412.pdf",
       "pages": 7,
       "bytes": 160249,
-      "sha256": "a4cee744390a70cf7b3ea5f271891b6daf4121da948ddc47015a54c2316cd2fa",
+      "sha256": "f197763cff3136903827b32869946726264d179806cdc83f24d6c892d8ed4beb",
       "sections": [
         "lectura",
         "cuentas",
@@ -5895,7 +5895,7 @@
         "file": "informe-06412-breve.pdf",
         "pages": 3,
         "bytes": 70995,
-        "sha256": "ebbb290b5ebdcb08dfce1cd9043c52d804fb2f801f45acf15d1269489e20d2b9"
+        "sha256": "ea27dee3cdd5bf9772bae7dc90f72ed79a924269f894bfd6153f33b653e86265"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -5909,7 +5909,7 @@
       "file": "informe-06413.pdf",
       "pages": 7,
       "bytes": 160192,
-      "sha256": "f58405615cc3c618d1f0a4468c3a2b61f9ed2d877dba4f8292eee95ce59a5042",
+      "sha256": "4e9e9a275cec64795820f40b3bccb244f6b692d61545830f05a7f52f989641e1",
       "sections": [
         "lectura",
         "cuentas",
@@ -5995,7 +5995,7 @@
         "file": "informe-06413-breve.pdf",
         "pages": 3,
         "bytes": 70896,
-        "sha256": "ff91c1d9a5dce11134bd4bdc5a620afd8500654cb131893fc927b0c8f07c41e1"
+        "sha256": "f4e371ffebd5d2b0944467598207c01bca9baafc8c0688a133af1e3481e6bd76"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6009,7 +6009,7 @@
       "file": "informe-06420.pdf",
       "pages": 6,
       "bytes": 137454,
-      "sha256": "33ee7d333ea1bfb88f1d5e5a10e66d9b46d0ba0f0aef5ff5719c3c86eaee72da",
+      "sha256": "8da5441adde4e84f0317e743b8b7c5dc44db99211d2a30655fff3dc036dae18b",
       "sections": [
         "lectura",
         "cuentas",
@@ -6084,7 +6084,7 @@
         "file": "informe-06420-breve.pdf",
         "pages": 3,
         "bytes": 69060,
-        "sha256": "f4dafa374a6ee8c37576c549941a52f7519676def5e5a10cfcacc7f69dd7f98d"
+        "sha256": "e4217d2eb917163d635f945a7aaa9f0e095f133033145f2d74f5522ccd59bc18"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6098,7 +6098,7 @@
       "file": "informe-06427.pdf",
       "pages": 7,
       "bytes": 160133,
-      "sha256": "925f218544ebc2541d1471be86a52556b6126070a5d78f89e8faccfa216a697c",
+      "sha256": "604e1d91372df5e219a667af78502136b5e03f04eb7ac766f012df4471ae9a07",
       "sections": [
         "lectura",
         "cuentas",
@@ -6184,7 +6184,7 @@
         "file": "informe-06427-breve.pdf",
         "pages": 3,
         "bytes": 70939,
-        "sha256": "d7ee69d38b8912eb5d068da542dc36ca992e0e74c2bfffd6c48dee9c564acaa4"
+        "sha256": "6c87c642481c25df88603a1b2808553d43650d83a220e3e4ea3fbc43becbb67a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6198,7 +6198,7 @@
       "file": "informe-06441.pdf",
       "pages": 6,
       "bytes": 139556,
-      "sha256": "611fb0cddca93c8b79f6d1b8c8af5f7d4de1bdf4bfde79b332c5d3349eb7bb56",
+      "sha256": "5bc269f3d6c13ad24d745320d8c74bd2a0ad4caf70873d3a3a4ae736773c0fae",
       "sections": [
         "lectura",
         "cuentas",
@@ -6273,7 +6273,7 @@
         "file": "informe-06441-breve.pdf",
         "pages": 3,
         "bytes": 71144,
-        "sha256": "7ca0f2cb8d19773b1255f1e7bf8a1a8d3a951651d4a8ff26e104ff0474b30729"
+        "sha256": "c903fe78a900a4ee2508291a953b95a6866ef21732cdb635aa4222c9e581bf69"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6287,7 +6287,7 @@
       "file": "informe-06434.pdf",
       "pages": 7,
       "bytes": 160608,
-      "sha256": "049308043e0003d7b0c32430478330647bd1fc6f8e120e72a02e42393e5d4fb7",
+      "sha256": "f641b63112d63859a9d96af20393f2b68bd08dfd56f1008e91206ed0f905026c",
       "sections": [
         "lectura",
         "cuentas",
@@ -6373,7 +6373,7 @@
         "file": "informe-06434-breve.pdf",
         "pages": 3,
         "bytes": 71227,
-        "sha256": "7694fed28a15019eb2fe340e48e30f82885f5102ea0fcc421c8f2e4d651400d7"
+        "sha256": "8741b106ef5ab53a930a9ab76790ae41421c1491ee5e8ec20d60b5a658e7416d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6387,7 +6387,7 @@
       "file": "informe-06448.pdf",
       "pages": 5,
       "bytes": 116570,
-      "sha256": "cdea21c6ca65a52bf0354946130ddf1f2bb758ef7974262c00196efd42ca1d2e",
+      "sha256": "5735daea1af27351893801a5ae4f401290808724b81fcb1190b2200393261453",
       "sections": [
         "lectura",
         "cuentas",
@@ -6451,7 +6451,7 @@
         "file": "informe-06448-breve.pdf",
         "pages": 3,
         "bytes": 70617,
-        "sha256": "08a2c5e569c9e357aa8675a135905c213854ad3334f75e4d462273b84342f798"
+        "sha256": "acd190695a979d0b1f19b66f4f50c94f204c63553984daae7cba4d25a2c08212"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6464,8 +6464,8 @@
       "municipality": "Las Flores",
       "file": "informe-06455.pdf",
       "pages": 7,
-      "bytes": 160149,
-      "sha256": "d7b1afcf37b044859c14324101a93997c932a3255bfe67d24dd482eb39756711",
+      "bytes": 160146,
+      "sha256": "8bcffd305d6de6eb69e122597b7b2468f8dd0cc344b6161e2a39125d70a66cde",
       "sections": [
         "lectura",
         "cuentas",
@@ -6550,8 +6550,8 @@
       "brief": {
         "file": "informe-06455-breve.pdf",
         "pages": 3,
-        "bytes": 71085,
-        "sha256": "4c30d1493fdc3a7e524e27c6f17e472beda680af04179df330742f7013c41c08"
+        "bytes": 71082,
+        "sha256": "7773b7cca5f90eafbeb3fa36c37818a17d200f5757165f73bef69bcef0643e5e"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6565,7 +6565,7 @@
       "file": "informe-06462.pdf",
       "pages": 6,
       "bytes": 137476,
-      "sha256": "6718626b3fe9048be6ade31a7b175e61fecb0f1c48caac3403a50881a524484a",
+      "sha256": "daefa62075455c2f4b061fc0593941b07e47a7b507d90b7738b519fb98ebbf8b",
       "sections": [
         "lectura",
         "cuentas",
@@ -6640,7 +6640,7 @@
         "file": "informe-06462-breve.pdf",
         "pages": 3,
         "bytes": 69100,
-        "sha256": "cca8458bc3c761fa46731115f58dede5ba65448748b2ae2151b98c81ec91db97"
+        "sha256": "e5d878062444fee87a5438b9a66c8ed383d18bf2ddd41de9b767a0be99efbba3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6654,7 +6654,7 @@
       "file": "informe-06466.pdf",
       "pages": 6,
       "bytes": 137833,
-      "sha256": "7e9c2efbde4b540e772a8d6dd7e75f4cbe305f2864df724de4e4448722037252",
+      "sha256": "623e1c39141b1f6895870d9db7382510ed62dcba6bd49e0ca3dd25093a811b69",
       "sections": [
         "lectura",
         "cuentas",
@@ -6729,7 +6729,7 @@
         "file": "informe-06466-breve.pdf",
         "pages": 3,
         "bytes": 71104,
-        "sha256": "dca06b8410359781accc51a66ce51503dba46e21da434fd555fe3e7f096c0ee6"
+        "sha256": "db6cc988a2c5bec50b8c989a760b272f5f91b2f736c5c2dd7b5772c5e10a4bd3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6743,7 +6743,7 @@
       "file": "informe-06469.pdf",
       "pages": 7,
       "bytes": 160951,
-      "sha256": "002e58e57385769e0f5cd7a20652e2ab7b713821cb81203b10f128be0d999f5b",
+      "sha256": "b8edc13948b527f74f9ed7bf8eb2aa3868049fc32f5fe9cf28621d08005649db",
       "sections": [
         "lectura",
         "cuentas",
@@ -6829,7 +6829,7 @@
         "file": "informe-06469-breve.pdf",
         "pages": 3,
         "bytes": 71718,
-        "sha256": "f6745b96b9296540b76185c884e39098200bf69260549dc0e34b9c2d3ee3901e"
+        "sha256": "da029d54dce845487bb797e7c38d8db26390b74dcfd1c1acabff9b3e694d442d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6843,7 +6843,7 @@
       "file": "informe-06476.pdf",
       "pages": 6,
       "bytes": 138041,
-      "sha256": "280eb1d8915b6f5fbfb40c1e7a71a4bc8c033710d7cae2dfa8a2ae7271ffcb5a",
+      "sha256": "182ede0485fe760373850a194ca3e0fe20b69e2427c359467c3c9a376bc052df",
       "sections": [
         "lectura",
         "cuentas",
@@ -6918,7 +6918,7 @@
         "file": "informe-06476-breve.pdf",
         "pages": 3,
         "bytes": 71162,
-        "sha256": "85ea0b0960eb07076e25de9d3ccdc43d2667f433859f6f0848c66bd893628746"
+        "sha256": "97038979d73f0ab7448fe42f3e9e72071358a7930e0a77a0c80af3405028509d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -6932,7 +6932,7 @@
       "file": "informe-06483.pdf",
       "pages": 7,
       "bytes": 159965,
-      "sha256": "d417e199aa36420de8fd10054919c71c318d5290348bcafed35cfd1305bb0fa8",
+      "sha256": "3815de88e55dec11771c6f5740342c466376256a7d350b8b8d6414993b0c7ca6",
       "sections": [
         "lectura",
         "cuentas",
@@ -7018,7 +7018,7 @@
         "file": "informe-06483-breve.pdf",
         "pages": 3,
         "bytes": 70808,
-        "sha256": "7f88c6d4617d420e2be51efe3a556f9ca856bfa78b0b4091282191b52244afc0"
+        "sha256": "87c421a19b57094f7477164a32b01a38661182e20ee03e71f8095e538d50c9b1"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7031,8 +7031,8 @@
       "municipality": "Lomas de Zamora",
       "file": "informe-06490.pdf",
       "pages": 6,
-      "bytes": 138168,
-      "sha256": "8b510a297ad81acc1552cc6cee8b51911a56219b54081d0880e763735ca605b6",
+      "bytes": 138169,
+      "sha256": "5b4167ca45261b30b099b6e7c713d70ef93e8a709e8cd423ada4a312db1ceddf",
       "sections": [
         "lectura",
         "cuentas",
@@ -7106,8 +7106,8 @@
       "brief": {
         "file": "informe-06490-breve.pdf",
         "pages": 3,
-        "bytes": 69748,
-        "sha256": "8701fe050adb917238eac0b5730615f91377dffbc5d44d79524e98a177793742"
+        "bytes": 69749,
+        "sha256": "1395cd0222f81163c3e80785f6851e03dd9f6ea8984bcb2d120806dbb58ad366"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7121,7 +7121,7 @@
       "file": "informe-06497.pdf",
       "pages": 6,
       "bytes": 139849,
-      "sha256": "94249597aae3c130085e0c1e0678f07d530d99be506e9b269d47ec4e3d24a99e",
+      "sha256": "c11068bf4b320929fe0cf710384b30b3c9b9efacc3873c4d570cc70c865da4e1",
       "sections": [
         "lectura",
         "cuentas",
@@ -7196,7 +7196,7 @@
         "file": "informe-06497-breve.pdf",
         "pages": 3,
         "bytes": 71367,
-        "sha256": "100cd16213139d9ce2489acd4ce0f3a1ea370dafa53fbebfdc2e96b5623083f6"
+        "sha256": "cac3955264fbc54442c972ad2be55e76e6cb4c966640d41de5420470206c78bc"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7210,7 +7210,7 @@
       "file": "informe-06505.pdf",
       "pages": 6,
       "bytes": 138237,
-      "sha256": "433ae331296c29d73ab7bd2cfbbb16624a25ba7512bf1072b5d816396c72a16a",
+      "sha256": "9635fbf374550cc7265bf222798be28864f770cd0bdd92b29cb22f68a41b2561",
       "sections": [
         "lectura",
         "cuentas",
@@ -7285,7 +7285,7 @@
         "file": "informe-06505-breve.pdf",
         "pages": 3,
         "bytes": 70868,
-        "sha256": "0306650fe4c307a708f91f7b1a8a9ebf878ae5e766de8f0c8369f84468dbd720"
+        "sha256": "de868355bb61e121f98d72f4a4bb1a8a3fdbbdfdf66b181566b0ce7a59e5e135"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7298,8 +7298,8 @@
       "municipality": "Maipú",
       "file": "informe-06511.pdf",
       "pages": 6,
-      "bytes": 137788,
-      "sha256": "42321aeef60fdd3d53e0e7ca0ce00a78147bcffe91411295908e1c198b7bdc68",
+      "bytes": 137787,
+      "sha256": "4f06535ae637a9c0d41d20b69576dde25d9104a687d86114accf2314aebf0818",
       "sections": [
         "lectura",
         "cuentas",
@@ -7373,8 +7373,8 @@
       "brief": {
         "file": "informe-06511-breve.pdf",
         "pages": 3,
-        "bytes": 70952,
-        "sha256": "0d1ba156b0e81a32caea6e4c11ba454cd38a9d395ac64aab0732f62caf7ea3a1"
+        "bytes": 70951,
+        "sha256": "16a9ff208d88df79fdb9396c564c4b3e1f44ea54fea891620088851411c881b6"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7388,7 +7388,7 @@
       "file": "informe-06515.pdf",
       "pages": 7,
       "bytes": 160276,
-      "sha256": "9a321d33ac4b447c5e150f6ee28c65087383f0f557e75879d1120eb0beea4918",
+      "sha256": "c788949706d4494630bb852917bf6cdff650c43b427d406b386d92f35a61fcbe",
       "sections": [
         "lectura",
         "cuentas",
@@ -7474,7 +7474,7 @@
         "file": "informe-06515-breve.pdf",
         "pages": 3,
         "bytes": 71126,
-        "sha256": "d4c4873087d61fbfbf0b0fe1f374e44969f74cd90f29e5076038288375651803"
+        "sha256": "8a31b8e41967251f2c1df868fc9cbf72778e171b2a63cc3adcfc13605880227f"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7488,7 +7488,7 @@
       "file": "informe-06518.pdf",
       "pages": 6,
       "bytes": 138072,
-      "sha256": "e91c7204a208715b7abd6770b04b5644cc5bf879b4db31f31d54be7e19bb36d5",
+      "sha256": "7161129e12348c3c5a715d24600df8eed3d03606331c54992778ac6d569c5cd4",
       "sections": [
         "lectura",
         "cuentas",
@@ -7563,7 +7563,7 @@
         "file": "informe-06518-breve.pdf",
         "pages": 3,
         "bytes": 69655,
-        "sha256": "6c9a706285f0740d7ccd4428f3b90772d10d0892c68730f7df6f415a1fbf8a10"
+        "sha256": "78c3fd3340847b52f78d78e59a9bfe8129d30780eef027cfa74878824dfe8557"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7576,8 +7576,8 @@
       "municipality": "Marcos Paz",
       "file": "informe-06525.pdf",
       "pages": 6,
-      "bytes": 138945,
-      "sha256": "848bcdf9e022c5c94e29f74743ec9e9df90b82512eb77aa1a18b902bcab727cf",
+      "bytes": 138944,
+      "sha256": "7305c27cdea8c39adf5c7be883cc57ab7f8617555ed91af22eb184711225ffdb",
       "sections": [
         "lectura",
         "cuentas",
@@ -7651,8 +7651,8 @@
       "brief": {
         "file": "informe-06525-breve.pdf",
         "pages": 3,
-        "bytes": 70522,
-        "sha256": "c8145c40e40f4c5b984450e9133e3f64fd833b6c0bd4f9a9f8e3d77609dd414d"
+        "bytes": 70521,
+        "sha256": "ca094d6eed06e02d50d8f320538f9dd2c8332349b9405a890ebdc7d5b1353daf"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7666,7 +7666,7 @@
       "file": "informe-06532.pdf",
       "pages": 7,
       "bytes": 160692,
-      "sha256": "79cca7c880fec08f6fe65cb1cfff8fe8a1af5bec8c57c499c09c4e77be26800c",
+      "sha256": "6e2b755ac668907e1bf479059fa5ff94d80af409bd2b8ace971461b7748209fd",
       "sections": [
         "lectura",
         "cuentas",
@@ -7752,7 +7752,7 @@
         "file": "informe-06532-breve.pdf",
         "pages": 3,
         "bytes": 71341,
-        "sha256": "2cc692d8698f80c0c082b9beb1fdf05801de73b109c1280f2fd23508a57c904e"
+        "sha256": "cbed36f56ac1cc80794ec75023bf8fdc451626c90bca4e05e5faae7a557d80cf"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7766,7 +7766,7 @@
       "file": "informe-06539.pdf",
       "pages": 6,
       "bytes": 138151,
-      "sha256": "b2213d86f6104b839c0602a1239611963d2f05fd538023c45eac98da5eb6b9be",
+      "sha256": "aab0a0c5e82f8771290b5773ae53eefd24db126f1ee785875f31838e6e72136c",
       "sections": [
         "lectura",
         "cuentas",
@@ -7841,7 +7841,7 @@
         "file": "informe-06539-breve.pdf",
         "pages": 3,
         "bytes": 69757,
-        "sha256": "793384ea55339e09543814e0c8089dc9cefe4241513d1df14d354e29497b7765"
+        "sha256": "cad5756061c2405f90ac5c7101322e03cf9c28e87fd308f3e1fb24e41cda850f"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7855,7 +7855,7 @@
       "file": "informe-06547.pdf",
       "pages": 5,
       "bytes": 117042,
-      "sha256": "40b3acf19261c5d973c7179ed02ccaf18c5ca1c45a53d803addf10bf3309042b",
+      "sha256": "d1ea0303c3785fab66ef0c6978bf9a71a8f6b8fc481fde018168efe0a7d1b77e",
       "sections": [
         "lectura",
         "cuentas",
@@ -7919,7 +7919,7 @@
         "file": "informe-06547-breve.pdf",
         "pages": 3,
         "bytes": 71057,
-        "sha256": "c26dae58ba0f2baed2c76532a6d14cbe43f657e5d9974043a64c372394b9239e"
+        "sha256": "8afc7eb3c22d2bd3815a7551d1aac87233ad690b932824a45f12b47f09bd2460"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -7933,7 +7933,7 @@
       "file": "informe-06553.pdf",
       "pages": 6,
       "bytes": 138458,
-      "sha256": "904fc2d49b55d2768b97e99e4e019fcc34b3d3c333782de2059d845a31e26b5e",
+      "sha256": "9ec595fd268fcea4e30b5acb365fc87782ccf255ce8525bbd38017ba03e0d3bf",
       "sections": [
         "lectura",
         "cuentas",
@@ -8008,7 +8008,7 @@
         "file": "informe-06553-breve.pdf",
         "pages": 3,
         "bytes": 71131,
-        "sha256": "acd12998e885b2d1cf162615ca37211c37f53aade7050307e1572e9744f813a9"
+        "sha256": "4c747c27a7827259cf1410099dfe2156a5fe6752d35d7b4be70759901e946680"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8021,8 +8021,8 @@
       "municipality": "Moreno",
       "file": "informe-06560.pdf",
       "pages": 6,
-      "bytes": 139424,
-      "sha256": "90d43d9704518a02c90b37d7c52282fcdc4403b4926871d553e102b2a641e6ad",
+      "bytes": 139425,
+      "sha256": "f41e6d879701032f63e03552920249eb6411dee4d546f388887973a5fb878375",
       "sections": [
         "lectura",
         "cuentas",
@@ -8096,8 +8096,8 @@
       "brief": {
         "file": "informe-06560-breve.pdf",
         "pages": 3,
-        "bytes": 71022,
-        "sha256": "18caf83cb0b3fddefc0793f81baecb0e00c9b6b9efcf29afad5e717988a8f74c"
+        "bytes": 71023,
+        "sha256": "30a988cb967f68bd66ccbeb1bd89b1916df2d1761eb425354dd1e479c113dd27"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8110,8 +8110,8 @@
       "municipality": "Morón",
       "file": "informe-06568.pdf",
       "pages": 6,
-      "bytes": 139594,
-      "sha256": "faf406483ff0b1f3baeaeecc95faa7d1f443fed746d496aa3d22db8fb1440640",
+      "bytes": 139591,
+      "sha256": "8a569d77ee8055631c98a0b1acecca61732d328e98e68a26acc4bb1c73f35bf4",
       "sections": [
         "lectura",
         "cuentas",
@@ -8185,8 +8185,8 @@
       "brief": {
         "file": "informe-06568-breve.pdf",
         "pages": 3,
-        "bytes": 71200,
-        "sha256": "bb65c2fefdaeaa22700950c0759b6b068987478b2b63132f37023dce6cd0b404"
+        "bytes": 71197,
+        "sha256": "0086f3eb58ea5eac0f6ad703da6089c676bf99a8a537aee16e2601b519f268b0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8199,8 +8199,8 @@
       "municipality": "Navarro",
       "file": "informe-06574.pdf",
       "pages": 7,
-      "bytes": 159583,
-      "sha256": "bf7a0142621dd998a852aa793996524664257698de6058b0f90e613859d22b68",
+      "bytes": 159582,
+      "sha256": "9c16d07746b3014c6b500ce906605d41093a92a619b3c6d73c6ad523efbe96f7",
       "sections": [
         "lectura",
         "cuentas",
@@ -8285,8 +8285,8 @@
       "brief": {
         "file": "informe-06574-breve.pdf",
         "pages": 3,
-        "bytes": 70421,
-        "sha256": "63dca3f2f693f835c3e244e6ba825cf1a2f9d7044c79c3b458368c3a328b63e5"
+        "bytes": 70420,
+        "sha256": "753e8471497764b57922c9a0aa731feba2c4be247f76042f8cca200457da7e88"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8299,8 +8299,8 @@
       "municipality": "Necochea",
       "file": "informe-06581.pdf",
       "pages": 7,
-      "bytes": 160961,
-      "sha256": "92d6092329858433e498f11f156b42abc858858a506d50ad0229379b32fdca93",
+      "bytes": 160963,
+      "sha256": "edfbb05e13d427095276fe53dd3eb3d0a64ee7aa843ed8469d62a79599d2c195",
       "sections": [
         "lectura",
         "cuentas",
@@ -8385,8 +8385,8 @@
       "brief": {
         "file": "informe-06581-breve.pdf",
         "pages": 3,
-        "bytes": 71146,
-        "sha256": "0ced09157cd2c7a7191ada378f673069952347a2339c67ad62ea13944cc036bd"
+        "bytes": 71148,
+        "sha256": "bd9a5c2772bf7fe939f9bde89da808bb9a80631691351cedba0650ddb2ae4581"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8400,7 +8400,7 @@
       "file": "informe-06588.pdf",
       "pages": 6,
       "bytes": 139366,
-      "sha256": "3488a37947ce5fa7e498cff861ccf8089aef7334114d38a8543f1a0551218a45",
+      "sha256": "fdefc86d6b81d923147c0927fabbc385a2473d96af9ffcfd56143646238475ed",
       "sections": [
         "lectura",
         "cuentas",
@@ -8475,7 +8475,7 @@
         "file": "informe-06588-breve.pdf",
         "pages": 3,
         "bytes": 70963,
-        "sha256": "3c860550c8c409f32f22c9cce31c32980cb46430167688283d9e0a840f76e617"
+        "sha256": "315b1fe0dea05b5228d6d41f3c6045adcc5919b5466c5e5529878bb078d7e2e0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8489,7 +8489,7 @@
       "file": "informe-06595.pdf",
       "pages": 7,
       "bytes": 160549,
-      "sha256": "13afae0f0a2bc7238bb2ab50f9479977776949edfbf149cf2559caed5870447a",
+      "sha256": "64fd3284ea739a28ad1e032c1f0c43c7bd3ca5f65d45ef2ebe41fdebfc6937fa",
       "sections": [
         "lectura",
         "cuentas",
@@ -8575,7 +8575,7 @@
         "file": "informe-06595-breve.pdf",
         "pages": 3,
         "bytes": 71191,
-        "sha256": "414edd4a92a09688524fa521d1d800ceeb926a6c7e2e25e674ef058655f89433"
+        "sha256": "6deed77093dd04eb39e7ddc5fd3551fbfd2a458c126c3309f13583d8198719d0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8589,7 +8589,7 @@
       "file": "informe-06602.pdf",
       "pages": 6,
       "bytes": 139267,
-      "sha256": "bc73b5cfc158f8da23ad71a4cec4c2591ec1d1529fd4e7c25ecff661957e2956",
+      "sha256": "81518d2f10737569f51d66eab94db7af75623feb692df77f218151fd38d8bd89",
       "sections": [
         "lectura",
         "cuentas",
@@ -8664,7 +8664,7 @@
         "file": "informe-06602-breve.pdf",
         "pages": 3,
         "bytes": 70882,
-        "sha256": "1ae579f42edfeba676f19b351f133632ada3b6a6fe4e7ea59d48f7432b495ec3"
+        "sha256": "6c094f28cb6738691640ef1137b5d88ff3520814643d4c9996e8808dfd14abbc"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8678,7 +8678,7 @@
       "file": "informe-06609.pdf",
       "pages": 6,
       "bytes": 139905,
-      "sha256": "d15339fc14affd8e113157e0b86d1b5ddeb97ab8b14dedd8364826272cdbde6b",
+      "sha256": "752f3913ee83760e3646e2adb240cef8c13cb4c9fe071e0e715f5fa0ed470113",
       "sections": [
         "lectura",
         "cuentas",
@@ -8753,7 +8753,7 @@
         "file": "informe-06609-breve.pdf",
         "pages": 3,
         "bytes": 71520,
-        "sha256": "9e6fd42d4e2412a4b7ff2b41f10416e68a4b802ba90abb2366b03aaca9918167"
+        "sha256": "b0fedd730ee7e484bcf0364eec329cfd30ce323a8b5afefc735863a63507ae63"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8766,8 +8766,8 @@
       "municipality": "Pellegrini",
       "file": "informe-06616.pdf",
       "pages": 6,
-      "bytes": 137661,
-      "sha256": "f2c9979850ee17724f370c7499aeb3033d0703f8abc280bb2aef57fddf48f124",
+      "bytes": 137662,
+      "sha256": "a4a4664bc498309ef80e22e9bdc53a4bd9a08a8bdd38966b797bb2552b76c66b",
       "sections": [
         "lectura",
         "cuentas",
@@ -8841,8 +8841,8 @@
       "brief": {
         "file": "informe-06616-breve.pdf",
         "pages": 3,
-        "bytes": 70903,
-        "sha256": "52e13e41d9a8a455d73a738cad0c129ecbfdcc95f7959f22725c9ae93ba3db7e"
+        "bytes": 70904,
+        "sha256": "bebe060b1b9e24566e5b436e7943863fdd3f88c122d45fcfe6d7eda192c215e9"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8856,7 +8856,7 @@
       "file": "informe-06623.pdf",
       "pages": 6,
       "bytes": 139659,
-      "sha256": "07843eaed6040da039b873d9cf5e8c452baafdd8a03a9a84b4376388d622036a",
+      "sha256": "61829db42e27d334b3a79fe71090cbec78e5a99e62ad1f5d321cbe231dc40680",
       "sections": [
         "lectura",
         "cuentas",
@@ -8931,7 +8931,7 @@
         "file": "informe-06623-breve.pdf",
         "pages": 3,
         "bytes": 71268,
-        "sha256": "c4d157830e2ebd618015839e84763e50fb2e7bc9f50bb3ef155245c5d0342a55"
+        "sha256": "a6b7be66339e94c38b8bb57d5b5abc3ac6555743208bc6885c38e908af594abe"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -8945,7 +8945,7 @@
       "file": "informe-06630.pdf",
       "pages": 5,
       "bytes": 116784,
-      "sha256": "f7c6228c79874a397ed9edf362559bee50b96fffc390723b3abfb18110710cc3",
+      "sha256": "10238f1c444456848697fe997a6ccb40f1bd60699f8398b946917f4ef42f6568",
       "sections": [
         "lectura",
         "cuentas",
@@ -9009,7 +9009,7 @@
         "file": "informe-06630-breve.pdf",
         "pages": 3,
         "bytes": 70843,
-        "sha256": "6472fd03ad29a5adbecf9b3776f9ed58f09106c8d24ef3a2108677d61f6eb86b"
+        "sha256": "2daddb2472ed2d0a86301f2b87e53052156ffb8cdce14753bf24711ea0e2a6c1"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9023,7 +9023,7 @@
       "file": "informe-06638.pdf",
       "pages": 6,
       "bytes": 139705,
-      "sha256": "f8e424321773ebe52f28dd627f2c9af5601cd8e7c0d9dd41ef9d185b8e359cfd",
+      "sha256": "a7bc12ae2fd960c7af70c9c6703c69cebe69f9c5dbf71fb4ed1114c0f47a58c4",
       "sections": [
         "lectura",
         "cuentas",
@@ -9098,7 +9098,7 @@
         "file": "informe-06638-breve.pdf",
         "pages": 3,
         "bytes": 71310,
-        "sha256": "59feb384ec1a2f78adae92fbeed02ca08ee612782f53334bed7d00dbc5d16f98"
+        "sha256": "e349372f89cc28f99c38ae9fa16bc283d5186a143e97ead8f6cf3bbf057243da"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9112,7 +9112,7 @@
       "file": "informe-06644.pdf",
       "pages": 6,
       "bytes": 139247,
-      "sha256": "ce7dbda3964b46a6783abe9f4b1cc8083453de08c18fac83cd24c33a71eec241",
+      "sha256": "e2f275b56ca156021292107e5d681b16f5f20dc7dd9c2ce514ed3917bb49786c",
       "sections": [
         "lectura",
         "cuentas",
@@ -9187,7 +9187,7 @@
         "file": "informe-06644-breve.pdf",
         "pages": 3,
         "bytes": 70859,
-        "sha256": "e3da66db5ab20502e9c4f2068493fe87e797028f64ffdeb2a6a0fddca0e44d71"
+        "sha256": "d9526f13df08afffba50fe1457cc971c74de462f94be8bdd2e4c2fa52fc838d9"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9200,8 +9200,8 @@
       "municipality": "Presidente Perón",
       "file": "informe-06648.pdf",
       "pages": 5,
-      "bytes": 116625,
-      "sha256": "e1717e260f0ffe468303b687e41fe83c7f0dbed5590e94793abf238447185a4b",
+      "bytes": 116624,
+      "sha256": "10a7a7046c820f3814f157d1ba5edb482c3829d8235f10dc81742df4b63a4615",
       "sections": [
         "lectura",
         "cuentas",
@@ -9264,8 +9264,8 @@
       "brief": {
         "file": "informe-06648-breve.pdf",
         "pages": 3,
-        "bytes": 70631,
-        "sha256": "3cb587c8b637426a29a8e18a35fc90157e0f85b39dedd0670bd1cd9082bb5118"
+        "bytes": 70630,
+        "sha256": "24986d7ffab579f72dbe51d3c0d3c5cdf6d54f37a51972f181690533efc0fed3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9279,7 +9279,7 @@
       "file": "informe-06651.pdf",
       "pages": 7,
       "bytes": 159954,
-      "sha256": "d0a9acfdf25ade8797829359233421a89c35df05001bfe93fd5141bf81eb3639",
+      "sha256": "8578dea1855a08271ce46e1c25f88b1d2ed0e9dda084f1284f890f02b5e2dacd",
       "sections": [
         "lectura",
         "cuentas",
@@ -9365,7 +9365,7 @@
         "file": "informe-06651-breve.pdf",
         "pages": 3,
         "bytes": 70798,
-        "sha256": "6b400c1f5538ba571c02e9235adebd29b31e3ccb110656acca4bcea98b7435f9"
+        "sha256": "ead37c72aeac46e10f88b43097ac999e89d45b26275340803f23861a9fc97c2c"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9379,7 +9379,7 @@
       "file": "informe-06655.pdf",
       "pages": 5,
       "bytes": 115060,
-      "sha256": "4a66d9c68c0c9edb26b9a3605b24b3fb2d90cf66f77afb5dbfe67db914f2a45a",
+      "sha256": "cadc48107cf3c2730f521da43d6f8328b691d63594c7b6f143922b3de16c6d34",
       "sections": [
         "lectura",
         "cuentas",
@@ -9443,7 +9443,7 @@
         "file": "informe-06655-breve.pdf",
         "pages": 3,
         "bytes": 69106,
-        "sha256": "1261f1478c01d19b9fed61adb34b65142d20d46c8d6fac7633e68efb039bdd2a"
+        "sha256": "e3aecd5eed1faadba624ede002086e5e46ea4f24489a4f12ccf0715d22548053"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9457,7 +9457,7 @@
       "file": "informe-06658.pdf",
       "pages": 6,
       "bytes": 139315,
-      "sha256": "c44b020aa3754ce679c03c4f2f3c5ea9a5f574bcd1250f072c1c8e480e4700af",
+      "sha256": "1ddbb611b9d460954de36a7c1fc3b01953e6dec146937ce4a6c2088a65ba33c1",
       "sections": [
         "lectura",
         "cuentas",
@@ -9532,7 +9532,7 @@
         "file": "informe-06658-breve.pdf",
         "pages": 3,
         "bytes": 70910,
-        "sha256": "a94f717c5c1ac9a299e5e9321936d3ae133cbb8ef6e9d25f9cc080ceafe5d73d"
+        "sha256": "4e0ff9e4b45cc18c7ee04d7122fc1bdf97b87a47390ae760ab3f549799593a33"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9546,7 +9546,7 @@
       "file": "informe-06665.pdf",
       "pages": 6,
       "bytes": 139106,
-      "sha256": "44012f8a969fcfd76d8e7534e9f3d2563926c326050c6e68b272b77f25b0ffd3",
+      "sha256": "075fa17bbe4ddc783d4027ee2c7d189b317f734fd8d9fe70deadf4d26b351945",
       "sections": [
         "lectura",
         "cuentas",
@@ -9621,7 +9621,7 @@
         "file": "informe-06665-breve.pdf",
         "pages": 3,
         "bytes": 70722,
-        "sha256": "11f356b4002e8755871c98a7eff66c8849533cada5a8a5595fa1e526508539b5"
+        "sha256": "a8292acce78eaa47762efbe626a3937b3fe9308a31af13b69163bb3cf26d2ace"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9634,8 +9634,8 @@
       "municipality": "Rauch",
       "file": "informe-06672.pdf",
       "pages": 5,
-      "bytes": 116918,
-      "sha256": "79b7edc13733b861370c7f31231888866e1cc9061d3adadc7eef74d41193c5c9",
+      "bytes": 116919,
+      "sha256": "2f4b1b653eddd6d7efa19874f76cf57b4f87042ddb00ddbfcaa5f6f26cd0fd96",
       "sections": [
         "lectura",
         "cuentas",
@@ -9698,8 +9698,8 @@
       "brief": {
         "file": "informe-06672-breve.pdf",
         "pages": 3,
-        "bytes": 70967,
-        "sha256": "59c4c710b01502658ee71bb9b2e1f96b1d804d8173131d42ad30e199c646bd2a"
+        "bytes": 70968,
+        "sha256": "f06a2993fe57bfd22df73d44bad1304899c651497e1df0dbdd8d6d2da726c099"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9712,8 +9712,8 @@
       "municipality": "Rivadavia",
       "file": "informe-06679.pdf",
       "pages": 6,
-      "bytes": 139293,
-      "sha256": "973044c6fc2c27bf2473533e9aab06bde3831eec18edbfec12fc4c8e1c2ac2c3",
+      "bytes": 139294,
+      "sha256": "852b44208b252ef74204b3dd1d0bdbb117b92cb67938c78b8e22b3b2b99255ed",
       "sections": [
         "lectura",
         "cuentas",
@@ -9787,8 +9787,8 @@
       "brief": {
         "file": "informe-06679-breve.pdf",
         "pages": 3,
-        "bytes": 70910,
-        "sha256": "826f295ca3035a5b5fdeca6f6660e376a812da093e51bd6cc30853363107f05c"
+        "bytes": 70911,
+        "sha256": "79d3877de9d64e3a203eb8cddb9f74ed08621a62235de810f8efdb7af1d5e744"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9802,7 +9802,7 @@
       "file": "informe-06686.pdf",
       "pages": 7,
       "bytes": 160135,
-      "sha256": "45132ac7cc9be75aa3d55f6588eac3758634848c11d0e675c938d6972f11232e",
+      "sha256": "8085974b4c0260dc4aebebc66d429d74b3926b9cd45beed8f3f1c78266bfa51b",
       "sections": [
         "lectura",
         "cuentas",
@@ -9888,7 +9888,7 @@
         "file": "informe-06686-breve.pdf",
         "pages": 3,
         "bytes": 70907,
-        "sha256": "7ed5e38a3b45cefc779416ed7ac4905a14ea8fa010e3ed0ec2dcd6e2a578cbdb"
+        "sha256": "f1892d169c01ef23a0a5726e5c6bc41bec6d1e2b9a4570662b27885bd8ad00fe"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -9902,7 +9902,7 @@
       "file": "informe-06693.pdf",
       "pages": 7,
       "bytes": 161079,
-      "sha256": "ebd230e5c5f90e0a4b410366f866767e342668ed3fcd6e57512cc75623308874",
+      "sha256": "7c52450d06ed67c455d69a1ee1ec099c223579420d4ab5b210ad0875620f0ba4",
       "sections": [
         "lectura",
         "cuentas",
@@ -9988,7 +9988,7 @@
         "file": "informe-06693-breve.pdf",
         "pages": 3,
         "bytes": 71194,
-        "sha256": "5470c64e55c91bc496319efb9d17a84ae75301570ae5087743dac39280ed98fc"
+        "sha256": "aa6f6e644d69a9d3437d8419439b99b922269244d7fdf8127c6e6f573a7b9f49"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10001,8 +10001,8 @@
       "municipality": "Saavedra",
       "file": "informe-06700.pdf",
       "pages": 6,
-      "bytes": 139268,
-      "sha256": "039ff15bf1deef603ebd69da88a06a9e47ef89240058a9abb83468d6ebef4071",
+      "bytes": 139267,
+      "sha256": "13d43b0d5ded72de94ca26b6ef6ad0b2641a300c6f19693194d907a37881fb98",
       "sections": [
         "lectura",
         "cuentas",
@@ -10076,8 +10076,8 @@
       "brief": {
         "file": "informe-06700-breve.pdf",
         "pages": 3,
-        "bytes": 70885,
-        "sha256": "c4fd9e17e6043963cd9c377933c11c45b60c240b08adb4f3d794d4d1ed4f9327"
+        "bytes": 70884,
+        "sha256": "72f6fca860e57e08afbab8d0a3c3475421ffc014a8d74d2787b7ce762148309a"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10091,7 +10091,7 @@
       "file": "informe-06707.pdf",
       "pages": 7,
       "bytes": 160781,
-      "sha256": "1bfec35cbe2c897b257fe8850758a26422cfb8e68b03c8c385c6c55890261a9e",
+      "sha256": "cebf0118a8264ba7a10bf4d03585f8a1e5e56595b6a7936a001a4c2273166b1b",
       "sections": [
         "lectura",
         "cuentas",
@@ -10177,7 +10177,7 @@
         "file": "informe-06707-breve.pdf",
         "pages": 3,
         "bytes": 71014,
-        "sha256": "d39faee1d2d0caedfc03438be125e98c5d68ab48a3133eb2c933f2650cfac998"
+        "sha256": "2590e2cd4b2579ce9526687e82fbbd2d7fecd1bbea4ff6132a217508bef79e9d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10191,7 +10191,7 @@
       "file": "informe-06721.pdf",
       "pages": 6,
       "bytes": 139142,
-      "sha256": "ea9ef9acb9f19cd2148eb12940328dd2f33c375d1ad0c5697c425f08ad445e8e",
+      "sha256": "0ea793301537247db5331751c02c018d89aae7274df1444d051b8e1205267b04",
       "sections": [
         "lectura",
         "cuentas",
@@ -10266,7 +10266,7 @@
         "file": "informe-06721-breve.pdf",
         "pages": 3,
         "bytes": 70777,
-        "sha256": "7d7d6471ce53ad465430924da88075f7456f317273413830730ee2989ef2b467"
+        "sha256": "20b5dae3613eb2fc6af8e493f644d057ebecbfeb34efc50a22114ab31969c7bd"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10280,7 +10280,7 @@
       "file": "informe-06714.pdf",
       "pages": 7,
       "bytes": 160180,
-      "sha256": "62e4dc35e4ad7638b9a06a5e31b047ffaccb674fae5a4bcf4dedc81070f62fa2",
+      "sha256": "d672849847c195c5270b50d20c22d0bd2532d6885df34f21188d1698f7674fec",
       "sections": [
         "lectura",
         "cuentas",
@@ -10366,7 +10366,7 @@
         "file": "informe-06714-breve.pdf",
         "pages": 3,
         "bytes": 70993,
-        "sha256": "fb9d915473526fa5aa47b6f4283d11b8d8796e023f08a453b1e1ae207012c401"
+        "sha256": "d38a05753dc3ff140c2431276c60fe7b89de1419efed7fbfdb49d7601b75fc3f"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10380,7 +10380,7 @@
       "file": "informe-06728.pdf",
       "pages": 7,
       "bytes": 160361,
-      "sha256": "b945be52fcb493238d4f10df58f39c6d2de8f9eeab9ac9f582c3e4ab55172957",
+      "sha256": "9bec214a3b067417c4d68825b58f9d535895659ff81ee0617cf8a89c5adfed4a",
       "sections": [
         "lectura",
         "cuentas",
@@ -10466,7 +10466,7 @@
         "file": "informe-06728-breve.pdf",
         "pages": 3,
         "bytes": 71096,
-        "sha256": "3c84191e217ac2b552d6b0f54f45a3b13ee453b4e45e6a1da11b3f74a53c0c28"
+        "sha256": "e6cf0a2b14e348dcd7f2e5f1493d4b8518ef15fc2668f36e9b20770eba26b6df"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10479,8 +10479,8 @@
       "municipality": "San Antonio de Areco",
       "file": "informe-06735.pdf",
       "pages": 7,
-      "bytes": 160264,
-      "sha256": "5ba301fa1831f7f65c301c271338bac3e7c52feec2d04d3d29867f1175df0500",
+      "bytes": 160263,
+      "sha256": "15964b8bec8d9390fac7e2feb8cd38873ebc5ab95fb0926591c9d1a13054e9d7",
       "sections": [
         "lectura",
         "cuentas",
@@ -10565,8 +10565,8 @@
       "brief": {
         "file": "informe-06735-breve.pdf",
         "pages": 3,
-        "bytes": 71048,
-        "sha256": "ba0ac8aec5f865e0674d65cfd7857fa925e6768ddf87dbfd1f5bcac128e50ff9"
+        "bytes": 71047,
+        "sha256": "f0cae30a9a7d80c6d4fa1506523f1cc42e4a2f53ab63df2c88a64bc9cc1d28c0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10580,7 +10580,7 @@
       "file": "informe-06742.pdf",
       "pages": 6,
       "bytes": 137968,
-      "sha256": "345bdf633c18c55d4b20b33a8ac08ae7d8265cf5cc9355cf00ea1991b2723d65",
+      "sha256": "6f9a963e197b1dd0f4fc5ec23a2c38089671116399fbe41e21a695befa4abe01",
       "sections": [
         "lectura",
         "cuentas",
@@ -10655,7 +10655,7 @@
         "file": "informe-06742-breve.pdf",
         "pages": 3,
         "bytes": 71067,
-        "sha256": "a0a91c33dbf37813fd9ca18cd21e97a11da13f7f5260dbdc2a70a1bbfdfa31f4"
+        "sha256": "7d0cbaaaaee24bad40caf0c98e8946bf53a5df5a59b00de16fb32a020a04b83d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10668,8 +10668,8 @@
       "municipality": "San Fernando",
       "file": "informe-06749.pdf",
       "pages": 6,
-      "bytes": 139491,
-      "sha256": "3c1e5fc9de2a50489b559ae589582b0ddb0c69d67333c4c4167eaa4cc27cb13c",
+      "bytes": 139488,
+      "sha256": "e606c7502dfd138b46bcddb0e3038d3dc041dc30d31670a7cf94b48419375adb",
       "sections": [
         "lectura",
         "cuentas",
@@ -10743,8 +10743,8 @@
       "brief": {
         "file": "informe-06749-breve.pdf",
         "pages": 3,
-        "bytes": 71082,
-        "sha256": "cba549f10cb39ec30f51651d395bc49ba89d88f95e620a37a350b3c0a3af3218"
+        "bytes": 71079,
+        "sha256": "08f11e55d190d14a44ad1bf3ab5d3d873c8d6fe28a0f6137d7da6d970c492643"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10758,7 +10758,7 @@
       "file": "informe-06756.pdf",
       "pages": 6,
       "bytes": 140108,
-      "sha256": "f3cfea168c056d6ded8197fce267f29bd241e3153864a2c9b217fa2cf073bd51",
+      "sha256": "cad8294e19f9d8fb5a59cfbb0752c269695f91b3601194595ca25c7dd4739ae6",
       "sections": [
         "lectura",
         "cuentas",
@@ -10833,7 +10833,7 @@
         "file": "informe-06756-breve.pdf",
         "pages": 3,
         "bytes": 71693,
-        "sha256": "47f8d6e721af57e3189323f7e58c3196535bc6e6a4197b4f203c1b9398183b00"
+        "sha256": "2984ceacbbc32343254494947e58cbcc6ccba319bd2f871e517a53807171cba2"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10847,7 +10847,7 @@
       "file": "informe-06760.pdf",
       "pages": 7,
       "bytes": 161054,
-      "sha256": "3b8dfa24b65c136c47d74846e6387053bb87713f738eb09aff8197f838749e22",
+      "sha256": "5f5efe247f3c6c0468404f10a881cf5f91d3b30d349ab66b2afab9767b5e4025",
       "sections": [
         "lectura",
         "cuentas",
@@ -10933,7 +10933,7 @@
         "file": "informe-06760-breve.pdf",
         "pages": 3,
         "bytes": 69702,
-        "sha256": "684bf5ed8dbeed232317ef237be547bf1a341ba99e558eaaac25705536ff0835"
+        "sha256": "35aff98129918c467cbe96d2624ae0e204aa9710e9dfa500426d14381f5161f4"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -10946,8 +10946,8 @@
       "municipality": "San Nicolás",
       "file": "informe-06763.pdf",
       "pages": 6,
-      "bytes": 139646,
-      "sha256": "eea342a346827ca9f3deb9a0263a33354383c71081056010d0df78eb11cc5dd0",
+      "bytes": 139645,
+      "sha256": "165165a3aee4b574e62a3fe55306ed44ddb10e11c5a7de53ee630009f6a9cd3a",
       "sections": [
         "lectura",
         "cuentas",
@@ -11021,8 +11021,8 @@
       "brief": {
         "file": "informe-06763-breve.pdf",
         "pages": 3,
-        "bytes": 71124,
-        "sha256": "35f79d8b4d51e2afe35ee4fdc9a905f5921f256e0cb1af7cfa227cbfe704625f"
+        "bytes": 71123,
+        "sha256": "decafb86dbe5f38e192d4fc226948c8f60960657117e2fe65910dfa3ed7d20a7"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11036,7 +11036,7 @@
       "file": "informe-06770.pdf",
       "pages": 7,
       "bytes": 160172,
-      "sha256": "d4b632c0abeaa6b36e929e59ab1e30c4940dc4e4c0a427328728cb24ecf1d993",
+      "sha256": "1afa6f50d2ca6abfdbc67f085aefb94ef83235f66b2e82b53b6a897f9a59249a",
       "sections": [
         "lectura",
         "cuentas",
@@ -11122,7 +11122,7 @@
         "file": "informe-06770-breve.pdf",
         "pages": 3,
         "bytes": 70937,
-        "sha256": "d28ae3a71b3f467eb5d49b61603888e584c1b10ceb0f08166970296db87fedb9"
+        "sha256": "af44f13a54f8cec3601a91b5894360055184c5e28d894506c87d2eb22939d0b8"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11136,7 +11136,7 @@
       "file": "informe-06778.pdf",
       "pages": 6,
       "bytes": 139416,
-      "sha256": "4673f6d60ec6a78eb48293de87d3c5a37e0a6dabff27f4ac5bca573b0fd49bba",
+      "sha256": "d7e252ffc1e9d96ad38133a7164b63668480b852b66c54e7d961c6b22457f40a",
       "sections": [
         "lectura",
         "cuentas",
@@ -11211,7 +11211,7 @@
         "file": "informe-06778-breve.pdf",
         "pages": 3,
         "bytes": 71001,
-        "sha256": "cab9028fef1c971e4ad35f855ec2763c8025e0e23b0b4afdc0f86e45183d825d"
+        "sha256": "e1cc381b4ac0b8d14c94c680eeb8d853c506df814085501aaeaeed3b5170a989"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11224,8 +11224,8 @@
       "municipality": "Suipacha",
       "file": "informe-06784.pdf",
       "pages": 6,
-      "bytes": 138056,
-      "sha256": "ce7b7cf9b921557239e33f8ac19cab97c85dba5b72bfbc21e4f6924e4c77ae2f",
+      "bytes": 138057,
+      "sha256": "60912f5520da2d08b820f0f2fddc43ec98fc311d877273084329100c210e9886",
       "sections": [
         "lectura",
         "cuentas",
@@ -11299,8 +11299,8 @@
       "brief": {
         "file": "informe-06784-breve.pdf",
         "pages": 3,
-        "bytes": 71274,
-        "sha256": "4cec57337b99715f6beb03f2890df3822382091d63ff308d4622ae582c137dcc"
+        "bytes": 71275,
+        "sha256": "87840d4ce9d14293c19263ff9c8e3e20f009148d01fafaf777f59778ba5c3b83"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11314,7 +11314,7 @@
       "file": "informe-06791.pdf",
       "pages": 7,
       "bytes": 161041,
-      "sha256": "22a71632e0ffe474e3f0e3172f2f7c63877627fdd9289a10bec49f2c1c8a9a01",
+      "sha256": "b09d52615d01eda1150fd2adda26c91dbc2a0b92bd19d543ff710b7fc6d17767",
       "sections": [
         "lectura",
         "cuentas",
@@ -11400,7 +11400,7 @@
         "file": "informe-06791-breve.pdf",
         "pages": 3,
         "bytes": 70995,
-        "sha256": "70bc1a23d96cfe825425925e8e9192dea580b951765d4c640e1aeff7c2504895"
+        "sha256": "1f90e1fdbc8a723524a2c556787cf94bb381ec0704e7511edfe9928e01f6bb22"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11414,7 +11414,7 @@
       "file": "informe-06798.pdf",
       "pages": 7,
       "bytes": 159500,
-      "sha256": "fdec193067e33ba6b358a04feab49209c4509f568657d65efd93d66ac24b6194",
+      "sha256": "d1885fcdd23059e760a760cf5cd0e6fe50b0b5518ae209133097d52388ad6c84",
       "sections": [
         "lectura",
         "cuentas",
@@ -11500,7 +11500,7 @@
         "file": "informe-06798-breve.pdf",
         "pages": 3,
         "bytes": 70861,
-        "sha256": "406f59d2e177702e0ac2fbd340e5f36a97dd90be5605899a87f43da0f3c7a4d7"
+        "sha256": "3b060be6779d166aa1db9593fa3a7186be8e23e80361d05338094482171ef062"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11514,7 +11514,7 @@
       "file": "informe-06805.pdf",
       "pages": 10,
       "bytes": 231234,
-      "sha256": "481460c347d026f50d96f362ee48a5b554b49d3fb48e1035f583177d667881f3",
+      "sha256": "b88eeda475230d91fc574a8fb249938af28a14777814642b605e454a78b7260a",
       "sections": [
         "lectura",
         "cuentas",
@@ -11633,7 +11633,7 @@
         "file": "informe-06805-breve.pdf",
         "pages": 3,
         "bytes": 71986,
-        "sha256": "6923fef9221e1778fa90d60ad3e362d6d5bbacea9aae1e48b0f46e1f4e86c35a"
+        "sha256": "a42e44050a66a2e499c096e26aaf1966244c7c4da34b468af1d54b95c0b1b4d0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11647,7 +11647,7 @@
       "file": "informe-06812.pdf",
       "pages": 5,
       "bytes": 114913,
-      "sha256": "c23a95e376209e0a3983b9b922a31e9610554eb4eb06b8ff9761980708b4742e",
+      "sha256": "44023870ebd6e8f3fe5bfa71c50bfb9b8c0821a3cc797c468e8651e2e009460e",
       "sections": [
         "lectura",
         "cuentas",
@@ -11711,7 +11711,7 @@
         "file": "informe-06812-breve.pdf",
         "pages": 3,
         "bytes": 68975,
-        "sha256": "8e973732ee8d7468e0aae2847cc8fd661bcc3c93e2711dde9cf9d34de7984bc5"
+        "sha256": "95e0cdd3dd380de91439461a81dd7a48433b068c100c9c666a340a59550e725b"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11724,8 +11724,8 @@
       "municipality": "Tornquist",
       "file": "informe-06819.pdf",
       "pages": 7,
-      "bytes": 160261,
-      "sha256": "05816664dd71eab950e8e35097187e922b5f1894fd1ea01ac40276f795d83808",
+      "bytes": 160259,
+      "sha256": "7dcd6c59c2a3db414c24b6fce29c0f8e1a1a1c8a3c82bb57c8609ddf8703b26b",
       "sections": [
         "lectura",
         "cuentas",
@@ -11810,8 +11810,8 @@
       "brief": {
         "file": "informe-06819-breve.pdf",
         "pages": 3,
-        "bytes": 71044,
-        "sha256": "78b1bcc19eddbdd34e35fd1dfcd5ef11d99eec1b3f7aaad8dde3e5e8d1719b16"
+        "bytes": 71042,
+        "sha256": "0411b19f049ac23d6739baa580346baf4451a42b0b83a9d4d73c1e6248f5ad9d"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11825,7 +11825,7 @@
       "file": "informe-06826.pdf",
       "pages": 6,
       "bytes": 139404,
-      "sha256": "af2bbb2c9dde07019083cd09b44e4605cb435505e65cec05b71bfbc3177f9bdd",
+      "sha256": "be3b0dadb5498538f9c5df80419ca5ce1012db4c37d6b8e0d5e81d7848063cc9",
       "sections": [
         "lectura",
         "cuentas",
@@ -11900,7 +11900,7 @@
         "file": "informe-06826-breve.pdf",
         "pages": 3,
         "bytes": 70989,
-        "sha256": "9404c10eaeed507f0dc8d2f32597827580e03ee5debab358c70d747bc4db4d44"
+        "sha256": "f29de96df8e171e84c37717a4412561503a99889223bd0bb391af9447ba1f862"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -11914,7 +11914,7 @@
       "file": "informe-06833.pdf",
       "pages": 6,
       "bytes": 139383,
-      "sha256": "334f821e5c3db8876604b3e67230f13bdb0573354daf62c4ae6c68419925e712",
+      "sha256": "af5fdffaee7bd6a641168e477a2e2798cd92d507f707ade075314e8cbf910604",
       "sections": [
         "lectura",
         "cuentas",
@@ -11989,7 +11989,7 @@
         "file": "informe-06833-breve.pdf",
         "pages": 3,
         "bytes": 70954,
-        "sha256": "be408dfe1e005ef9b3e0efbb891a49831cd31f61dfc75574989f09c2805f1673"
+        "sha256": "d337040264ffa74f08279521cbe33edd101a957178fbe9a77a9b92f90e6076f5"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12003,7 +12003,7 @@
       "file": "informe-06840.pdf",
       "pages": 6,
       "bytes": 139339,
-      "sha256": "a5d88f4292dfe78521de85ca7edeaa2563ce7d91662deaa76db5659e405d769d",
+      "sha256": "e93d9e99a6c4b3c0d13e14249127e34434372972d8a9a8e93b7d68635bc68e6b",
       "sections": [
         "lectura",
         "cuentas",
@@ -12078,7 +12078,7 @@
         "file": "informe-06840-breve.pdf",
         "pages": 3,
         "bytes": 70926,
-        "sha256": "8283355d7a14ec6b693b2e5b3e103443678c0dc761c25da9ea54591e8ca3182a"
+        "sha256": "fb4ce70a2bb6077d26aed6288a28d69695dd6e0bc166537838c17750a403332b"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12092,7 +12092,7 @@
       "file": "informe-06847.pdf",
       "pages": 6,
       "bytes": 137650,
-      "sha256": "5eb03f0fd7ff3a35775b0dab51d4d60ff3f8d4272cd93837d6f2026b5548fe30",
+      "sha256": "a383818308991383a0847830e2f078942ad431efe9936877d3dcbc43421b62ac",
       "sections": [
         "lectura",
         "cuentas",
@@ -12167,7 +12167,7 @@
         "file": "informe-06847-breve.pdf",
         "pages": 3,
         "bytes": 70887,
-        "sha256": "a0e5f5e4f358b3ad10a05fcd27c5fa920c49c0dc5bd62e276a8d918b31332d52"
+        "sha256": "e601280fb445558f18d787a47412371802689ef53e9b1948627f0645f6cb51c5"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12181,7 +12181,7 @@
       "file": "informe-06854.pdf",
       "pages": 6,
       "bytes": 140131,
-      "sha256": "157ca9916f971cec940294b14a68c096eef6b77986589aa80b4bf58641ccc305",
+      "sha256": "fe4c4c00220cce33b7e15c16b80b99a15648f9155500e6b2aa813ae27467849c",
       "sections": [
         "lectura",
         "cuentas",
@@ -12256,7 +12256,7 @@
         "file": "informe-06854-breve.pdf",
         "pages": 3,
         "bytes": 71725,
-        "sha256": "513c0dc1e895310417ce5e05b3250c078cc91e4c67ed92bc97b3da21cd65ec94"
+        "sha256": "8ef6575151dd705b85e16374a3e16c2cdc7824ad8c8ee0ffc0811c19fcb12b23"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12270,7 +12270,7 @@
       "file": "informe-06861.pdf",
       "pages": 6,
       "bytes": 139918,
-      "sha256": "dfc5f92c9d2531165c5719aa471b55166155bf716a207c8e07db12084b829b0a",
+      "sha256": "ea081f994ecb46c6f1cf8481a128c8a4bf036a9942faede0c0510b864b91ce73",
       "sections": [
         "lectura",
         "cuentas",
@@ -12345,7 +12345,7 @@
         "file": "informe-06861-breve.pdf",
         "pages": 3,
         "bytes": 71494,
-        "sha256": "c3e1c8fb490781a97594efa0c6d3cb70ddcca56e1a76602c767464baada8a317"
+        "sha256": "f55fee31cf8dab1338a2e4a77109694659e588afd653239f0d2cbbd3da033bf0"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12359,7 +12359,7 @@
       "file": "informe-06868.pdf",
       "pages": 7,
       "bytes": 160128,
-      "sha256": "974769f996915987876a04dd17f2f7535085d3a45ebfadb9cd1431bbfd7b9980",
+      "sha256": "1cf855f3af6cc55a409c468db38b8954532ba8bb6294d029a777cb84c10998af",
       "sections": [
         "lectura",
         "cuentas",
@@ -12445,7 +12445,7 @@
         "file": "informe-06868-breve.pdf",
         "pages": 3,
         "bytes": 70873,
-        "sha256": "6e0761554c05e62f8abb8e55d019e01072c9fc0632c905b89466eb1118743c82"
+        "sha256": "a1a1cb2f3e80fb3d2c923c0c25fd8770ba4c7b7cc5b8ba6c534c8a1c349323d3"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12459,7 +12459,7 @@
       "file": "informe-06875.pdf",
       "pages": 6,
       "bytes": 139172,
-      "sha256": "056064e2e50fb41c58d2ef11cd078cb3ebae74775076f19947f63838c14047d4",
+      "sha256": "19fd10f522586c3f7f7044965340ddeb326ce8b9e2ecc730215337f62f922d6d",
       "sections": [
         "lectura",
         "cuentas",
@@ -12534,7 +12534,7 @@
         "file": "informe-06875-breve.pdf",
         "pages": 3,
         "bytes": 70778,
-        "sha256": "60d23192a491decb98e1eabf120799ff93d63edbf691b3330154cf65b47f057d"
+        "sha256": "413de92fe0a23d870617379b6a8ce4ad1a6282b58dd5fbb6e736ef14c7bdf506"
       },
       "populationYear": 2022,
       "crimeYears": [
@@ -12548,7 +12548,7 @@
       "file": "informe-06882.pdf",
       "pages": 7,
       "bytes": 160401,
-      "sha256": "5b4e71be823dcf787687ef83d4c213f9d89bcc36b6f13410b7cae1d2cf6a5f29",
+      "sha256": "7a48c14cdc300fbd4933528c02d9f4fc645b2d4e7a5ab045eb799d4e137515a1",
       "sections": [
         "lectura",
         "cuentas",
@@ -12634,7 +12634,7 @@
         "file": "informe-06882-breve.pdf",
         "pages": 3,
         "bytes": 71045,
-        "sha256": "9d45f55c9f69310865086e6d69dbfc7ebeed8853305ec820004b3396ca7e9f53"
+        "sha256": "bcd83dae1a9c8f135873ea04f13bd6fece1a69c2fcc1a4b60a4d2ddee8346170"
       },
       "populationYear": 2022,
       "crimeYears": [

@@ -6,11 +6,16 @@ ROOT=Path(__file__).resolve().parent
 
 def verified_debt_monthly(previous):
  meta=json.loads((ROOT/'nacion/data/debt-latest.json').read_text(encoding='utf8'));source=meta['source'];p=ROOT/source['path'];raw=p.read_bytes();assert len(raw)==source['bytes'] and hashlib.sha256(raw).hexdigest()==source['sha256'];w=load_workbook(p,data_only=True)
- assert '31/10/2026' in w['Indice']['B12'].value
+ assert '/'.join(reversed(meta['cutoff'].split('-'))) in w['Indice']['B12'].value
  assert 'millones de U$S' in w['A.1']['B6'].value
  mapping={'stock_bruto':('A.1',10),'stock_situacion_normal':('A.3',12),'stock_moneda_local':('A.3',14),'stock_ajustable_cer':('A.3',21),'stock_moneda_extranjera':('A.3',25),'pagos_totales':('A.5',14),'capital_moneda_local':('A.5',17),'intereses_moneda_local':('A.5',18),'capital_moneda_extranjera':('A.5',21),'intereses_moneda_extranjera':('A.5',22),'stock_inicio':('A.4',16),'financiamiento_y_emisiones':('A.4',20),'transacciones_netas':('A.4',453),'ajustes_valuacion':('A.4',461),'ajustes_elegible':('A.4',467),'variacion_stock':('A.4',472),'stock_cierre':('A.4',474),'ajustes_avales':('A.4',455),'consolidacion_deudas':('A.4',457),'valuacion_tipo_cambio':('A.4',462),'valuacion_cer':('A.4',463),'capitalizacion_intereses':('A.4',464),'otros_ajustes':('A.4',465)}
+ for key,(sheet,index) in list(mapping.items()):
+  if sheet=='A.4' and index>=453:mapping[key]=(sheet,index+7)
+ assert 'Operaciones netas' in w['A.4']['B460'].value
+ assert 'TOTAL VARIACIONES' in w['A.4']['B479'].value
+ assert 'V - DEUDA BRUTA' in w['A.4']['B481'].value
  rows=list(previous);assert rows[-1]['periodo']=='2026-08';traces=[]
- for period,col,tag in [('2026-09','CQ','sep-26'),('2026-10','CR','oct-26')]:
+ for period,col,tag in [('2026-09','CQ','sep-26'),('2026-10','CR','oct-26'),('2026-11','CS','nov-26')]:
   assert tag in w['A.1'][col+'9'].value
   row={'periodo':period};trace={}
   for key,(sheet,index) in mapping.items():

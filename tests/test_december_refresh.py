@@ -10,7 +10,7 @@ def load(p):return json.loads((ROOT/p).read_text('utf8'))
 
 class DecemberRefresh(unittest.TestCase):
  def test_november_execution_is_complete_nominal_without_projected_inflation(self):
-  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-22')
+  d=load('nacion/data/execution-closed.json');self.assertEqual(d['source_cutoff'],'2026-12-27')
   n=d['nominal_closed'];self.assertEqual(n['period'],'2026-11')
   self.assertAlmostEqual(n['total']['credito_devengado'],142348168.75634897,places=5)
   for rows in n['groups'].values():
@@ -42,11 +42,11 @@ class DecemberRefresh(unittest.TestCase):
   # The unmodified August source remains the historical base used by the builder.
   current=load('nacion/data/gestion.json')['debt']['monthly']
   rows,meta=verified_debt_monthly(current[:92]);self.assertEqual(rows,current)
-  self.assertEqual(len(rows),94);self.assertEqual(rows[-1]['periodo'],'2026-10')
-  self.assertEqual(rows[-1]['stock_bruto'],489634.2)
+  self.assertEqual(len(rows),95);self.assertEqual(rows[-1]['periodo'],'2026-11')
+  self.assertEqual(rows[-1]['stock_bruto'],482589.0)
   self.assertEqual((ROOT/'nacion/data/debt-monthly.csv').read_text('utf8'),debt_csv(rows))
   for r in meta['observations']:self.assertTrue(all(abs(x)<=.25 for x in r['identity_residuals']))
-  self.assertEqual(meta['observations'][-1]['cells']['stock_bruto'],'A.1!CR10')
+  self.assertEqual(meta['observations'][-1]['cells']['stock_bruto'],'A.1!CS10')
 
  def test_rigi_announced_count_is_separate_from_resolved_project_registry(self):
   d=load('nacion/data/rigi-estimate.json');a=d['approval_announcement']

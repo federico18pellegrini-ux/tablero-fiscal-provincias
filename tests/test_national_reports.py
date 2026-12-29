@@ -73,7 +73,7 @@ class NationalReportsTest(unittest.TestCase):
             for phrase in ['LECTURA CENTRAL', 'PRIORIDADES', 'ORGANISMOS', 'FUNCIONES', 'PROGRAMAS', 'TERRITORIO', 'INGRESOS Y ECONOMÍA', 'EJECUCIÓN', 'HISTORIA Y LECTURA FINAL', 'MÉTODO Y FUENTES']:
                 self.assertIn(phrase, all_text)
             self.assertEqual(reader.metadata.author, 'Federico Pellegrini')
-            self.assertIn('489.634', all_text)
+            self.assertIn('482.589', all_text)
             self.assertIn('2007', all_text)
             self.assertIn('1.894', all_text)
             self.assertIn('31/03/2026', all_text)

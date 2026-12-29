@@ -146,16 +146,18 @@ def apply_transparency(municipalities, path):
     """Keep ASAP's dated publication scores separate from actual fiscal accounts."""
     audit = json.loads(path.read_text(encoding='utf-8'))
     maximums = audit['maximums']
-    expected = {'accesibilidad': 5, 'presupuesto': 30, 'situacion_economico_financiera': 35,
-                'ejecucion': 10, 'gasto_finalidad_funcion': 10, 'deuda': 10}
-    if maximums != expected or [e['edition'] for e in audit['editions']] != ['2025-11', '2026-05']:
-        raise ValueError('Unsupported ASAP methodology or editions')
-    allowed = {'accesibilidad': {0, 5}, 'presupuesto': {0, 20, 30},
-               'situacion_economico_financiera': {0, 15, 25, 30, 35},
-               'ejecucion': {0, 3, 5, 8, 10}, 'gasto_finalidad_funcion': {0, 3, 5, 8, 10}, 'deuda': {0, 3, 5, 8, 10}}
-    # ASAP Nov. 2025, p. 24 assigns Morón 15 budget points, outside its p. 7 rubric.
-    # Preserve that explicitly documented published value; do not silently rescore it.
-    published_exceptions = {('2025-11', '06568', 'presupuesto', 15)}
+    if audit.get('version') == 2:
+        expected={'presupuesto':50,'situacion_economico_financiera':15,'ejecucion':15,'deuda':15,'gasto_finalidad_funcion':5}
+        if maximums != expected or [e['edition'] for e in audit['editions']] != ['2026-05-reweighted','2026-09']:
+            raise ValueError('Unsupported ASAP methodology or editions')
+        allowed={'presupuesto':{0,50},'situacion_economico_financiera':{0,5,15},'ejecucion':{0,5,15},'deuda':{0,5,15},'gasto_finalidad_funcion':{0,2,5}}
+        published_exceptions=set()
+    else:
+        expected = {'accesibilidad':5,'presupuesto':30,'situacion_economico_financiera':35,'ejecucion':10,'gasto_finalidad_funcion':10,'deuda':10}
+        if maximums != expected or [e['edition'] for e in audit['editions']] != ['2025-11','2026-05']:
+            raise ValueError('Unsupported ASAP methodology or editions')
+        allowed={'accesibilidad':{0,5},'presupuesto':{0,20,30},'situacion_economico_financiera':{0,15,25,30,35},'ejecucion':{0,3,5,8,10},'gasto_finalidad_funcion':{0,3,5,8,10},'deuda':{0,3,5,8,10}}
+        published_exceptions={('2025-11','06568','presupuesto',15)}
     histories = {ident: [] for ident in municipalities}
     for edition in audit['editions']:
         seen = set()
@@ -355,7 +357,7 @@ def build(folder):
     fiscal_context = apply_fiscal_context(municipalities, context_path, valid_fiscal_location)
     from scripts_municipal_structure import apply_structure
     apply_structure(municipalities)
-    data = {'version': 6, 'generated': max('2026-10-04', fiscal_coverage['verifiedAt']), 'priceBase': '2026-07', 'populationYear': 2022, 'summary': summary, 'fiscalCoverage': fiscal_coverage, 'transparency': transparency, 'community': community, 'provincialRevenue': controls['recaudacion_real_ene_jul_2026_vs2025_pct'], 'municipalities': list(municipalities.values())}
+    data = {'version': 6, 'generated': max('2026-10-04', fiscal_coverage['verifiedAt'],transparency['verifiedAt']), 'priceBase': '2026-07', 'populationYear': 2022, 'summary': summary, 'fiscalCoverage': fiscal_coverage, 'transparency': transparency, 'community': community, 'provincialRevenue': controls['recaudacion_real_ene_jul_2026_vs2025_pct'], 'municipalities': list(municipalities.values())}
     target = ROOT / 'municipios/data/dashboard.json'
     data['annualBudgetCoverage'] = annual_coverage
     target.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':'), allow_nan=False), encoding='utf-8')
